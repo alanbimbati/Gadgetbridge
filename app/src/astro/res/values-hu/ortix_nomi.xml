@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Generato da tools/ortix/nomi.py: non modificare a mano. -->
+<resources xmlns:tools="http://schemas.android.com/tools" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="miband_firmware_known">Ez a firmware tesztelt és kompatibilis a Ortix Smartwatch-dzsel.</string>
+    <string name="miband_firmware_unknown_warning">Ez a firmware nincs tesztelve, lehetséges, hogy nem kompatibilis a Ortix Smartwatch-dzsel.
+\n
+\nNEM javasoljuk, ezen firmware telepítését!</string>
+    <string name="pref_title_general_autoconnectonbluetooth">Kapcsolódás a Ortix Smartwatch-eszköz(ök)höz a Bluetooth bekapcsolásakor</string>
+    <string name="pref_summary_datetime_syctimeonconnect">Idő szinkronizálása kapcsolódáskor a Ortix Smartwatch-eszköz(ök)kel, amikor az idő vagy az időzóna megváltozik az Android-eszközön, és időszakosan</string>
+    <string name="pref_title_minimize_priority">Ortix Smartwatch értesítés elrejtése</string>
+    <string name="pref_summary_pebble_enable_applogs">A Ortix Smartwatch naplózza az óraalkalmazások naplóit (újrakapcsolódás szükséges)</string>
+    <string name="this_is_a_test_notification_from_gadgetbridge">Ez egy teszt értesítés a Ortix Smartwatch-től</string>
+    <string name="pref_summary_dont_ack_transfers">Ha az eszköz nem kap megerősítést, az tevékenységadatok nem törlődnek. Hasznos, ha a Ortix Smartwatch alkalmazást más alkalmazásokkal együtt használja.</string>
+    <string name="pref_summary_keep_data_on_device">A szinkronizálás után is megtartja a tevékenységadatokat az eszközön. Hasznos, ha a Ortix Smartwatch alkalmazást más alkalmazásokkal együtt használja. Ez azt okozhatja, hogy az óra kifogy a helyből és/vagy leáll a megfelelő szinkronizálás.</string>
+    <string name="activity_db_management_import_export_explanation">Az exportálás/importálás műveletek a következő könyvtár útvonalát (lásd lentebb) használják az eszközén. Ez a könyvtár elérhető más Android- alkalmazások és a számítógépe számára. Jegyezze meg, hogy ez a könyvár és az összes tartalmazott fájl törölve lesz, ha eltávolítja a Ortix Smartwatch-et. Az adatok tartalmazzák: \n Export_preference - globális beállítások \n Export_preference_MAC - eszközspecifikus beállítások \n Ortix Smartwatch - eszköz- és tevékenység-adatbázis \n Gadgetbridge_date - egy dátumon exportált adatbázis \n *.gpx - GPS-rögzítés \n *.log - naplófájlok \nVárhatóan itt megtalálja az exportált fájlokat (vagy helyezze ide az importálandó fájlokat):</string>
+    <string name="debugactivity_really_factoryreset">A gyári beállítások visszaállítása minden adatot töröl a párosított eszközről (ha támogatott). A Xiaomi/Huami eszközöknek emellett megváltozik a Bluetooth MAC-címe is, így új eszközként jelennek meg a Ortix Smartwatch számára.</string>
+    <string name="pref_summary_expose_hr">Lehetővé teszi, hogy más alkalmazások valós időben hozzáférjenek a HR-adatokhoz, miközben a Ortix Smartwatch kapcsolódva van</string>
+    <string name="pref_show_changelog_summary">Változáslista megjelenítése a Ortix Smartwatch frissítése után</string>
+    <string name="pref_theme_dynamic_colors_not_available_warning">A dinamikus színek nem érhetők el az eszközén, csak az Android 12+ verziók támogatják ezt a funkciót. A Ortix Smartwatch az alapértelmezett Material 3 színeket fogja használni.</string>
+    <string name="pref_summary_custom_deviceicon">Kapcsolódáskor egy eszközspecifikus Android értesítési ikont jelenjen meg a Ortix Smartwatch ikon helyett</string>
+    <string name="notification_gps_title">Ortix Smartwatch GPS</string>
+    <string name="gpx_receiver_activity_title">Ortix Smartwatch GPX-vevő</string>
+    <string name="share_log_warning">Ne feledje, hogy a Ortix Smartwatch olyan fájlokat naplóz, amelyek sok személyes adatot tartalmazhatnak, többek között egészségügyi adatokat, egyedi azonosítókat (például az eszköz MAC-címét), zenei beállításokat stb. Fontolja meg a fájl szerkesztését és ezen információk eltávolítását, mielőtt elküldi a fájlt egy nyilvános hibajelentésre.</string>
+    <string name="huawei_trusleep_warning">Figyelmeztetés: A TruSleep™ nincs teljesen implementálva. Engedélyezése néhány eszközön az összes alvásadatot könnyű alvásnak jeleníti meg a Ortix Smartwatch-ben!</string>
+    <string name="pref_summary_garmin_default_reply_suffix">A Ortix Smartwatch alkalmazásban beállított utótaghoz hozzáfűzve</string>
+    <string name="first_start_permissions_desc">A Ortix Smartwatch alkalmazásnak számos engedélyre van szüksége ahhoz, hogy minden funkcióját el tudja látni. Tekintse át az engedélyeket és azok célját az alábbiakban.</string>
+    <string name="pref_theme_dynamic_colors_explanation">Megjegyzés: a dinamikus színek témához engedélyeznie kell a Háttérkép színei vagy a Színpaletta funkciót az Android 12+ megjelenési beállításaiban. Ha ezt nem teszi meg, akkor a Ortix Smartwatch az alapértelmezett Material 3 színeket fogja használni.</string>
+    <string name="activity_db_management_backup_restore_explanation">Az importálás/exportálás műveletek lehetővé teszik a Ortix Smartwatch összes beállításának, eszközének és adatának átköltöztetését vagy biztonsági mentését egy zip-fájlba és egy zip-fájlból.\n\nA fájl importálása eltávolítja az összes meglévő adatot, eszközt és beállítást, és teljesen a biztonsági mentéssel helyettesíti azokat.</string>
+    <string name="first_start_overview_desc">A Ortix Smartwatch két fő nézetből áll, melyeknek megvan a maguk célja.</string>
+    <string name="manual_discharge_summary">ha le van tiltva, ez azt feltételezi, hogy az intelligens lemerülést egy külső árammérő vezérli (amit a Ortix Smartwatch nem támogat)</string>
+    <string name="prefs_wena3_hint_background_sync">Lehetővé teszi, hogy a Wena időszakosan kérje a Ortix Smartwatch-től a tevékenységadatok letöltését az eszközről</string>
+    <string name="pref_force_connection_type_description">Megpróbálhatja kényszeríteni a kapcsolódás típusát, ha az eszköz nem reagál a Ortix Smartwatch alkalmazásnak</string>
+    <string name="info_menu_structure_set">Menüelrendezési .json-fájl beállítása a Ortix Smartwatch-ben</string>
+    <string name="pref_summary_block_screenshots">Megakadályozza a képernyőképek készítését és megjelenítését nem biztonságos kijelzőn. A teljes hatályba lépéshez újra kell indítani a Ortix Smartwatch-et.</string>
+    <string name="huawei_sleep_breath_summary">Légzés kiértékelése csendes környezetben. Hatással lehet az akkumulátor élettartamára.\nFigyelmeztetés: Még nincs szinkronizálva a Ortix Smartwatch alkalmazással.</string>
+    <string name="service_notification_collector_service_title">Ortix Smartwatch Értesítésfigyelő</string>
+    <string name="prefs_key_enable_deprecated_notificationcollectormonitor_summary">Kényszeríti a második előtétszolgáltatás használatát az Értesítésfigyelő életben tartásához, aktiválja ezt a beállítást, ha a Ortix Smartwatch nem kap értesítéseket.\nVegye figyelembe, hogy egy második állandó értesítés megjelenítését okozhatja.\nIndítsa újra az alkalmazást a váltás után.</string>
+    <string name="pref_printer_print_received_text">A Ortix Smartwatch alkalmazással megosztott szöveg nyomtatása</string>
+    <string name="error_sender_is_dead">A Ortix Smartwatch küldőszála leállt</string>
+    <string name="error_receiver_is_dead">A Ortix Smartwatch fogadószála leállt</string>
+    <string name="pref_huawei_features_config_warning_summary">Figyelmeztetés: Ezeknek a beállításoknak az engedélyezése, amikor a Ortix Smartwatch és a gyártói alkalmazás is használatban van, problémákat okozhat a gyártói alkalmazással és az eszköz működésével, vagy egyáltalán nem befolyásolhatja az eszköz jelenlegi képességeit. Helytelen ország beállítása befolyásolhatja az eszköz egyéb beállításait, például a régióalapú frekvenciakonfigurációt stb. Saját felelősségére engedélyezze.\nAz eszköz újrapárosítása szükséges.</string>
+    <string name="pref_huawei_force_features_settings_summary">Az országspecifikus beállítások megjelenítésének kényszerítése a Ortix Smartwatch alkalmazásban.\n Figyelmeztetés: A Ortix Smartwatch megjeleníti az eszköz által támogatottnak jelentett beállításokat. Vegye figyelembe, hogy néhány beállítást korlátozhat az eszközön a gyártói alkalmazás, és nem működhetnek, vagy helytelenül működhetnek.</string>
+    <string name="pref_health_connect_disable_notice">A Health Connect adat-exportálás letiltásához vonja vissza a Ortix Smartwatch összes engedélyét a Health Connect alkalmazásban</string>
+    <string name="health_connect_permissions_rationale_message">A Ortix Smartwatch adatokat gyűjt az eszközeiről, és az engedélyével megosztja azokat a Health Connecttel. Ezek az adatok az eszközön tárolódnak, és nem lesznek megosztva harmadik felekkel.</string>
+    <string name="health_connect_all_denied">A Ortix Smartwatch adattípusaihoz tartozó összes Health Connect engedély el lett utasítva vagy vissza lett vonva.</string>
+    <string name="health_connect_prompt_full_dao_reset">A Ortix Smartwatch összes Health Connect engedélye vissza lett vonva. Törölte az összes adatot is? Ha igen, a szinkronizálási előzmények törlésével újraszinkronizálhatja a régi adatokat, ha ismét megadja az engedélyeket.</string>
+    <string name="health_connect_sleep_session_notes">Alvási adatok a következő Ortix Smartwatch-eszközről: %1$s.</string>
+    <string name="intent_api_allow_global_settings_summary">Harmadik féltől származó alkalmazások számára engedélyezi a Ortix Smartwatch globális beállításainak módosítását intenteken keresztül. A módosítások érvénybe lépéséhez indítsa újra a Ortix Smartwatch-et.</string>
+    <string name="loyalty_cards_app_not_compatible">A telepített %1$s verzió nem kompatibilis a Ortix Smartwatch alkalmazással. Frissítse a(z) %1$s alkalmazást és a Ortix Smartwatch alkalmazást a legújabb verzióra.</string>
+    <string name="loyalty_cards_app_permissions_summary">A Ortix Smartwatch alkalmazásnak olvasási jogosultságra van szüksége a(z) %1s kártyákhoz a szinkronizáláshoz. Érintse meg ezt a gombot a megadásukhoz.</string>
+    <string name="qs_tile_label_1">Ortix Smartwatch 1</string>
+    <string name="qs_tile_label_2">Ortix Smartwatch 2</string>
+    <string name="qs_tile_label_3">Ortix Smartwatch 3</string>
+    <string name="qs_tile_label_4">Ortix Smartwatch 4</string>
+    <string name="qs_tile_label_5">Ortix Smartwatch 5</string>
+    <string name="qs_tile_label_6">Ortix Smartwatch 6</string>
+    <string name="qs_tile_label_7">Ortix Smartwatch 7</string>
+    <string name="qs_tile_label_8">Ortix Smartwatch 8</string>
+    <string name="qs_tile_label_9">Ortix Smartwatch 9</string>
+    <string name="qs_tile_label_10">Ortix Smartwatch 10</string>
+    <string name="pref_summary_do_not_archive_activity_data">Ne jelölje a tevékenységeket szinkronizáltnak az eszközön. Akkor hasznos, ha a Ortix Smartwatch-t más alkalmazásokkal párhuzamosan használja. Ez azonban okozhatja az óra háttértárának megtelítődését és emiatt nem fog szinkronizálni.</string>
+    <string name="watchface_install_resolution_matches">A számlap felbontás megegyezik az eszközével. Ha a számlap kompatibilis is, a Ortix Smartwatch nem tudja megállapítani teljes biztonsággal. Egy más termékre készült számlap könnyen tönkre teheti eszközét.</string>
+    <string name="watchface_install_aspect_ratio_matches">A számlap előnézet megegyezik az eszközével. Ha a számlap kompatibilis is, a Ortix Smartwatch nem tudja megállapítani teljes biztonsággal. Egy más termékre készült számlap könnyen tönkre teheti eszközét.</string>
+    <string name="watchface_install_compatibility_unknown">A Ortix Smartwatch nem tudja megállapítani teljes biztonsággal, hogy a számlap kompatibilis e az eszközével. Egy más termékre készült számlap könnyen tönkre teheti eszközét.</string>
+    <string name="location_permission_required">Helymeghatározás szükséges ehhez a funkcióhoz. Ha engedélyezni kívánja a frissítéseket miközben fut a Ortix Smartwatch, nyissa meg a z Engedélyek &gt; Helymeghatározás a következő képernyőn, majd válassza a \"Mindig engedélyezés\" pontot.</string>
+    <string name="stratos4pro_pref_scientific_sleep_summary">Részletes alvás ciklus rögzítés az órával. A Ortix Smartwatch ebből az adatból olvassa ki az alvást, így ha kikapcsolja, az alvás ciklusok nem kerülnek szinkronizálásra.</string>
+    <string name="stratos4pro_brightness_schedule_inexact">A Ortix Smartwatch megjelenítése az android beállításokon belül az ébresztőknél vagy a fényerőnél. A változások lehet, hogy csak egy órával később jelennek meg</string>
+    <string name="garmin_auth_expired_activity_description">A \'%1$s\' hitelesítési tokene lejárt, ezért egyes funkciók (mint az időjárás és AGPS frissítések) lehet, hogy nem fokgnak működni amíg a hivatalos Garmin applikációval újra nem hitelesíti.\n\nAlternatívaként a Ortix Smartwatch képes arra, hogy hamis hitelesítési válaszokat küldjön vissza az órának. Ne használja ezt az opciót, ha később a hivatalos Garmin appot kívánja majd használni, vagy az internetre akar csatlakozni órájával, mert csak a gyári beállítások visszaállításával lehet majd a hitelesítést megoldani.</string>
+</resources>

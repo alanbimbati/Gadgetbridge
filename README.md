@@ -1,3 +1,10 @@
+> **Ortix Smartwatch** (flavor `astro`, `it.astrobridge.app`) is a **modified, unofficial fork** of [Gadgetbridge](https://codeberg.org/Freeyourgadget/Gadgetbridge). It is not made or
+> supported by the Gadgetbridge project. It adds watch faces for FitCloud/TopStep watches, a home screen, and an
+> optional folder of open files for Syncthing with merge between phones.
+> **Fork modificato e non ufficiale di Gadgetbridge**, non realizzato né assistito dal progetto Gadgetbridge. Aggiunge quadranti per orologi FitCloud/TopStep, una schermata Oggi e una cartella facoltativa di file leggibili per Syncthing. Provata su emulatore, non ancora con un orologio vero.
+>
+> Same licence, AGPL-3.0-or-later. Everything below is Gadgetbridge's own readme.
+
 Gadgetbridge is hosted on [codeberg.org](https://codeberg.org/Freeyourgadget/Gadgetbridge/).
 
 

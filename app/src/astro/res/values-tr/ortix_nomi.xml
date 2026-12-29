@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Generato da tools/ortix/nomi.py: non modificare a mano. -->
+<resources xmlns:tools="http://schemas.android.com/tools" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="activity_db_management_import_export_explanation">Dışa/içe aktarma işlemleri, aygıtınızdaki bir dizine giden aşağıdaki yolu kullanır. Bu dizine diğer Android uygulamaları ve bilgisayarınız tarafından erişilebilir. Ortix Smartwatch\'i kaldırırsanız, bu dizinin ve içerdiği tüm dosyaların silineceğini unutmayın. Veriler şunları içerir:
+\n Export_preference - genel ayarlar
+\n Export_preference_MAC - aygıta özel ayarlar
+\n Ortix Smartwatch - aygıt ve etkinlik veri tabanı
+\n Gadgetbridge_date - bir tarihte dışa aktarılan veri tabanı
+\n * .gpx - GPS kayıtları
+\n * .log - günlük dosyaları
+\nDışa aktarılan dosyalarınızı orada bulmayı (veya içe aktarmak istediğiniz dosyaları oraya yerleştirmeyi) bekleyin:</string>
+    <string name="debugactivity_really_factoryreset">Fabrika ayarlarına sıfırlama yapılması bağlı aygıttaki tüm verileri (destekleniyorsa) silecektir. Xiaomi/Huami aygıtları ayrıca Bluetooth MAC adresini değiştirir, bu nedenle Ortix Smartwatch tarafından yeni bir aygıt olarak görülürler.</string>
+    <string name="discovery_connected_devices_hint">Aygıtınızı bulunabilir hale getirin. Şu anda bağlı aygıtlar muhtemelen keşfedilmeyecek. Konumu (örn. GPS) etkinleştirin. Ortix Smartwatch için Gizlilik Korumasını (Privacy Guard) devre dışı bırakın, çünkü çökebilir ve telefonunuzu yeniden başlatabilir. Birkaç dakika sonra hiçbir aygıt bulunmazsa, mobil aygıtınızı yeniden başlattıktan sonra tekrar deneyin.</string>
+    <string name="miband_firmware_known">Bu ürün yazılımı test edilmiştir ve Ortix Smartwatch ile uyumlu olduğu bilinmektedir.</string>
+    <string name="miband_firmware_unknown_warning">Bu ürün yazılımı test edilmemiştir ve Ortix Smartwatch ile uyumlu olmayabilir.
+\n
+\nKurulması TAVSİYE EDİLMEZ!</string>
+    <string name="pref_summary_custom_deviceicon">Bağlandığında Ortix Smartwatch simgesi yerine aygıta özel bir Android bildirim simgesi göster</string>
+    <string name="pref_summary_datetime_syctimeonconnect">Bağlanırken, Android aygıtında saat veya saat dilimi değiştiğinde ve düzenli aralıklarla saati Ortix Smartwatch aygıt(lar)ıyla eşzamanla</string>
+    <string name="pref_summary_expose_hr">Ortix Smartwatch bağlıyken diğer uygulamaların kalp ritmi verilerine gerçek zamanlı erişmesine izin verir</string>
+    <string name="pref_summary_pebble_enable_applogs">Saat uygulamalarındaki günlüklerin Ortix Smartwatch tarafından günlüğe kaydedilmesine neden olur (yeniden bağlanma gerekir)</string>
+    <string name="pref_title_general_autoconnectonbluetooth">Bluetooth açıkken Ortix Smartwatch aygıt(lar)ına bağlan</string>
+    <string name="pref_title_minimize_priority">Ortix Smartwatch bildirimini gizle</string>
+    <string name="share_log_warning">Ortix Smartwatch\'in sağlık verileri, benzersiz tanımlayıcılar (bir aygıtın MAC adresi gibi), müzik tercihleri vb. dahil ancak bunlarla sınırlı olmamak üzere birçok kişisel bilgiyi günlük dosyalarına kaydettiğini lütfen unutmayın. Dosyayı herkese açık sorun bildirimi olarak göndermeden önce bu dosyayı düzenlemeyi ve bu bilgileri kaldırmayı göz önünde bulundurun.</string>
+    <string name="this_is_a_test_notification_from_gadgetbridge">Bu Ortix Smartwatch üzerinden bir test bildirimidir</string>
+    <string name="gpx_receiver_activity_title">GPX Alıcı Ortix Smartwatch</string>
+    <string name="notification_gps_title">Ortix Smartwatch GPS</string>
+    <string name="pref_show_changelog_summary">Ortix Smartwatch güncellendikten sonra son sürümden bu yana yapılan değişiklik günlüğünü görüntüle</string>
+    <string name="pref_theme_dynamic_colors_explanation">Not: Değişken renkler teması için Android 12 ve üzeri görünüm ayarlarınızda Duvar Kağıdı Renkleri veya Renk Paletini etkinleştirmeniz gerekir. Etkinleştirmezseniz, Ortix Smartwatch öntanımlı Material 3 renklerini kullanacak.</string>
+    <string name="pref_force_connection_type_description">Aygıtınızın Ortix Smartwatch\'e yanıt vermemesi durumunda bağlantı türünü zorlamayı deneyebilirsiniz</string>
+    <string name="prefs_wena3_hint_background_sync">Wena\'nın düzenli aralıklarla Ortix Smartwatch\'in aygıttan etkinlik verilerini indirmesini istemesine izin ver</string>
+    <string name="pref_theme_dynamic_colors_not_available_warning">Değişken renkler aygıtınızda kullanılabilir değil, yalnızca Android 12 ve üstü bu işlevi destekler. Ortix Smartwatch öntanımlı Material 3 renklerini kullanacak.</string>
+    <string name="huawei_trusleep_warning">Uyarı: TruSleep™ tam olarak uygulanmamıştır. Bazı aygıtlarda bu özelliği etkinleştirmek, tüm uyku verilerinin Ortix Smartwatch\'de hafif uyku olarak görünmesine neden olacaktır!</string>
+    <string name="pref_summary_garmin_default_reply_suffix">Ortix Smartwatch\'de ayarlanan son eke ek olarak eklenir</string>
+    <string name="activity_db_management_backup_restore_explanation">İçe/dışa aktarma işlemleri, tüm Ortix Smartwatch ayarlarını, aygıtlarını ve verilerini bir zip dosyasına taşımanıza veya bu dosyadan yedeklemenize olanak tanır.
+\n
+\nBir dosyayı içe aktarmak, var olan tüm verileri, aygıtları ve tercihleri kaldıracak ve bunları tamamen yedekle değiştirecektir.</string>
+    <string name="first_start_overview_desc">Ortix Smartwatch\'in her biri kendi amacına yönelik iki ana ekranı vardır.</string>
+    <string name="first_start_permissions_desc">Ortix Smartwatch\'in tüm işlevlerini yerine getirebilmesi için birçok izne ihtiyacı vardır. Aşağıdaki izinleri ve amaçlarını gözden geçirin.</string>
+    <string name="manual_discharge_summary">devre dışı bırakıldığında (Ortix Smartwatch tarafından desteklenmeyen) harici bir güç ölçücü tarafından kontrol edildiği varsayılır</string>
+    <string name="huawei_sleep_breath_summary">Sessiz bir ortamda nefesinizi değerlendirin. Pil ömrünü etkileyebilir.\nUyarı: Henüz Ortix Smartwatch ile eşzamanlanmadı.</string>
+    <string name="service_notification_collector_service_title">Ortix Smartwatch Bildirim İzleyicisi</string>
+    <string name="prefs_key_enable_deprecated_notificationcollectormonitor_summary">Bildirim izleyicisini açık tutmak için ikinci bir ön plan hizmetinin kullanılmasını zorlar. Ortix Smartwatch bildirim almayı durdurursa bu seçeneği etkinleştirin.\nBunun ikinci bir kalıcı bildirimin gösterilmesine neden olabileceğini lütfen unutmayın.\nDeğişikliği yaptıktan sonra uygulamayı yeniden başlatın.</string>
+    <string name="pref_huawei_features_config_warning_summary">Uyarı: Ortix Smartwatch ve satıcı uygulaması aynı anda kullanılırken bu ayarları etkinleştirmek, satıcı uygulaması ve aygıt işlevselliğinde sorunlara neden olabilir veya geçerli aygıt özelliklerini hiç etkilemeyebilir. Yanlış ülke ayarı, bölgeye göre frekans yapılandırması gibi diğer aygıt ayarlarını etkileyebilir. Kendi sorumluluğunuzda etkinleştirin.\nAygıtın yeniden bağlanması gerekir.</string>
+    <string name="pref_huawei_force_features_settings_summary">Ortix Smartwatch uygulamasında ülkeye özgü ayarları göstermeye zorla.\n Uyarı: Ortix Smartwatch, aygıtın desteklediğini bildirdiği ayarları görüntüler. Bazı ayarların, aygıtınızdaki satıcı uygulaması tarafından kısıtlanabileceğini ve çalışmayabileceğini veya hatalı çalışabileceğini lütfen unutmayın.</string>
+    <string name="qs_tile_label_1">Ortix Smartwatch 1</string>
+    <string name="qs_tile_label_2">Ortix Smartwatch 2</string>
+    <string name="qs_tile_label_3">Ortix Smartwatch 3</string>
+    <string name="qs_tile_label_4">Ortix Smartwatch 4</string>
+    <string name="qs_tile_label_5">Ortix Smartwatch 5</string>
+    <string name="qs_tile_label_6">Ortix Smartwatch 6</string>
+    <string name="qs_tile_label_7">Ortix Smartwatch 7</string>
+    <string name="qs_tile_label_8">Ortix Smartwatch 8</string>
+    <string name="qs_tile_label_9">Ortix Smartwatch 9</string>
+    <string name="qs_tile_label_10">Ortix Smartwatch 10</string>
+    <string name="loyalty_cards_app_not_compatible">Kurulu %1$s sürümü Ortix Smartwatch ile uyumlu değil. Lütfen en son %1$s ve Ortix Smartwatch sürümlerine güncelleyin.</string>
+</resources>

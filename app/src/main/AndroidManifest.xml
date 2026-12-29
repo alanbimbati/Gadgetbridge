@@ -850,6 +850,10 @@
             android:parentActivityName=".activities.debug.DebugActivityV2"
             android:windowSoftInputMode="stateHidden" />
         <activity
+            android:name="it.ortix.smartwatch.ui.SincronizzazioneActivity"
+            android:label="@string/ortix_sincronizzazione"
+            android:parentActivityName=".activities.ControlCenterv2" />
+        <activity
             android:name=".activities.AboutActivity"
             android:label="@string/about_activity_title"
             android:parentActivityName=".activities.ControlCenterv2"
@@ -1297,6 +1301,11 @@
         <activity
             android:name=".activities.dashboard.WidgetInstanceSettingsActivity"
             android:label="@string/pref_dashboard_widget_settings"
+            android:parentActivityName=".activities.ControlCenterv2" />
+
+        <activity
+            android:name=".devices.fitcloud.watchface.AstroFacesActivity"
+            android:exported="false"
             android:parentActivityName=".activities.ControlCenterv2" />
 
         <activity

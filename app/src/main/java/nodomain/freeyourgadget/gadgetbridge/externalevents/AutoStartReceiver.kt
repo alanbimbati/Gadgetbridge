@@ -55,6 +55,7 @@ class AutoStartReceiver : BroadcastReceiver() {
 
         LOG.debug("Enabling periodic zip exporter")
         PeriodicZipExporter.scheduleNextExecution(context)
+        it.ortix.smartwatch.sync.SyncWorker.programma(context)
     }
 
     companion object {

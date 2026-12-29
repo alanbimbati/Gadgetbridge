@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Generato da tools/ortix/nomi.py: non modificare a mano. -->
+<resources xmlns:tools="http://schemas.android.com/tools" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="debugactivity_really_factoryreset">執行重置將刪除連接的設備中所有資料（如果受支持）。小米/華米設備也會更改藍牙 MAC 位址，因此它們顯示為 Ortix Smartwatch 的新設備。</string>
+    <string name="miband_firmware_known">此韌體已經過測試且確認與 Ortix Smartwatch 相容。</string>
+    <string name="pref_title_general_autoconnectonbluetooth">在藍牙開啟時連線到 Ortix Smartwatch 裝置</string>
+    <string name="pref_summary_datetime_syctimeonconnect">當 Android 裝置的時間、時區改變或連線到 Ortix Smartwatch 裝置時，定期同步時間</string>
+    <string name="pref_title_minimize_priority">隱藏 Ortix Smartwatch 通知</string>
+    <string name="miband_firmware_unknown_warning">此韌體未經測試，可能與 Ortix Smartwatch 不相容。
+\n
+\n不建議您安裝它！</string>
+    <string name="activity_db_management_import_export_explanation">匯出/匯入動作將使用這些(見下方)在裝置上的路徑。此資料夾可供其他 Android 應用程式及您的電腦存取。請注意，如果您移除 Ortix Smartwatch，此目錄和所有內含檔案都會被刪除。這些資料包含：
+\n Export_preference - 全域設定
+\n Export_preference_MAC - 裝置額外設定
+\n Ortix Smartwatch - 裝置及活動的資料庫
+\n Gadgetbridge_date - 在某個日期匯出的資料庫
+\n *.gpx - GPS 紀錄
+\n *.log - 記錄檔
+\n您可以在那裏找到已匯出的檔案（或放入要匯入的檔案）：</string>
+    <string name="share_log_warning">請注意，Ortix Smartwatch 可能會記錄包含大量的個人資訊，包括但不限於健康資料、唯一識別碼（如裝置的 MAC 位址）、音樂偏好設定等。在將檔案傳送到公開的問題回報平台之前，請考慮編輯該檔案並刪除這些資訊。</string>
+    <string name="this_is_a_test_notification_from_gadgetbridge">這是一個來自 Ortix Smartwatch 的測試通知</string>
+    <string name="huawei_trusleep_warning">警告：TruSleep™ 尚未完整實作。在部分裝置上啟用此功能，將導致所有睡眠資料在 Ortix Smartwatch 中皆顯示為淺眠!</string>
+    <string name="prefs_wena3_hint_background_sync">允許 Wena 定期請求 Ortix Smartwatch 從設備下載活動數據</string>
+    <string name="pref_summary_custom_deviceicon">當連接時顯示設備特定的 Android 通知圖標，而不是 Ortix Smartwatch 圖標</string>
+    <string name="pref_summary_pebble_enable_applogs">將導致來自手錶應用程式的日誌被Ortix Smartwatch記錄（需要重新連接）</string>
+    <string name="notification_gps_title">Ortix Smartwatch GPS</string>
+    <string name="gpx_receiver_activity_title">GPX 接收器 Ortix Smartwatch</string>
+    <string name="pref_show_changelog_summary">在Ortix Smartwatch更新後顯示自上個版本以來的變更記錄</string>
+    <string name="pref_theme_dynamic_colors_explanation">注意：對於動態顏色主題，您需要在 Android 12 以上的外觀設置中啟用壁紙顏色或顏色調色板。如果不啟用，Ortix Smartwatch 將使用默認的 Material 3 顏色。</string>
+    <string name="pref_force_connection_type_description">如果您的設備對 Ortix Smartwatch 沒有反應，您可以嘗試強制設置連接類型</string>
+    <string name="pref_summary_garmin_default_reply_suffix">附加在Ortix Smartwatch中設置的後綴之外</string>
+    <string name="activity_db_management_backup_restore_explanation">進口/出口操作允許您將所有Ortix Smartwatch設置、設備和數據從zip文件中遷移或備份。
+\n
+\n導入文件將刪除所有現有數據、設備和偏好設置，並完全用備份替換它們。</string>
+    <string name="pref_theme_dynamic_colors_not_available_warning">動態顏色在您的設備上不可用，只有 Android 12 以上的版本支持此功能。Ortix Smartwatch 將使用默認的 Material 3 顏色。</string>
+    <string name="first_start_permissions_desc">Ortix Smartwatch 需要取得很多權限，才能執行所有功能。請查看以下權限及其用途。</string>
+    <string name="location_permission_required">此功能需要位置權限。若要允許 Ortix Smartwatch 在背景執行時進行更新，請在下一個畫面開啟「權限」&gt;「位置」，並選取「一律允許」。</string>
+    <string name="pref_summary_do_not_archive_activity_data">不在裝置上將活動標記為已同步。在 Ortix Smartwatch 與其他應用程式搭配使用時很有用。這可能會導致手錶空間用盡且／或無法正常同步。</string>
+    <string name="watchface_install_resolution_matches">錶面解析度符合此裝置。此錶面可能相容，但 Ortix Smartwatch 無法確認。不同裝置的錶面可能會使您的裝置變磚。</string>
+    <string name="watchface_install_aspect_ratio_matches">錶面預覽符合此裝置的螢幕。此錶面可能相容，但 Ortix Smartwatch 無法確認。不同裝置的錶面可能會使您的裝置變磚。</string>
+    <string name="watchface_install_compatibility_unknown">Ortix Smartwatch 無法確認此錶面是否與此裝置相容。不同裝置的錶面可能會使您的裝置變磚。</string>
+    <string name="stratos4pro_pref_scientific_sleep_summary">在手錶上記錄詳細的睡眠階段。Ortix Smartwatch 會從此處讀取睡眠資料，因此將其關閉將停止同步睡眠階段。</string>
+</resources>

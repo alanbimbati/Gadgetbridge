@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string translatable="false" name="pebble_content_provider">com.getpebble.android.astrobridge.provider</string>
+    <string translatable="false" name="app_name">Ortix Smartwatch</string>
+    <string translatable="false" name="title_activity_controlcenter">Ortix Smartwatch</string>
+    <string translatable="false" name="ortix_prima_scheda">oggi</string>
+    <string translatable="false" name="ortix_sorgenti">Ortix Smartwatch: https://github.com/alanbimbati/Gadgetbridge\nGadgetbridge: https://codeberg.org/Freeyourgadget/Gadgetbridge\nhttps://gadgetbridge.org</string>
+</resources>

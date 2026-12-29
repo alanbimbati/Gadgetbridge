@@ -66,7 +66,6 @@ import org.slf4j.LoggerFactory;
 
 import java.io.Serializable;
 import java.util.ArrayList;
-import java.util.Arrays;
 import java.util.EnumSet;
 import java.util.HashMap;
 import java.util.List;
@@ -75,6 +74,9 @@ import java.util.Map;
 import java.util.Objects;
 import java.util.Set;
 
+import it.ortix.smartwatch.OrtixApp;
+import it.ortix.smartwatch.ui.OggiFragment;
+import it.ortix.smartwatch.ui.SincronizzazioneActivity;
 import nodomain.freeyourgadget.gadgetbridge.GBApplication;
 import nodomain.freeyourgadget.gadgetbridge.R;
 import nodomain.freeyourgadget.gadgetbridge.activities.dashboard.data.DashboardPreferences;
@@ -117,7 +119,9 @@ public class ControlCenterv2 extends AppCompatActivity
     enum NavTab {
         DASHBOARD("dashboard", R.id.bottom_nav_dashboard, R.string.bottom_nav_dashboard, R.drawable.ic_dashboard),
         WORKOUTS("workouts",   R.id.bottom_nav_workouts,  R.string.bottom_nav_workouts,  R.drawable.ic_activity_running),
-        DEVICES("devices",     R.id.bottom_nav_devices,   R.string.bottom_nav_devices,   R.drawable.ic_devices_other);
+        DEVICES("devices",     R.id.bottom_nav_devices,   R.string.bottom_nav_devices,   R.drawable.ic_devices_other),
+        // Last on purpose: the ordinals are the ids of the pages
+        OGGI("oggi",           R.id.bottom_nav_oggi,      R.string.bottom_nav_oggi,      R.drawable.ic_watch);
 
         final String key; final int itemId, titleRes, iconRes;
         NavTab(String key, int itemId, int titleRes, int iconRes) {
@@ -240,7 +244,7 @@ public class ControlCenterv2 extends AppCompatActivity
         }
 
         GBPrefs prefs = GBApplication.getPrefs();
-        List<String> mainScreensPref = prefs.getList("main_screens", Arrays.asList("dashboard", "workouts", "devices"));
+        List<String> mainScreensPref = prefs.getList("main_screens", OrtixApp.SCHEDE);
         final List<NavTab> tabs = new ArrayList<>();
         Set<NavTab> seen = EnumSet.noneOf(NavTab.class);
         for (String token : mainScreensPref) {
@@ -292,7 +296,7 @@ public class ControlCenterv2 extends AppCompatActivity
     }
 
     private void selectDefaultTab() {
-        String key = GBApplication.getPrefs().getString("default_main_screen", "dashboard");
+        String key = GBApplication.getPrefs().getString("default_main_screen", OrtixApp.PRIMA);
         selectTab(NavTab.fromKey(key));
     }
 
@@ -333,6 +337,12 @@ public class ControlCenterv2 extends AppCompatActivity
         // Initialize drawer
         NavigationView drawerNavigationView = findViewById(R.id.nav_view);
         drawerNavigationView.setNavigationItemSelectedListener(this);
+        if (OrtixApp.ATTIVA) {
+            // Donations go to the project this app comes from
+            drawerNavigationView.getMenu().findItem(R.id.donation_link).setTitle(R.string.ortix_dona);
+        } else {
+            drawerNavigationView.getMenu().removeItem(R.id.action_ortix_sync);
+        }
 
         View navigationHeaderView = drawerNavigationView.getHeaderView(0).findViewById(R.id.drawer_header);
         final int headerPaddingLeft = navigationHeaderView.getPaddingLeft();
@@ -621,6 +631,9 @@ public class ControlCenterv2 extends AppCompatActivity
             final Intent dbIntent = new Intent(this, DataManagementActivity.class);
             startActivity(dbIntent);
             return false;
+        } else if (itemId == R.id.action_ortix_sync) {
+            startActivity(new Intent(this, SincronizzazioneActivity.class));
+            return false;
         } else if (itemId == R.id.device_action_discover) {
             launchDiscoveryActivity();
             return false;
@@ -693,6 +706,7 @@ public class ControlCenterv2 extends AppCompatActivity
         public Fragment createFragment(int position) {
             return switch (visibleTabs.get(position)) {
                 case DASHBOARD -> new DashboardFragment();
+                case OGGI -> new OggiFragment();
                 case WORKOUTS -> new WorkoutListFragment();
                 default -> new DevicesFragment();
             };

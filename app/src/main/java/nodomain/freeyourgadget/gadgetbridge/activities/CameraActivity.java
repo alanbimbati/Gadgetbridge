@@ -187,7 +187,7 @@ public class CameraActivity extends AbstractGBActivity {
 
     private void takePicture() {
         ContentValues contentValues = new ContentValues();
-        contentValues.put(MediaStore.Images.Media.TITLE, "Gadgetbridge photo");
+        contentValues.put(MediaStore.Images.Media.TITLE, getString(R.string.app_name) + " photo");
         contentValues.put(MediaStore.Images.Media.MIME_TYPE, "image/jpeg");
 
         ImageCapture.OutputFileOptions outputFileOptions = new ImageCapture.OutputFileOptions.Builder(

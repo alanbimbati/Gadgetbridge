@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Generato da tools/ortix/nomi.py: non modificare a mano. -->
+<resources xmlns:tools="http://schemas.android.com/tools" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="miband_firmware_known">Diese Firmware wurde getestet und ist mit Ortix Smartwatch kompatibel.</string>
+    <string name="miband_firmware_unknown_warning">Diese Firmware/AGPS-Bundle wurde nicht getestet und ist möglicherweise nicht mit Ortix Smartwatch kompatibel.\n\nDas Flashen wird ausdrücklich nicht empfohlen!</string>
+    <string name="pref_title_general_autoconnectonbluetooth">Verbindung mit Ortix Smartwatch-Gerät(en) herstellen, wenn Bluetooth eingeschaltet ist</string>
+    <string name="pref_summary_datetime_syctimeonconnect">Synchronisierung der Zeit mit dem/den Ortix Smartwatch-Gerät(en), wenn eine Verbindung hergestellt wird, und wenn sich die Zeit oder die Zeitzone auf dem Android-Gerät ändert, sowie in regelmäßigen Abständen</string>
+    <string name="pref_title_minimize_priority">Ortix Smartwatch-Benachrichtigung ausblenden</string>
+    <string name="pref_summary_pebble_enable_applogs">Smartwatch-App-Logs werden von Ortix Smartwatch erfasst (erneute Verbindung nötig)</string>
+    <string name="this_is_a_test_notification_from_gadgetbridge">Dies ist eine Testbenachrichtigung von Ortix Smartwatch</string>
+    <string name="discovery_connected_devices_hint">Mache dein Gerät auffindbar. Derzeit verbundene Geräte werden wahrscheinlich nicht erkannt. Aktiviere die Standortbestimmung (zum Beispiel GPS). Deaktiviere Privacy Guard für Ortix Smartwatch, da er zu Abstürzen und Neustarts deines Telefons führen kann. Wenn nach einigen Minuten kein Gerät erkannt wird, versuche es nach dem Neustart deines mobilen Gerätes erneut.</string>
+    <string name="pref_summary_keep_data_on_device">Behält Aktivitätsdaten auch nach der Synchronisierung auf dem Gerät. Nützlich, wenn Ortix Smartwatch mit anderen Apps verwendet wird. Kann zu Speicherproblemen oder Synchronisierungsfehlern führen.</string>
+    <string name="activity_db_management_import_export_explanation">Die Export-/Importvorgänge verwenden den folgenden Pfad (siehe unten) zu einem Verzeichnis auf deinem Gerät. Auf dieses Verzeichnis können andere Android-Apps und dein Computer zugreifen. Beachte, dass dieses Verzeichnis und alle enthaltenen Dateien gelöscht werden, wenn du Ortix Smartwatch deinstallierst. Die Daten umfassen:
+\n Export_preference - globale Einstellungen
+\n Export_preference_MAC - gerätespezifische Einstellungen
+\n Ortix Smartwatch - Geräte- und Aktivitätsdatenbank
+\n Gadgetbridge_date - Datenbank, die an einem Datum exportiert wurde
+\n * .gpx - GPS-Aufzeichnungen
+\n * .log - Protokolldateien
+\nDie exportierten Dateien (oder die Dateien, die du importieren möchtest) findest du dort:</string>
+    <string name="share_log_warning">Bitte beachte, in den Protokolldateien von Ortix Smartwatch können personenbezogene Informationen enthalten sein. Dies können Gesundheitsdaten, eindeutige Identifikatoren (wie die MAC-Adresse eines Geräts), Musikpräferenzen und mehr sein. Erwäge die Datei zu bearbeiten und diese Informationen zu entfernen, bevor du die Datei in einem Fehlerbericht öffentlich zur Verfügung stellst.</string>
+    <string name="pref_summary_expose_hr">Ermöglicht anderen Anwendungen den Zugriff auf HR-Daten in Echtzeit, während Ortix Smartwatch verbunden ist</string>
+    <string name="pref_summary_custom_deviceicon">Zeige ein gerätespezifisches Android-Benachrichtigungssymbol anstelle des Ortix Smartwatch-Symbols, wenn eine Verbindung besteht</string>
+    <string name="gpx_receiver_activity_title">GPX-Empfänger Ortix Smartwatch</string>
+    <string name="notification_gps_title">Ortix Smartwatch GPS</string>
+    <string name="pref_show_changelog_summary">Anzeige des Änderungsprotokolls seit der letzten Version, nachdem Ortix Smartwatch aktualisiert wurde</string>
+    <string name="pref_theme_dynamic_colors_not_available_warning">Dynamische Farben sind auf deinem Gerät nicht verfügbar, nur Android 12+ unterstützt diese Funktion. Ortix Smartwatch verwendet die Standardfarben von Material 3.</string>
+    <string name="pref_theme_dynamic_colors_explanation">Hinweis: Für das Design mit dynamischen Farben musst du Hintergrundbildfarben oder Farbpalette in deinen Android 12+ Darstellungseinstellungen aktivieren. Wenn du das nicht tust, wird Ortix Smartwatch die Standardfarben von Material 3 verwenden.</string>
+    <string name="prefs_wena3_hint_background_sync">Erlaube Wena, Ortix Smartwatch in regelmäßigen Abständen aufzufordern, Aktivitätsdaten vom Gerät herunterzuladen</string>
+    <string name="pref_force_connection_type_description">Du kannst versuchen, den Verbindungstyp zu erzwingen, falls dein Gerät nicht auf Ortix Smartwatch reagiert</string>
+    <string name="info_menu_structure_set">JSON-Menüstruktur in Ortix Smartwatch gesetzt</string>
+    <string name="prompt_restart_gadgetbridge">Bitte Ortix Smartwatch neu starten, damit es wirksam wird.</string>
+    <string name="pref_summary_garmin_default_reply_suffix">Zusätzlich zu dem in Ortix Smartwatch eingestellten Suffix angefügt</string>
+    <string name="activity_db_management_backup_restore_explanation">Das Sichern und Wiederherstellen ermöglicht es, alle Ortix Smartwatch-Einstellungen, -Geräte und -Daten mittels ZIP-Datei zu migrieren oder zu sichern.\n\nBeim Wiederherstellen werden alle bestehenden Daten, Geräte und Einstellungen entfernt und vollständig durch die Sicherung ersetzt.</string>
+    <string name="first_start_permissions_desc">Ortix Smartwatch braucht für viele Berechtigungen, damit alle Funktionen funktionieren. Überprüfe die Berechtigungen und ihre Zwecke unten.</string>
+    <string name="first_start_overview_desc">Ortix Smartwatch hat zwei Hauptansichten, welche jeweils ihren eigenen Zweck haben.</string>
+    <string name="manual_discharge_summary">Wenn deaktiviert, wird davon ausgegangen, dass die Entladung intelligent von einem externen Stromzähler gesteuert wird (nicht von Ortix Smartwatch unterstützt)</string>
+    <string name="service_notification_collector_service_title">Ortix Smartwatch Benachrichtigungsmonitor</string>
+    <string name="pref_printer_print_received_text">Text zum Drucken an Ortix Smartwatch gesendet</string>
+    <string name="huawei_sleep_breath_summary">Bewerte deine Atmung in einer ruhigen Umgebung. Kann die Akkulaufzeit beeinträchtigen.\nWarnung: Noch nicht mit Ortix Smartwatch synchronisiert.</string>
+    <string name="pref_huawei_features_config_warning_summary">Warnung: Das Aktivieren dieser Einstellungen, während sowohl Ortix Smartwatch als auch die Hersteller-App verwendet werden, kann zu Problemen mit der Hersteller-App oder der Gerätefunktion führen – oder unter Umständen keine Wirkung haben. Eine falsche Länderauswahl kann andere Geräteeinstellungen beeinflussen, z. B. regionsabhängige Frequenzkonfigurationen. Aktivierung auf eigene Verantwortung.\nEin erneutes Verbinden des Geräts ist erforderlich.</string>
+    <string name="pref_huawei_force_features_settings_summary">Anzeige landesspezifischer Einstellungen in der Ortix Smartwatch-App erzwingen.\nWarnung: Ortix Smartwatch zeigt die vom Gerät als unterstützt gemeldeten Einstellungen an. Einige davon können jedoch von der Hersteller-App eingeschränkt sein und möglicherweise nicht oder nur fehlerhaft funktionieren.</string>
+    <string name="pref_health_connect_disable_notice">Um Health Connect Export zu deaktivieren, entferne alle Berechtigungen von Ortix Smartwatch aus der Health Connect App</string>
+    <string name="health_connect_permissions_rationale_message">Ortix Smartwatch sammelt Daten von deinen Geräten und gibt diese mit deiner Zustimmung an Health Connect weiter. Diese Daten werden auf deinem Gerät gespeichert und nicht an Dritte weitergegeben.</string>
+    <string name="health_connect_all_denied">Alle Health Connect-Berechtigungen für die Datentypen von Ortix Smartwatch wurden verweigert oder widerrufen.</string>
+    <string name="health_connect_prompt_full_dao_reset">Alle Health Connect-Berechtigungen für Ortix Smartwatch wurden widerrufen. Hast du auch alle Daten gelöscht? Wenn ja, kannst du durch Zurücksetzen des Synchronisierungsverlaufs alle alten Daten erneut synchronisieren, wenn du die Berechtigungen erneut erteilst.</string>
+    <string name="health_connect_sleep_session_notes">Schlafdaten vom Ortix Smartwatch-Gerät: %1$s.</string>
+    <string name="intent_api_allow_global_settings_summary">Erlauben Sie Drittanbieter-Apps, globale Ortix Smartwatch-Einstellungen festzulegen. Bitte starten Sie Ortix Smartwatch neu, damit die Änderungen wirksam werden.</string>
+    <string name="loyalty_cards_app_not_compatible">Die installierte Version von %1$s ist nicht mit Ortix Smartwatch kompatibel. Bitte aktualisiere %1$s und Ortix Smartwatch auf die aktuelle Version.</string>
+    <string name="loyalty_cards_app_permissions_summary">Ortix Smartwatch benötigt Leserechte für die %1s Karten, um sie zu synchronisieren. Tippe auf diese Taste, um die Berechtigungen zu erteilen.</string>
+    <string name="qs_tile_label_6">Ortix Smartwatch 6</string>
+    <string name="qs_tile_label_5">Ortix Smartwatch 5</string>
+    <string name="qs_tile_label_1">Ortix Smartwatch 1</string>
+    <string name="qs_tile_label_2">Ortix Smartwatch 2</string>
+    <string name="qs_tile_label_3">Ortix Smartwatch 3</string>
+    <string name="qs_tile_label_4">Ortix Smartwatch 4</string>
+    <string name="qs_tile_label_7">Ortix Smartwatch 7</string>
+    <string name="qs_tile_label_8">Ortix Smartwatch 8</string>
+    <string name="qs_tile_label_9">Ortix Smartwatch 9</string>
+    <string name="qs_tile_label_10">Ortix Smartwatch 10</string>
+</resources>

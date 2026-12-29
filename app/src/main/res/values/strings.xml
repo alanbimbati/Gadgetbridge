@@ -2561,6 +2561,7 @@
     <string name="devicetype_ak102" translatable="false">AK102</string>
     <string name="devicetype_ak75_pro" translatable="false">AK75 PRO</string>
     <string name="devicetype_ak86" translatable="false">AK86</string>
+    <string name="devicetype_ef14" translatable="false">EF14</string>
     <string name="devicetype_domyos_t540" translatable="false">Domyos T540</string>
     <string name="devicetype_concept2_pm5" translatable="false">Concept2 PM5</string>
     <string name="devicetype_even_realities_g1" translatable="false">Even Realities G1</string>
@@ -6922,4 +6923,34 @@ The result is the average of all the measurements.</string>
     <string name="magic_touch_head_init_title">Massage head init</string>
     <string name="magic_touch_unplug_charger">Unplug the charger to control the massager</string>
     <string name="magic_touch_turn_on_first">Turn the massager on first</string>
+    <string name="fitcloud_dial_installing">Installing watch face…</string>
+    <string name="fitcloud_dial_done">Watch face installed</string>
+    <string name="fitcloud_dial_failed">Watch face install failed: %s</string>
+    <string name="fitcloud_dial_ready">The watch face will replace the one in the first free slot of the watch.</string>
+    <string name="fitcloud_dial_busy">A watch face is already being installed</string>
+    <string name="fitcloud_dial_bad_file">This file is not a FitCloud watch face (missing TOPSTEP header)</string>
+    <string name="fitcloud_dial_transport_unsupported">This watch does not offer the TopStep OTA channel, so watch faces cannot be sent yet</string>
+    <string name="fitcloud_dial_watch_refused">The watch is not ready for a watch face (code %d)</string>
+    <string name="prefs_find_phone_torch">Find phone turns on the flashlight</string>
+    <string name="prefs_find_phone_torch_summary">"Find phone" on the watch toggles the phone flashlight instead of ringing</string>
+    <string name="astro_faces_title">Watch faces</string>
+    <string name="astro_face_astrolabe">Astrolabe (your latitude)</string>
+    <string name="astro_face_orloj">Prague astronomical clock</string>
+    <string name="astro_face_moon">Moon phase</string>
+    <string name="astro_face_gleason">Gleason map</string>
+    <string name="astro_face_astrolabe_desc">The sky above you on an astrolabe, with the Sun, the Moon and the bright stars</string>
+    <string name="astro_face_orloj_desc">The dial of the Prague astronomical clock, with Italian and Babylonian hours</string>
+    <string name="astro_face_moon_desc">Phase, sign and days to the next full and new Moon</string>
+    <string name="astro_face_gleason_desc">The polar map with your position, day and night, the Sun, the Moon and the cardinal points</string>
+    <string name="astro_face_gallery_hint">Tap for a preview, long-press to put it on your wrist right away</string>
+    <string name="astro_face_on_watch">On your wrist</string>
+    <string name="astro_face_sending_named">Sending %s to the watch…</string>
+    <string name="astro_face_send">Send to watch</string>
+    <string name="astro_face_preparing">Preparing the watch face…</string>
+    <string name="astro_face_sent">Sent: follow the progress in the notification</string>
+    <string name="astro_face_error">Could not send: %s</string>
+    <string name="astro_face_no_dial_info">The watch has not reported its screen type yet: reconnect it and try again</string>
+    <string name="astro_face_no_template">TopStep has no custom-face template for this watch (screen %1$d, tool %2$s)</string>
+    <string name="astro_face_template_download_failed">Could not download the face template: %s</string>
+    <string name="astro_face_not_connected">Connect the watch first</string>
 </resources>

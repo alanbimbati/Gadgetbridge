@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Generato da tools/ortix/nomi.py: non modificare a mano. -->
+<resources xmlns:tools="http://schemas.android.com/tools" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="miband_firmware_unknown_warning">Ce micrologiciel n\'a pas été testé et peut ne pas être compatible avec Ortix Smartwatch. 
+\n 
+\nIl n\'est PAS conseillé de le flasher!</string>
+    <string name="pref_summary_custom_deviceicon">Afficher une icône de notification Android spécifique à l\'appareil à la place de l\'icône Ortix Smartwatch lors de la connexion</string>
+    <string name="notification_channel_high_priority_name">Priorité haute des notifications Ortix Smartwatch</string>
+    <string name="pref_summary_expose_hr">Permettre aux autres applis d\'accéder aux données de fréquence cardiaque en temps réel lorsque Ortix Smartwatch est connecté</string>
+    <string name="notification_channel_name">Notifications de Ortix Smartwatch</string>
+    <string name="debugactivity_really_factoryreset">Une réinitialisation effacera toutes les données de l\'appareil connecté (si supporté). Les appareils Xiaomi/Huami modifient également l\'adresse MAC Bluetooth, de sorte qu\'ils apparaissent comme de nouveaux appareils dans Ortix Smartwatch.</string>
+    <string name="share_log_warning">Veuillez garder à l\'esprit que les fichiers logs de Ortix Smartwatch peuvent contenir des tas d\'informations personnelles, incluant entre autre des données relatives à la santé, des identifiants uniques (telles que des adresses MAC), des préférences musicales, etc. Pensez à modifier le fichier et retirer ces informations personnelles avant toute publication sur un rapport de bug public.</string>
+    <string name="discovery_connected_devices_hint">Mettez votre appareil en mode visible. Les appareils déjà connectés ne seront pas visibles. Sur Android 6 ou supérieur, vous devez activer la localisation (ex. GPS). Désactivez Privacy Guard pour Ortix Smartwatch, il pourrait stopper et redémarrer votre téléphone. Si votre appareil n\'est pas visible après 2 minutes, réessayez après avoir redémarré votre téléphone.</string>
+    <string name="this_is_a_test_notification_from_gadgetbridge">Ceci est un test de notification venant de Ortix Smartwatch</string>
+    <string name="pref_summary_pebble_enable_applogs">Ceci permettra à Ortix Smartwatch de conserver les logs des Watch App (requiert une reconnexion)</string>
+    <string name="pref_title_minimize_priority">Masquer la notification de Ortix Smartwatch</string>
+    <string name="miband_firmware_known">Ce micrologiciel a été testé et est connu pour être compatible avec Ortix Smartwatch.</string>
+</resources>

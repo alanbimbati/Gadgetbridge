@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Generato da tools/ortix/nomi.py: non modificare a mano. -->
+<resources xmlns:tools="http://schemas.android.com/tools" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="miband_firmware_known">Tento firmware bol testovaný a je kompatibilný s Ortix Smartwatch.</string>
+    <string name="miband_firmware_unknown_warning">Tento firmware nebol testovaný a nemusí byť kompatibilný s Ortix Smartwatch.
+\n
+\nNedoporučujeme ho nahrávať do Mi Band!</string>
+    <string name="pref_title_minimize_priority">Skryť upozornenia Ortix Smartwatch</string>
+    <string name="pref_summary_pebble_enable_applogs">Spôsobí, že logy z aplikácií v hodinkách budú zaznamenávané aplikáciou Ortix Smartwatch (vyžaduje opätovné pripojenie)</string>
+    <string name="this_is_a_test_notification_from_gadgetbridge">Toto je upozornenie z Ortix Smartwatch</string>
+    <string name="discovery_connected_devices_hint">Nastavte svoje zariadenie pre vyhľadanie. Už pripojené zariadenia nebudú vyhľadané. Zapnite lokalizáciu (GPS) na mobiloch s Androidom 6 a vyšším. Vypnite stráženie súkromia pre Ortix Smartwatch, pretože môže spôsobiť nestabilitu mobilu. Ak nie je zariadenie vyhľadané v priebehu niekoľkých minút, skúste to znovu po reštarte mobilu.</string>
+    <string name="notification_channel_name">Ortix Smartwatch upozornenia</string>
+</resources>

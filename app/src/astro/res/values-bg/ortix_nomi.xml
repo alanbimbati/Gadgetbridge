@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Generato da tools/ortix/nomi.py: non modificare a mano. -->
+<resources xmlns:tools="http://schemas.android.com/tools" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="miband_firmware_known">Този firmware е тестван и е съвместим с Ortix Smartwatch.</string>
+    <string name="miband_firmware_unknown_warning">Този firmware не е тестван и може де не е съвместим с Ortix Smartwatch. 
+\n 
+\nНЕ СЕ ПРЕПОРЪЧВА да го инсталирате!</string>
+    <string name="pref_title_general_autoconnectonbluetooth">Свързване с Ortix Smartwatch устройството при включване на Bluetoooth</string>
+    <string name="pref_title_minimize_priority">Скрий Ortix Smartwatch известието</string>
+    <string name="pref_summary_pebble_enable_applogs">Логовете от приложенията на часовника ще се записват от Ortix Smartwatch (изисква се повторно свързване)</string>
+    <string name="this_is_a_test_notification_from_gadgetbridge">Това е тестово известие от Ortix Smartwatch</string>
+    <string name="discovery_connected_devices_hint">Направете устройството си откриваемо. В момента свързаните устройства вероятно няма да бъдат открити. Активирайте местоположението (e.g. GPS) на Android 6+. Изключете Disable Privacy Guard for Ortix Smartwatch, защото той може да блокира или рестартира телефона. Ако до няколко минути не бъде открито устройство, рестартирайте телефона и опитайте отново.</string>
+</resources>

@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Generato da tools/ortix/nomi.py: non modificare a mano. -->
+<resources xmlns:tools="http://schemas.android.com/tools" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="miband_firmware_known">Tento firmware byl otestován a je kompatibilní s aplikací Ortix Smartwatch.</string>
+    <string name="miband_firmware_unknown_warning">Tento firmware nebyl otestován a nemusí být kompatibilní s aplikací Ortix Smartwatch.
+\n
+\nNEDOPORUČUJEME jej flashovat!</string>
+    <string name="pref_title_general_autoconnectonbluetooth">Připojit Ortix Smartwatch k zařízením při zapnutí Bluetooth</string>
+    <string name="pref_title_minimize_priority">Skrýt oznámení Ortix Smartwatch</string>
+    <string name="pref_summary_pebble_enable_applogs">Protokoly aplikací hodinek budou zapisovány aplikací Ortix Smartwatch (vyžaduje opětovné připojení)</string>
+    <string name="this_is_a_test_notification_from_gadgetbridge">Toto je testovací oznámení z Ortix Smartwatch</string>
+    <string name="discovery_connected_devices_hint">Nastavte své zařízení jako viditelné. Již připojená zařízení nejspíše nebudou nalezena. Povolte polohu (GPS). Vypněte hlídání soukromí (Privacy Guard) pro Ortix Smartwatch, protože může způsobit nestabilitu telefonu. Pokud nebude zařízení nalezeno během několika minut, zkuste to znovu po restartu telefonu.</string>
+    <string name="activity_db_management_import_export_explanation">Operace s databází použijí následující cestu (viz níže) ke složce v zařízení. Tato složka je dostupná pro ostatní aplikace Androidu a váš počítač. Nezapomeňte, že tato složka a její obsah jsou vymazány při odinstalaci Ortix Smartwatch. Soubory obsahují:\n Export_preference - globální nastavení\n Export_preference_MAC - nastavení specifická pro zařízení\n Ortix Smartwatch - databáze zařízení a aktivit\n Gadgetbridge_date - databáze exportována k datu\n *.gpx - GPS záznamy\n *.log - log soubory\nExportovaná data (nebo místo pro import dat) naleznete zde:</string>
+    <string name="share_log_warning">Nezapomeňte prosím, že ladicí záznamy Ortix Smartwatch mohou obsahovat osobní informace, zahrnující například zdravotní data, identifikátory (například adresu MAC), hudební preference a podobně. Tyto informace můžete vymazat před odesláním souboru do veřejného hlášení o chybě.</string>
+    <string name="debugactivity_really_factoryreset">Uvedení do továrního nastavení smaže z připojeného zařízení všechna data (je-li toto podporováno). Xiaomi/Huami také provedou změnu Bluetooth MAC adresy a budou se pro Ortix Smartwatch tvářit jako nová zařízení.</string>
+    <string name="pref_summary_expose_hr">Umožní ostatním aplikacím přistupovat k datům čidla srdečního tepu dokud Ortix Smartwatch běží</string>
+    <string name="pref_summary_custom_deviceicon">V notifikační liště Androidu zobrazit ikonu konkrétního připojeného zařízení namísto ikony Ortix Smartwatch</string>
+    <string name="gpx_receiver_activity_title">GPX přijímač Ortix Smartwatch</string>
+    <string name="notification_gps_title">Ortix Smartwatch GPS</string>
+    <string name="pref_show_changelog_summary">Zobrazí seznam změn od poslední aktualizace Ortix Smartwatch</string>
+    <string name="pref_theme_dynamic_colors_not_available_warning">Dynamické barvy nejsou ve vašem zařízení k dispozici , tato funkce je dostupná pouze od Androidu 12+. Ortix Smartwatch použije výchozí barvy Material 3.</string>
+    <string name="pref_theme_dynamic_colors_explanation">Poznámka: pro využití barev dynamického tématu je nutno povolit barvy tapety nebo barevné palety v nastavení stylu Androidu 12+. V opačném případě použije Ortix Smartwatch výchozí barvy Material 3.</string>
+    <string name="pref_force_connection_type_description">Můžete zkusit vynutit typ spojení, pokud vaše zařízení neodpovídá aplikaci Ortix Smartwatch</string>
+    <string name="huawei_trusleep_warning">Varování: funkce TruSleep™ není plně implementována. Její povolení způsobí v Ortix Smartwatch u některých zařízení zobrazení všech dat o spánku jako lehký spánek!</string>
+    <string name="prefs_wena3_hint_background_sync">Povolit Wena pravidelně žádat Ortix Smartwatch o stažení dat aktivit ze zařízení</string>
+    <string name="pref_summary_garmin_default_reply_suffix">Přidáno navíc k příponě nastavené v Ortix Smartwatch</string>
+    <string name="activity_db_management_backup_restore_explanation">Operace importu/exportu umožňují migrovat nebo zálohovat všechna nastavení Ortix Smartwatch, zařízení a data do a ze souboru zip.
+\n
+\nImportováním souboru odstraníte všechna existující data, zařízení a předvolby a kompletně je nahradíte zálohou.</string>
+    <string name="first_start_overview_desc">Ortix Smartwatch má dva hlavní pohledy, každý s vlastním účelem.</string>
+    <string name="first_start_permissions_desc">Ortix Smartwatch potřebuje k provádění všech svých funkcí velké množství oprávnění. Níže si prohlédněte jednotlivá oprávnění a jejich účel.</string>
+    <string name="manual_discharge_summary">pokud je vypnuto, předpokládá se inteligentní vybíjení řízené externím měřičem spotřeby (není podporováno aplikací Ortix Smartwatch)</string>
+    <string name="service_notification_collector_service_title">Monitor oznámení Ortix Smartwatch</string>
+    <string name="prefs_key_enable_deprecated_notificationcollectormonitor_summary">Vynutí použití druhé služby na popředí pro udržení monitoru oznámení v provozu. Tuto možnost aktivujte, pokud Ortix Smartwatch přestal přijímat oznámení.\nUpozorňujeme, že funkce může způsobit zobrazení druhého trvalého oznámení.\nPo přepnutí restartujte aplikaci.</string>
+    <string name="pref_printer_print_received_text">Vytisknout text sdílený do Ortix Smartwatch</string>
+    <string name="huawei_sleep_breath_summary">Sledujte své dýchání v tichém prostředí. Může ovlivnit výdrž baterie.\nVarování: zatím není synchronizováno s Ortix Smartwatch.</string>
+    <string name="pref_huawei_features_config_warning_summary">Varování: Povolení těchto nastavení, když používáte Ortix Smartwatch i aplikace výrobce, může způsobit problémy s aplikací výrobce a funkcionalitou zařízení, případně nebudete moci vůbec ovládat aktuální zařízení. Nastavení nesprávné země může ovlivnit další nastavení zařízení, například nastavení frekvence založené na oblasti apod. Povolte na vlastní nebezpečí.\nJe vyžadováno opětovné připojení k zařízení.</string>
+    <string name="pref_huawei_force_features_settings_summary">Vynutit zobrazení nastavení specifických pro země v aplikaci Ortix Smartwatch.\n Varování: Ortix Smartwatch zobrazí nastavení, která vaše zařízení nahlásí jako podporovaná. Upozorňujeme, že některá nastavení mohou být omezena aplikací výrobce na vašem zařízení a nemusí fungovat, nebo mohou fungovat nesprávně.</string>
+    <string name="pref_health_connect_disable_notice">Pro zakázání exportu do služby Health Connect odstraňte všechna oprávnění aplikace Ortix Smartwatch z aplikace Health Connect</string>
+    <string name="health_connect_permissions_rationale_message">Aplikace Ortix Smartwatch sbírá data z vašich zařízení a s vaším svolením je sdílí se službou Health Connect. Tato data jsou uložena na vašem zařízení a nejsou sdílena s žádnými třetími stranami.</string>
+    <string name="health_connect_all_denied">Všechna oprávnění služby Health Connect pro typy dat aplikace Ortix Smartwatch byla zamítnuta nebo odvolána.</string>
+    <string name="health_connect_prompt_full_dao_reset">Všechna oprávnění služby Health Connect pro aplikaci Ortix Smartwatch byla odvolána. Smazali jste také všechna data? Pokud ano, resetování historie synchronizace umožní opětovnou synchronizaci starých dat, pokud opět udělíte oprávnění.</string>
+    <string name="health_connect_sleep_session_notes">Data o spánku ze zařízení Ortix Smartwatch: %1$s.</string>
+    <string name="intent_api_allow_global_settings_summary">Povolit aplikacím třetích stran nastavovat globální nastavení Ortix Smartwatch skrze intenty. Pro použití změny restartujte Ortix Smartwatch.</string>
+    <string name="loyalty_cards_app_not_compatible">Nainstalovaná verze aplikace %1$s není kompatibilní s Ortix Smartwatch. Aktualizujte prosím aplikacei %1$s a Ortix Smartwatch na nejnovější verze.</string>
+    <string name="loyalty_cards_app_permissions_summary">Ortix Smartwatch potřebuje oprávnění aplikace %1s ke čteníkaret pro jejich synchronizaci. Klepněte na toto tlačítko pro jejich udělení.</string>
+    <string name="qs_tile_label_1">Ortix Smartwatch 1</string>
+    <string name="qs_tile_label_2">Ortix Smartwatch 2</string>
+    <string name="qs_tile_label_3">Ortix Smartwatch 3</string>
+    <string name="qs_tile_label_4">Ortix Smartwatch 4</string>
+    <string name="qs_tile_label_5">Ortix Smartwatch 5</string>
+    <string name="qs_tile_label_6">Ortix Smartwatch 6</string>
+    <string name="qs_tile_label_7">Ortix Smartwatch 7</string>
+    <string name="qs_tile_label_8">Ortix Smartwatch 8</string>
+    <string name="qs_tile_label_9">Ortix Smartwatch 9</string>
+    <string name="qs_tile_label_10">Ortix Smartwatch 10</string>
+    <string name="garmin_auth_expired_activity_description">Autentifikační token „%1$s“ vypršel, takže některé funkce (jako aktualizace počasí a AGPS) mohou přestat fungovat, dokud se opět neautentifikujete pomocí oficiální aplikace Garmin Connect.\n\nJako dočasné řešení může Ortix Smartwatch místo toho odesílat do hodinek falešné autentifikační odpovědi. Tuto funkci nezapínejte, pokud plánujete používat oficiální aplikaci Garmin Connect nebo připojit hodinky k internetu, protože poté možná budete muset hodinky obnovit do továrního nastavení, abyste je mohli znovu ověřit.</string>
+    <string name="usb_connect_permission_needed">Ortix Smartwatch potřebuje oprávnění k použití tohoto USB zařízení.</string>
+    <string name="pref_summary_opentracks_packagename_not_installed">Nainstalujte si OpenTracks pro spuštění/zastavení nahrávání GPS stop z Ortix Smartwatch.</string>
+    <string name="location_permission_required">Tato funkce vyžaduje oprávnění k přístupu k poloze. Pro umožnění aktualizací při běhu Ortix Smartwatch na pozadí otevřete na další obrazovce Oprávnění &gt; Poloha a vyberte „Povolit vždy“.</string>
+</resources>

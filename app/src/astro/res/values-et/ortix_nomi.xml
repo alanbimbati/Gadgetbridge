@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Generato da tools/ortix/nomi.py: non modificare a mano. -->
+<resources xmlns:tools="http://schemas.android.com/tools" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="miband_firmware_known">See püsivara on testitud ja on teadaolevalt sobiv koos Ortix Smartwatch\'iga kasutamiseks.</string>
+    <string name="miband_firmware_unknown_warning">See püsivara on testimata ja ei pruugi olla Ortix Smartwatch\'iga ühilduv. 
+\n 
+\nEi soovita seda teie Mi Bandile paigaldada!</string>
+    <string name="pref_title_general_autoconnectonbluetooth">Bluetoothi sisselülitamisel loo ühendus Ortix Smartwatch\'i seadme(te)ga</string>
+    <string name="pref_summary_datetime_syctimeonconnect">Sünkrooni kellaaeg Ortix Smartwatch seadme(te)ga ühendumise ajal, samuti siis kui Androidi seadmes aeg või ajavöönd muutub ning samuti perioodiliselt</string>
+    <string name="pref_title_minimize_priority">Peida Ortix Smartwatch\'i teavitus</string>
+    <string name="debugactivity_really_factoryreset">Algseadete taastamine kustutab kõik andmed ühendatud seadmetest endist (kui võimalik). Xiaomi/Huami seadmed muudavad ka Bluetooth MAC aadressi ja Ortix Smartwatch tuvastab need edaspidi uute seadmetena.</string>
+    <string name="this_is_a_test_notification_from_gadgetbridge">See on Ortix Smartwatch test teavitus</string>
+    <string name="pref_summary_expose_hr">Võimaldab teistel rakendustel juurdepääsu HR-andmetele reaalajas, kui Ortix Smartwatch on ühendatud</string>
+    <string name="pref_summary_custom_deviceicon">Kui seade on ühendatud, siis näita teavitustes Ortix Smartwatch\'i ikooni asemel seadmekohast ikooni</string>
+    <string name="first_start_overview_desc">Ortix Smartwatch omab kaks peamist vaadet, millel mõlemal on oma eesmärk.</string>
+    <string name="notification_gps_title">Ortix Smartwatch GPS</string>
+    <string name="huawei_trusleep_warning">Hoiatus: TruSleep™ pole täielikult implementeeritud. Mõne seadme puhul saad ta sisse lülitada ja siis kuvatakse Ortix Smartwatch\'is kogu uni kerge unena!</string>
+    <string name="pref_theme_dynamic_colors_not_available_warning">Dünaamilised värvid pole sinu seadmes saadaval, seda funktsiooni toetab ainult Android 12+. Ortix Smartwatch kasutab Material 3 vaikevärve.</string>
+    <string name="share_log_warning">Pea meeles, et Ortix Smartwatch logib failid, mis võivad sisaldada palju isiklikku teavet, sealhulgas terviseandmeid, kordumatuid identifikaatoreid (nt seadme MAC-aadress), muusikaeelistusi jne. Kaalu faili muutmist ja selle teabe eemaldamist enne faili saatmist avalikule probleemiaruandele.</string>
+    <string name="pref_show_changelog_summary">Kuva pärast uuendamist Ortix Smartwatch\'i muudatuste logi alates viimasest versioonist</string>
+    <string name="first_start_permissions_desc">Ortix Smartwatch vajab kõigi oma funktsioonide täitmiseks palju õigusi. Vaata allolevad load ja nende eesmärgid üle.</string>
+    <string name="pref_force_connection_type_description">Võimalik, et saad oma seadme Ortix Smartwatch\'iga tööle panna sundides kasutama õiget ühenduse tüüpi</string>
+    <string name="pref_theme_dynamic_colors_explanation">Märkus: Dünaamiliste värvide jaoks pead Androidi stiili seadetes lubama taustapildi värvid või värvipaleti. Kui seda ei tehta, kasutab Ortix Smartwatch Material 3 vaikevärve.</string>
+</resources>

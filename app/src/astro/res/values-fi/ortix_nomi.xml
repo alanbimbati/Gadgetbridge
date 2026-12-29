@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Generato da tools/ortix/nomi.py: non modificare a mano. -->
+<resources xmlns:tools="http://schemas.android.com/tools" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="miband_firmware_known">Tämä laiteohjelmisto on testattu ja sen tiedetään olevan yhteensopiva Ortix Smartwatchn kanssa.</string>
+    <string name="debugactivity_really_factoryreset">Tehdasastetuksien palauttaminen poistaa yhdistetystä laitteesta kaikki tiedot (jos tuettu). Xiaomin ja Huamin laitteet myös muuttavat Bluetooth MAC -osoitteen, joten ne näkyvät uusina laitteina Ortix Smartwatchssä.</string>
+    <string name="pref_title_general_autoconnectonbluetooth">Yhdistä Ortix Smartwatch laitteeseen/laitteisiin kun Bluetooth on päällä</string>
+    <string name="pref_summary_datetime_syctimeonconnect">Synkronoi aika Ortix Smartwatch-laitteisiin, kun muodostat yhteyden, kun aika tai aikavyöhyke muuttuu Android-laitteessa, ja ajoittain</string>
+    <string name="pref_title_minimize_priority">Piilota Ortix Smartwatch-ilmoitus</string>
+    <string name="miband_firmware_unknown_warning">Tätä laiteohjelmistoa ei ole testattu, eikä se välttämättä ole yhteensopiva Ortix Smartwatchn kanssa.
+\n
+\nEmme suosittele sen asentamista!</string>
+    <string name="this_is_a_test_notification_from_gadgetbridge">Tämä on Ortix Smartwatchstä lähetetty testi-ilmoitus</string>
+    <string name="pref_summary_custom_deviceicon">Näytä laitekohtainen Android ilmoituskuvake Ortix Smartwatch-kuvakkeen sijasta, kun yhdistettynä</string>
+    <string name="pref_theme_dynamic_colors_not_available_warning">Dynaamiset värit ei ole tuettu, se vaati Android 12:sta tai uudemman. Tästä johtuen Ortix Smartwatch käyttää oletus Material 3 -värejä.</string>
+</resources>

@@ -116,7 +116,7 @@ public class GenericWeatherReceiver extends BroadcastReceiver {
                 GBApplication.deviceService().onSendWeather();
             }
         } catch (final Exception e) {
-            GB.toast("Gadgetbridge received broken or incompatible weather data", Toast.LENGTH_SHORT, GB.ERROR, e);
+            GB.toast(context.getString(nodomain.freeyourgadget.gadgetbridge.R.string.app_name) + " received broken or incompatible weather data", Toast.LENGTH_SHORT, GB.ERROR, e);
         }
     }
 

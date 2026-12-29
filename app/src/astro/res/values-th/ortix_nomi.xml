@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Generato da tools/ortix/nomi.py: non modificare a mano. -->
+<resources xmlns:tools="http://schemas.android.com/tools" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="debugactivity_really_factoryreset">การคืนค่าโรงงานจะลบข้อมูลทุกอย่างของอุปกรณ์ Xiaomi/Huami (ที่รองรับ) และยังเปลี่ยนที่อยู่ Bluetooth MAC address ฉะนั้น Ortix Smartwatch จะมองเห็นเป็นอุปกรณ์ใหม่</string>
+    <string name="pref_title_general_autoconnectonbluetooth">เชื่อมต่อกับอุปกรณ์ที่เคยใช้กับ Ortix Smartwatch เมื่อเปิดบลูทูธ</string>
+    <string name="discovery_connected_devices_hint">ตั้งค่าอุปกรณ์ของคุณให้ค้นพบได้, อุปกรณ์ที่เชื่อมต่ออยู่ในปัจจุบันมักจะค้นพบไม่ค่อยได้, เปิดใช้งานตำแหน่ง(เช่น GPS)บน Android 6 ขึ้นไป, ปิดใช้งานฟีเจอร์ Privacy Guard กับ Ortix Smartwatch เพราะอาจจะทำให้แอปแครชแล้วรีสตาร์ทอุปกรณ์ของคุณ, หากผ่านไปสักพักแล้วไม่พบอุปกรณ์ ให้ลองใหม่อีกครั้งหลังจากรีสตาร์ทอุปกรณ์ชองคุณ</string>
+</resources>

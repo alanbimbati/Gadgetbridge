@@ -235,6 +235,7 @@ open class GBApplication : Application() {
         if (!GBEnvironment.env().isTest) {
             PeriodicDbExporter.scheduleNextExecution(this)
             PeriodicZipExporter.scheduleNextExecution(this)
+            it.ortix.smartwatch.OrtixApp.avvia(this)
             NotificationAppRepository.loadInBackground()
         }
 

@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Generato da tools/ortix/nomi.py: non modificare a mano. -->
+<resources xmlns:tools="http://schemas.android.com/tools" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="miband_firmware_known">Denne fastvaren er testet og kjent for å være kompatibel med Ortix Smartwatch.</string>
+    <string name="miband_firmware_unknown_warning">Denne fastvaren er u-testet og kan ikke være kompatibel med Ortix Smartwatch.\n\nDu OPPFORDRES til ikke å flashe den!</string>
+    <string name="pref_title_general_autoconnectonbluetooth">Koble til Ortix Smartwatch-enhet(er) når Bluetooth er slått på</string>
+    <string name="pref_summary_datetime_syctimeonconnect">Synkroniser tid til Ortix Smartwatch-enhet(er) når du kobler til, når tid eller tidssone endres på Android-enheten, og periodisk</string>
+    <string name="pref_title_minimize_priority">Skjul Ortix Smartwatch-varslet</string>
+    <string name="this_is_a_test_notification_from_gadgetbridge">Dette er et testvarsel fra Ortix Smartwatch</string>
+    <string name="discovery_connected_devices_hint">Gjør enheten din oppdagbar. Tilkoblede enheter vil sannsynligvis ikke bli oppdaget. Aktiver plassering (f.eks. GPS) på Android 6+. Deaktiver Privacy Guard for Ortix Smartwatch, fordi det kan krasje og starte telefonen på nytt. Hvis ingen enhet finnes etter noen minutter, prøv igjen etter å ha startet mobil enheten på nytt.</string>
+    <string name="pref_summary_pebble_enable_applogs">Vil føre til at logger fra klokke-apper logges av Ortix Smartwatch (krever omkobling)</string>
+    <string name="activity_db_management_import_export_explanation">Eksporterings-/importeringsoperasjonene bruker følgende sti (se nedenfor) til en mappe på enheten din. Denne mappen er tilgjengelig for andre Android-apper og datamaskinen din. Merk at denne mappen og alle filer den inneholder slettes hvis du avinstallerer Ortix Smartwatch. Dataene inkluderer:\n Export_preference - globale innstillinger\n Export_preference_MAC - enhetspesifikke innstillinger\n Ortix Smartwatch - enhets- og aktivitetsdatabase\n Gadgetbridge_date - database eksportert på en dato\n *.gpx - GPS-opptak\n *.log - loggfiler\nForvent å finne eksporterte filer (eller plasser filene du vil importere) der:</string>
+    <string name="share_log_warning">Vær oppmerksom på at Ortix Smartwatch-logger filer som kan inneholde mye personlig info, inkludert men ikke begrenset til helsedata, unike identifikatorer (som en enhets MAC-adresse), musikkpreferanser osv. Vurder å redigere filen og fjerne denne infoen før du sender filen til en offentlig feilrapport.</string>
+    <string name="debugactivity_really_factoryreset">Å gjøre en fabrikktilbakestilling vil slette alle data fra den tilkoblede enheten (hvis støttet). Xiaomi/Huami-enheter endrer også Bluetooth MAC-adresse, så de vises som nye enheter for Ortix Smartwatch.</string>
+    <string name="pref_summary_expose_hr">Tillater andre apper å få tilgang til HR-data i sanntid mens Ortix Smartwatch er koblet til</string>
+    <string name="pref_summary_custom_deviceicon">Vis et enhetsspesifikt Android-varslingsikon i stedet for Ortix Smartwatch-ikonet når koblet til</string>
+    <string name="gpx_receiver_activity_title">GPX-mottaker Ortix Smartwatch</string>
+    <string name="notification_gps_title">Ortix Smartwatch GPS</string>
+    <string name="pref_show_changelog_summary">Vis endringsloggen siden forrige versjon etter at Ortix Smartwatch er oppdatert</string>
+    <string name="huawei_trusleep_warning">Advarsel: TruSleep™ er ikke fullt implementert. Å aktivere det på noen enheter vil føre til at all søvndata vises som lett søvn i Ortix Smartwatch!</string>
+    <string name="huawei_sleep_breath_summary">Vurder pusten din i et stille miljø. Kan påvirke batteritiden.\nAdvarsel: Ikke synkronisert til Ortix Smartwatch ennå.</string>
+    <string name="pref_theme_dynamic_colors_not_available_warning">Dynamiske farger er ikke tilgjengelig på enheten din, kun Android 12+ støtter denne funksjonaliteten. Ortix Smartwatch vil bruke standard Material 3-farger.</string>
+    <string name="pref_theme_dynamic_colors_explanation">Merk: For dynamiske farger-tema trenger du å aktivere Wallpaper Colors eller Color Palette i dine Android 12+ utseende-innstillinger. Hvis ikke, vil Ortix Smartwatch bruke standard Material 3-farger.</string>
+    <string name="prefs_wena3_hint_background_sync">Tillat Wena å periodisk be Ortix Smartwatch om å laste ned aktivitetsdata fra enheten</string>
+    <string name="pref_force_connection_type_description">Du kan prøve å tvinge tilkoblingstypen hvis enheten din ikke svarer på Ortix Smartwatch</string>
+    <string name="pref_summary_garmin_default_reply_suffix">Legges til i tillegg til suffikset satt i Ortix Smartwatch</string>
+    <string name="activity_db_management_backup_restore_explanation">Importer/eksporter-operasjoner tillater deg å migrere eller sikkerhetskopiere alle Ortix Smartwatch-innstillinger, enheter og data til og fra en zip-fil.\n\nÅ importere en fil vil fjerne all eksisterende data, enheter og preferanser, og fullstendig erstatte dem med sikkerhetskopien.</string>
+    <string name="first_start_overview_desc">Ortix Smartwatch har to hovedvisninger, hver med sitt formål.</string>
+    <string name="first_start_permissions_desc">Ortix Smartwatch trenger mange tillatelser for å utføre alle funksjonene sine. Gå gjennom tillatelsene og deres formål under.</string>
+    <string name="manual_discharge_summary">når deaktivert, antar dette intelligent utlading kontrollert av en ekstern effektmåler (ikke støttet av Ortix Smartwatch)</string>
+    <string name="service_notification_collector_service_title">Ortix Smartwatch varslingsmonitor</string>
+    <string name="prefs_key_enable_deprecated_notificationcollectormonitor_summary">Tving bruk av en andre forgrunnstjeneste for å holde varslingsmonitoren i live, aktiver dette alternativet hvis Ortix Smartwatch slutter å motta varsler.\nVær oppmerksom på at det kan forårsake et andre vedvarende varsel å vises.\nStart applikasjonen på nytt etter å ha byttet.</string>
+    <string name="pref_printer_print_received_text">Skriv ut tekst delt til Ortix Smartwatch</string>
+    <string name="pref_huawei_features_config_warning_summary">Advarsel: Å aktivere disse innstillingene når både Ortix Smartwatch og leverandørappen er i bruk kan forårsake problemer med leverandørappen og enhetsfunksjonalitet eller kan ikke påvirke nåværende enhetsfunksjoner i det hele tatt. Å sette feil land kan påvirke andre enhetsinnstillinger, som regionbasert frekvenskonfigurasjon osv. Aktiver på egen risiko.\nEnhetsnytilkobling kreves.</string>
+    <string name="pref_huawei_force_features_settings_summary">Tving visning av landspesifikke innstillinger i Ortix Smartwatch-appen.\nAdvarsel: Ortix Smartwatch vil vise innstillingene rapportert av enheten din som støttet. Vær oppmerksom på at noen innstillinger kan være begrenset av leverandørappen på enheten din og kan ikke fungere, eller kan fungere feil.</string>
+    <string name="pref_health_connect_disable_notice">For å deaktivere Health Connect-eksportering, fjern alle Ortix Smartwatch-tillatelser i Health Connect-appen</string>
+    <string name="health_connect_permissions_rationale_message">Ortix Smartwatch samler inn data fra enhetene dine og deler dem, med din tillatelse, med Health Connect. Disse dataene lagres på enheten din og deles ikke med noen tredjeparter.</string>
+    <string name="health_connect_all_denied">Alle Health Connect-tillatelser for Ortix Smartwatchs datatyper ble avslått eller tilbaketrukket.</string>
+    <string name="health_connect_prompt_full_dao_reset">Alle Health Connect-tillatelser for Ortix Smartwatch har blitt tilbaketrukket. Fjernet du også alle data? Hvis ja, vil en tilbakestilling av synkroniseringshistorikken gjøre det mulig å synkronisere alle gamle data på nytt dersom du gir tillatelsene igjen.</string>
+    <string name="qs_tile_label_1">Ortix Smartwatch 1</string>
+    <string name="qs_tile_label_2">Ortix Smartwatch 2</string>
+    <string name="qs_tile_label_3">Ortix Smartwatch 3</string>
+    <string name="qs_tile_label_4">Ortix Smartwatch 4</string>
+    <string name="qs_tile_label_5">Ortix Smartwatch 5</string>
+    <string name="qs_tile_label_6">Ortix Smartwatch 6</string>
+    <string name="qs_tile_label_7">Ortix Smartwatch 7</string>
+    <string name="qs_tile_label_8">Ortix Smartwatch 8</string>
+    <string name="qs_tile_label_9">Ortix Smartwatch 9</string>
+    <string name="qs_tile_label_10">Ortix Smartwatch 10</string>
+</resources>

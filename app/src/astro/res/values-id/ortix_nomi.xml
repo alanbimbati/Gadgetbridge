@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Generato da tools/ortix/nomi.py: non modificare a mano. -->
+<resources xmlns:tools="http://schemas.android.com/tools" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="debugactivity_really_factoryreset">Mengembalikan ke pengaturan pabrik akan mengkapus semua data dari perangkat yang terhubung (jika mendukung). Perangkat Xiaomi/Huami juga mengubah alamat MAC Bluetooth, agar muncul sebagai perangkat baru di Ortix Smartwatch.</string>
+    <string name="gpx_receiver_activity_title">Penerima GPX Ortix Smartwatch</string>
+    <string name="pref_title_general_autoconnectonbluetooth">Sambungkan ke perangkat Ortix Smartwatch saat Bluetooth diaktifkan</string>
+    <string name="pref_summary_pebble_enable_applogs">Akan membuat catatan dari aplikasi jam tangan untuk dicatat oleh Ortix Smartwatch (membutuhkan koneksi ulang)</string>
+    <string name="miband_firmware_unknown_warning">Firmware ini belum dicoba dan mungkin tidak kompatibel dengan Ortix Smartwatch. 
+\n 
+\nAnda DIHARUSKAN UNTUK TIDAK flash perangkat tegar ini!</string>
+    <string name="pref_title_minimize_priority">Sembunyikan notifikasi Ortix Smartwatch</string>
+    <string name="notification_gps_title">Ortix Smartwatch GPS</string>
+    <string name="share_log_warning">Diingat bahwa Ortix Smartwatch mencatat berkas yang mungkin berisi banyak informasi pribadi, termasuk tetapi tidak terbatas dengan data kesehatan, pengenal unik (seperti alamat MAC perangkat), preferensi musik, dll. Pertimbangkan untuk menyunting berkas dan menghapus informasi ini sebelum mengirim berkas ke laporan masalah publik.</string>
+    <string name="miband_firmware_known">Firmware ini telah dicoba dan diketahui kompatibel dengan Ortix Smartwatch.</string>
+    <string name="pref_summary_expose_hr">Perbolehkan aplikasi lain untuk mengakses data detak jantung saat Ortix Smartwatch sedang terhubung</string>
+    <string name="pref_summary_datetime_syctimeonconnect">Sinkronkan waktu ke perangkat Ortix Smartwatch ketika menghubungkan, ketika waktu atau zona waktu berubah di perangkat Android, dan secara berkala</string>
+    <string name="this_is_a_test_notification_from_gadgetbridge">Ini adalah notifikasi uji coba dari Ortix Smartwatch</string>
+    <string name="pref_summary_custom_deviceicon">Tampilkan sebuah ikon notifikasi Android spesifik perangkat daripada ikon Ortix Smartwatch ketika terhubung</string>
+    <string name="activity_db_management_import_export_explanation">Operasi ekspor/impor menggunakan jalur berikut (lihat di bawah) ke sebuah direktori di perangkat Anda. Direktori ini dapat diakses oleh aplikasi Android lain dan komputer Anda. Dicatat, bahwa direktori dan semua berkas yang berisi akan dihapus jika Anda menghapus Ortix Smartwatch. Data berisi: 
+\n Export_preference - pengaturan global 
+\n Export_preference_MAC - pengaturan spesifik perangkat
+\n Ortix Smartwatch - basis data perangkat dan aktivitas
+\n Gadgetbridge_date - basis data yang diekspor pada sebuah tanggal 
+\n *.gpx - rekaman GPS 
+\n *.log - berkas catatan
+\nPastikan Anda sudah tahu tempat untuk mencari berkas yang telah diekspor (atau tempatkan berkas yang Anda ingin impor) di situ:</string>
+    <string name="pref_show_changelog_summary">Tampilkan catatan perubahan sejak versi terakhir setelah Ortix Smartwatch diperbarui</string>
+    <string name="pref_theme_dynamic_colors_not_available_warning">Warna dinamis tidak tersedia pada perangkat Anda, hanya Android 12+ mendukung fitur ini. Ortix Smartwatch akan menggunakan warna Materia) 3 bawaan.</string>
+    <string name="pref_theme_dynamic_colors_explanation">Catatan: untuk tema warna dinamis, Anda perlu mengaktifkan Warna Wallpaper atau Palet Warma di pengaturan Android 12+ Anda. Jika tidak, Ortix Smartwatch akan menggunakan warna Material 3 bawaan.</string>
+    <string name="prefs_wena3_hint_background_sync">Perbolehkan Wena untuk meminta Ortix Smartwatch mengunduh data aktivitas dari perangkat</string>
+    <string name="pref_force_connection_type_description">Anda dapat memaksakan jenis koneksi jika perangkat Anda tidak merespons ke Ortix Smartwatch</string>
+    <string name="huawei_trusleep_warning">Peringatan: TruSleep™ belum sepenuhnya diimplementasikan. Mengaktifkannya pada beberapa perangkat akan menyebabkan semua data tidur muncul sebagai tidur ringan di Ortix Smartwatch!</string>
+    <string name="pref_summary_garmin_default_reply_suffix">Disertakan dengan tambahan set akhiran dalam Ortix Smartwatch</string>
+    <string name="huawei_sleep_breath_summary">Nilai pernapasan Anda di lingkungan yang tenang. Dapat memengaruhi daya tahan baterai.\nPeringatan: Belum disinkronkan ke Ortix Smartwatch.</string>
+    <string name="intent_api_allow_global_settings_summary">Izinkan aplikasi pihak ketiga menetapkan pengaturan global Ortix Smartwatch melalui intent. Harap mulai ulang Ortix Smartwatch agar berlaku.</string>
+    <string name="loyalty_cards_app_not_compatible">Versi %1$s yang terinstal tidak kompatibel dengan Ortix Smartwatch. Silakan perbarui %1$s dan Ortix Smartwatch ke versi terbaru.</string>
+    <string name="loyalty_cards_app_permissions_summary">Ortix Smartwatch memerlukan izin baca pada kartu %1s untuk menyinkronkannya. Ketuk tombol ini untuk memberikannya.</string>
+    <string name="activity_db_management_backup_restore_explanation">Operasi impor/ekspor memungkinkan Anda memigrasikan atau mencadangkan semua pengaturan, perangkat, dan data Ortix Smartwatch ke dan dari file zip.\n\nMengimpor file akan menghapus semua data, perangkat, dan preferensi yang ada, lalu sepenuhnya menggantinya dengan cadangan.</string>
+    <string name="first_start_overview_desc">Ortix Smartwatch memiliki dua tampilan utama, masing-masing dengan tujuannya sendiri.</string>
+    <string name="first_start_permissions_desc">Ortix Smartwatch memerlukan banyak izin untuk menjalankan semua fungsinya. Tinjau izin dan tujuannya di bawah ini.</string>
+    <string name="manual_discharge_summary">saat dinonaktifkan, ini mengasumsikan pengosongan cerdas yang dikendalikan oleh meter daya eksternal (tidak didukung oleh Ortix Smartwatch)</string>
+    <string name="service_notification_collector_service_title">Monitor Notifikasi Ortix Smartwatch</string>
+    <string name="prefs_key_enable_deprecated_notificationcollectormonitor_summary">Memaksa penggunaan layanan foreground kedua untuk menjaga monitor Notifikasi tetap aktif, aktifkan opsi ini jika Ortix Smartwatch berhenti menerima notifikasi.\nHarap perhatikan bahwa ini dapat menyebabkan notifikasi persisten kedua ditampilkan.\nMulai ulang aplikasi setelah mengalihkan.</string>
+    <string name="pref_printer_print_received_text">Cetak teks yang dibagikan ke Ortix Smartwatch</string>
+    <string name="pref_huawei_features_config_warning_summary">Peringatan: Mengaktifkan pengaturan ini saat Ortix Smartwatch dan aplikasi vendor sama-sama digunakan dapat menyebabkan masalah pada aplikasi vendor dan fungsi perangkat, atau mungkin sama sekali tidak memengaruhi kemampuan perangkat saat ini. Menyetel negara yang salah dapat memengaruhi pengaturan perangkat lain, seperti konfigurasi frekuensi berbasis wilayah, dll. Aktifkan dengan risiko Anda sendiri.\nPerlu menyambungkan ulang perangkat.</string>
+    <string name="pref_huawei_force_features_settings_summary">Paksa menampilkan pengaturan khusus negara di aplikasi Ortix Smartwatch.\n Peringatan: Ortix Smartwatch akan menampilkan pengaturan yang dilaporkan perangkat Anda sebagai didukung. Harap perhatikan bahwa beberapa pengaturan mungkin dibatasi oleh aplikasi vendor pada perangkat Anda dan mungkin tidak berfungsi, atau mungkin berfungsi dengan tidak benar.</string>
+    <string name="pref_health_connect_disable_notice">Untuk menonaktifkan Ekspor Health Connect, hapus semua izin Ortix Smartwatch dari aplikasi Health Connect</string>
+    <string name="health_connect_permissions_rationale_message">Ortix Smartwatch mengumpulkan data dari perangkat Anda dan, dengan izin Anda, membagikannya ke Health Connect. Data ini disimpan di perangkat Anda dan tidak dibagikan kepada pihak ketiga mana pun.</string>
+    <string name="health_connect_all_denied">Semua izin Health Connect untuk tipe data Ortix Smartwatch ditolak atau dicabut.</string>
+    <string name="health_connect_prompt_full_dao_reset">Semua izin Health Connect untuk Ortix Smartwatch telah dicabut. Apakah Anda juga menghapus semua Data? Jika ya, mengatur ulang riwayat sinkronisasi akan memungkinkan penyinkronan ulang semua data lama jika Anda memberikan izin lagi.</string>
+    <string name="health_connect_sleep_session_notes">Data tidur dari perangkat Ortix Smartwatch: %1$s.</string>
+    <string name="location_permission_required">Izin lokasi diperlukan untuk fitur ini. Untuk mengizinkan pembaruan saat Ortix Smartwatch berjalan di latar belakang, buka Izin &gt; Lokasi pada layar berikutnya dan pilih “Izinkan setiap waktu”.</string>
+    <string name="garmin_auth_expired_activity_description">Token autentikasi untuk \'%1$s\' telah kedaluwarsa, sehingga beberapa fungsi (seperti cuaca dan pembaruan AGPS) mungkin berhenti bekerja hingga diautentikasi ulang dengan aplikasi Garmin Connect resmi.\n\nSebagai solusi sementara, Ortix Smartwatch dapat mengirim respons autentikasi palsu ke jam tangan. Jangan aktifkan ini jika Anda berencana menggunakan aplikasi Garmin Connect resmi atau menghubungkan jam tangan ke internet, karena Anda mungkin perlu melakukan reset pabrik pada jam tangan setelahnya untuk mengautentikasi ulang.</string>
+    <string name="pref_summary_opentracks_packagename_not_installed">Instal OpenTracks untuk memulai/menghentikan perekaman trek GPS dari Ortix Smartwatch.</string>
+    <string name="qs_tile_label_1">Ortix Smartwatch 1</string>
+    <string name="qs_tile_label_2">Ortix Smartwatch 2</string>
+    <string name="qs_tile_label_3">Ortix Smartwatch 3</string>
+    <string name="qs_tile_label_4">Ortix Smartwatch 4</string>
+    <string name="qs_tile_label_5">Ortix Smartwatch 5</string>
+    <string name="qs_tile_label_6">Ortix Smartwatch 6</string>
+    <string name="qs_tile_label_7">Ortix Smartwatch 7</string>
+    <string name="qs_tile_label_8">Ortix Smartwatch 8</string>
+    <string name="qs_tile_label_9">Ortix Smartwatch 9</string>
+    <string name="qs_tile_label_10">Ortix Smartwatch 10</string>
+    <string name="usb_connect_permission_needed">Ortix Smartwatch memerlukan izin untuk menggunakan perangkat USB ini.</string>
+    <string name="pref_summary_do_not_archive_activity_data">Jangan tandai aktivitas sebagai sudah disinkronkan pada perangkat. Berguna jika Ortix Smartwatch digunakan bersama aplikasi lain. Hal ini dapat menyebabkan ruang penyimpanan jam tangan habis dan/atau sinkronisasi tidak lagi berjalan dengan benar.</string>
+    <string name="watchface_install_resolution_matches">Resolusi tampilan jam sesuai dengan perangkat ini. Tampilan jam mungkin kompatibel, tetapi Ortix Smartwatch tidak dapat memastikannya. Tampilan jam untuk perangkat lain dapat membuat perangkat Anda tidak dapat digunakan.</string>
+    <string name="watchface_install_aspect_ratio_matches">Pratinjau tampilan jam sesuai dengan layar perangkat ini. Tampilan jam mungkin kompatibel, tetapi Ortix Smartwatch tidak dapat memastikannya. Tampilan jam untuk perangkat lain dapat membuat perangkat Anda tidak dapat digunakan.</string>
+    <string name="watchface_install_compatibility_unknown">Ortix Smartwatch tidak dapat memastikan bahwa tampilan jam ini kompatibel dengan perangkat ini. Tampilan jam untuk perangkat lain dapat membuat perangkat Anda tidak dapat digunakan.</string>
+    <string name="stratos4pro_pref_scientific_sleep_summary">Perekaman tahapan tidur secara terperinci pada jam tangan. Ortix Smartwatch membaca data tidur dari fitur ini, sehingga menonaktifkannya akan menghentikan sinkronisasi tahapan tidur.</string>
+    <string name="stratos4pro_brightness_schedule_inexact">Izinkan Ortix Smartwatch di setelan Android, Alarm &amp; pengingat, atau perubahan kecerahan dapat terlambat hingga satu jam</string>
+    <string name="companion_pairing_hint">Perangkat ini belum dipasangkan sebagai perangkat pendamping. Pasangkan untuk meningkatkan kestabilan koneksi, memungkinkan Ortix Smartwatch terhubung kembali, dan mengaktifkan fungsi latar belakang.</string>
+    <string name="wifi_ftp_explainer">Untuk mentransfer file, Ortix Smartwatch memulai hotspot Wi-Fi pada perangkat, lalu Internet Helper menghubungkan ponsel ke hotspot tersebut. Android akan meminta Anda mengonfirmasi koneksi ini.\n\nSelama koneksi aktif, ponsel dapat terputus dari jaringan Wi-Fi lain, dan perangkat menggunakan lebih banyak daya baterai. Koneksi akan ditutup secara otomatis saat Anda meninggalkan layar ini. Anda juga dapat menutupnya melalui notifikasi.</string>
+    <string name="activity_send_waypoint_short_plus_code_details">Plus Code pendek memerlukan posisi terdekat untuk menentukan lokasinya. Atur lokasi Anda di setelan Ortix Smartwatch, atau gunakan kode lengkap (misalnya 8FVC9G8F+6X, bukan 9G8F+6X).</string>
+</resources>

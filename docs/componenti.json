@@ -1,0 +1,86 @@
+[
+  {
+    "nome": "Gadgetbridge (progetto di partenza)",
+    "versione": "87c7c32a6a4aa63b61d88aa817d1063eef656ea7",
+    "github": "Freeyourgadget/Gadgetbridge",
+    "licenza": "AGPL-3.0"
+  },
+  {
+    "nome": "Concentus (Opus in Java)",
+    "versione": "6c2328dc19044601e33a9c11628b8d60e1f3011c",
+    "github": "lostromb/concentus",
+    "licenza": "BSD-3-Clause"
+  },
+  {
+    "nome": "Bouncy Castle, parte crypto copiata in org.bouncycastle.shaded",
+    "versione": "non annotata da Gadgetbridge",
+    "github": "bcgit/bc-java",
+    "licenza": "MIT"
+  },
+  {
+    "nome": "solarpositioning",
+    "versione": "3.0.3",
+    "github": "klausbrunner/solarpositioning",
+    "licenza": "MIT"
+  },
+  {
+    "nome": "nQuant.android",
+    "versione": "12822f15c92695136f1761b6b72c9bd18dc70c46",
+    "github": "mcychan/nQuant.android",
+    "licenza": "Apache-2.0"
+  },
+  {
+    "nome": "drag-sort-listview",
+    "versione": "non annotata da Gadgetbridge",
+    "github": "sbolotovms/drag-sort-listview",
+    "licenza": "Apache-2.0"
+  },
+  {
+    "nome": "Gson RuntimeTypeAdapterFactory",
+    "versione": "non annotata da Gadgetbridge",
+    "github": "google/gson",
+    "licenza": "Apache-2.0"
+  },
+  {
+    "nome": "LineageOS SDK, parte meteo",
+    "versione": "63a590625c6c76f82e5ef43408a52238b2b34e43",
+    "github": "LineageOS/android_lineage-sdk",
+    "licenza": "Apache-2.0"
+  },
+  {
+    "nome": "OsmAnd AIDL",
+    "versione": "non annotata da Gadgetbridge",
+    "github": "osmandapp/OsmAnd",
+    "licenza": "GPL-3.0"
+  },
+  {
+    "nome": "fit-route",
+    "versione": "non annotata da Gadgetbridge",
+    "github": "",
+    "licenza": "MIT"
+  },
+  {
+    "nome": "jsUri (Uri.js)",
+    "versione": "non annotata da Gadgetbridge",
+    "github": "derek-watson/jsUri",
+    "licenza": "MIT"
+  },
+  {
+    "nome": "fossil-hr-gbapps (file .wapp e .bin già compilati)",
+    "versione": "0734e0edd59242e2e5a7a5eaf265fef8c01d930d",
+    "github": "",
+    "licenza": "vedi il progetto su codeberg.org/Freeyourgadget/fossil-hr-gbapps"
+  },
+  {
+    "nome": "JerryScript (solo per ricompilare le app Fossil)",
+    "versione": "e8bc7a2b93a6edfa463458c8bb69fac2a36feb9e",
+    "github": "jerryscript-project/jerryscript",
+    "licenza": "Apache-2.0"
+  },
+  {
+    "nome": "Natural Earth 1:110m, coste (astro_land.bin)",
+    "versione": "non annotata",
+    "github": "",
+    "licenza": "pubblico dominio"
+  }
+]

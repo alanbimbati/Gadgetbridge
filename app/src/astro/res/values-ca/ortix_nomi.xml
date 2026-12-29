@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Generato da tools/ortix/nomi.py: non modificare a mano. -->
+<resources xmlns:tools="http://schemas.android.com/tools" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="miband_firmware_known">Aquest microprogramari ha estat provat i se sap que és compatible amb el Ortix Smartwatch.</string>
+    <string name="miband_firmware_unknown_warning">Aquest microprogramari no ha estat provat i pot ser que no sigui compatible amb el Ortix Smartwatch. 
+\n 
+\nNO es recomana instal·lar-lo!</string>
+    <string name="pref_title_general_autoconnectonbluetooth">Connecta\'t a l\'aparell(s) Ortix Smartwatch quan el Bluetooth estigui activat</string>
+    <string name="pref_summary_datetime_syctimeonconnect">Sincronitza l\'hora en l\'aparell(s) Ortix Smartwatch quan es connecti o quan es canviï l\'hora o zona horària en l\'aparell Android i periòdicament</string>
+    <string name="pref_title_minimize_priority">Amaga la notificació del Ortix Smartwatch</string>
+    <string name="pref_summary_pebble_enable_applogs">Produirà registres de les apps del rellotge que el Ortix Smartwatch guardarà (necessita reconnexió)</string>
+    <string name="this_is_a_test_notification_from_gadgetbridge">Això és una notificació de prova des del Ortix Smartwatch</string>
+    <string name="debugactivity_really_factoryreset">Restablir als paràmetres de fàbrica esborrarà totes les dades de l\'aparell connectat (si és compatible). En el cas dels aparells Xiaomi o Huami, també canvia la seva adreça MAC, de manera que per al Ortix Smartwatch apareixeran com a un aparell nou.</string>
+    <string name="discovery_connected_devices_hint">Feu que el vostre aparell es pugui detectar. Els aparells que ara estan connectats probablement no seran detectats. Activeu la localització (per exemple, el GPS). Desactiveu el Privacy Guard per al Ortix Smartwatch, perquè podria penjar-se i fer que el telèfon es reniciés. Si després d\'uns quants minuts no s\'ha trobat cap aparell, torneu-ho a provar després de reiniciar el telèfon.</string>
+    <string name="activity_db_management_import_export_explanation">Les operacions d\'exportació/importació fan servir el següent camí (vegeu a sota) cap a un directori al vostre aparell. Aquest directori és accessible des d\'altres aparells Android i des del vostre ordinador. Tingueu en compte que aquest directori i tots els seus fitxers seran esborrats si desinstal·leu Ortix Smartwatch. Les dades inclouen:
+\n Export_preference - configuració global
+\n Export_preference_MAC - configuració específica de l\'aparell
+\n Ortix Smartwatch - base de dades d\'activitat i aparell
+\n Gadgetbridge_date - base de dades exportada en una data
+\n *.gpx - gravacions GPS
+\n *.log - fitxers de registre
+\nTrobeu els vostres fitxers exportats (o deseu els fitxers que volgueu importar) aquí:</string>
+    <string name="share_log_warning">Si us plau, tingueu en compte que els fitxers de registre del Ortix Smartwatch poden contenir molta informació personal, incloent-hi, entre d\'altres, dades relacionades amb la salut, identificadors únics (com ara adreces MAC), preferències musicals, etc. Considereu editar el fitxer i suprimir aquesta informació abans d\'enviar-lo a un informe públic d\'error.</string>
+    <string name="pref_summary_expose_hr">Permet altres aplicacions accedir a les dades de freqüència cardíaca en temps real mentre Ortix Smartwatch estigui connectat</string>
+    <string name="pref_summary_custom_deviceicon">Mostra l\'icona de notificació d\'Android específica de l\'aparell enlloc de l\'icona de Ortix Smartwatch quan estigui connectat</string>
+    <string name="gpx_receiver_activity_title">Receptor GPX Ortix Smartwatch</string>
+    <string name="location_permission_required">Cal tenir accés a la ubicació per a fer servir aquesta funció. Per a permetre actualitzacions mentre Ortix Smartwatch està en segon pla, obre Permisos &gt; Ubicació en la pantalla següent i selecciona \"Permet tot el temps\".</string>
+</resources>

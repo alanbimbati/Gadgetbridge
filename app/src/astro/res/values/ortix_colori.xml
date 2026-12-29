@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Generato da tools/ortix/colori.py: non modificare a mano -->
+<resources>
+    <color name="primary_light">#2E7D23</color>
+    <color name="primarydark_light">#2E7D23</color>
+    <color name="primary_dark">#2E7D23</color>
+    <color name="primarydark_dark">#8FD86E</color>
+    <color name="accent">#2E7D23</color>
+    <color name="subtab_pill_light">#C9EDB2</color>
+    <color name="subtab_pill_dark">#1C5216</color>
+    <color name="subtab_pill_on_dark">#C9EDB2</color>
+    <color name="primarytext_light">#18181B</color>
+    <color name="primarytext_dark">#ECEFEA</color>
+    <color name="window_background_light">#F8FBF5</color>
+    <color name="window_background_dark">#111113</color>
+    <color name="surface_container_lowest_light">#FFFFFF</color>
+    <color name="surface_container_low_light">#F3F7EF</color>
+    <color name="surface_container_light">#F0F5EC</color>
+    <color name="surface_container_high_light">#EDF2E9</color>
+    <color name="surface_container_highest_light">#EDF2E9</color>
+    <color name="on_surface_variant_light">#43493F</color>
+    <color name="outline_light">#72796E</color>
+    <color name="outline_variant_light">#C3C9BD</color>
+    <color name="surface_container_lowest_dark">#0C0C0E</color>
+    <color name="surface_container_low_dark">#18181B</color>
+    <color name="surface_container_dark">#1F2021</color>
+    <color name="surface_container_high_dark">#2A2C2B</color>
+    <color name="surface_container_highest_dark">#353836</color>
+    <color name="on_surface_variant_dark">#C3C9BD</color>
+    <color name="outline_dark">#8C9388</color>
+    <color name="outline_variant_dark">#3A3D3A</color>
+    <style name="ThemeOverlay.App.Accent.Green.Light" parent="">
+        <item name="tab_pill">#2E7D23</item>
+        <item name="tab_pill_on">#FFFFFF</item>
+        <item name="subtab_pill">#C9EDB2</item>
+        <item name="subtab_pill_on">#0F2E0A</item>
+        <item name="colorSurface">#FFFFFF</item>
+        <item name="colorSecondary">#4B6344</item>
+        <item name="colorOnSecondary">#FFFFFF</item>
+        <item name="colorSecondaryContainer">#DDEBD5</item>
+        <item name="colorOnSecondaryContainer">#132010</item>
+        <item name="colorTertiary">#4B6344</item>
+        <item name="colorOnTertiary">#FFFFFF</item>
+        <item name="colorTertiaryContainer">#DDEBD5</item>
+        <item name="colorOnTertiaryContainer">#132010</item>
+        <item name="colorError">#BA1A1A</item>
+        <item name="colorOnError">#FFFFFF</item>
+        <item name="checkmarkColor">#2E7D23</item>
+        <item name="deviceIconPrimary">#2E7D23</item>
+        <item name="deviceIconOnPrimary">#FFFFFF</item>
+        <item name="deviceIconLight">#2E7D23</item>
+        <item name="deviceIconDark">#2E7D23</item>
+    </style>
+    <style name="ThemeOverlay.App.Accent.Green.Dark" parent="">
+        <item name="tab_pill">#8FD86E</item>
+        <item name="tab_pill_on">#0B2A06</item>
+        <item name="subtab_pill">#1C5216</item>
+        <item name="subtab_pill_on">#C9EDB2</item>
+        <item name="colorSurface">#18181B</item>
+        <item name="colorSecondary">#B4CCA8</item>
+        <item name="colorOnSecondary">#20351A</item>
+        <item name="colorSecondaryContainer">#364B2F</item>
+        <item name="colorOnSecondaryContainer">#DDEBD5</item>
+        <item name="colorTertiary">#B4CCA8</item>
+        <item name="colorOnTertiary">#20351A</item>
+        <item name="colorTertiaryContainer">#364B2F</item>
+        <item name="colorOnTertiaryContainer">#DDEBD5</item>
+        <item name="colorError">#FFB4AB</item>
+        <item name="colorOnError">#690005</item>
+        <item name="checkmarkColor">#8FD86E</item>
+        <item name="deviceIconPrimary">#8FD86E</item>
+        <item name="deviceIconOnPrimary">#0B2A06</item>
+        <item name="deviceIconLight">#8FD86E</item>
+        <item name="deviceIconDark">#8FD86E</item>
+    </style>
+</resources>

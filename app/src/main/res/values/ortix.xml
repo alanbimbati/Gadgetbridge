@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="bottom_nav_oggi" translatable="false">Oggi</string>
+    <string name="ortix_sincronizzazione" translatable="false">Sincronizzazione</string>
+    <string name="ortix_dona" translatable="false">Dona a Gadgetbridge</string>
+    <string name="ortix_prima_scheda" translatable="false">dashboard</string>
+</resources>

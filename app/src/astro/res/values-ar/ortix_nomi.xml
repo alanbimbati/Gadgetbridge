@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Generato da tools/ortix/nomi.py: non modificare a mano. -->
+<resources xmlns:tools="http://schemas.android.com/tools" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="debugactivity_really_factoryreset">سيؤدي إجراء إعادة ضبط المصنع إلى حذف جميع البيانات من الجهاز المتصل (إذا كان مدعومًا). تقوم أجهزة Xiaomi / Huami أيضًا بتغيير Bluetooth MAC address ، بحيث تظهر كأجهزة جديدة في Ortix Smartwatch.</string>
+    <string name="miband_firmware_known">تم اختبار هذا البرنامج الثابت ومن المعروف أنه متوافق مع Ortix Smartwatch.</string>
+    <string name="pref_summary_datetime_syctimeonconnect">مزامنة الوقت مع أجهزة Ortix Smartwatch عند الاتصال، وعندما يتغير الوقت أو المنطقة الزمنية على جهاز اندرويد، وبشكل دوري</string>
+    <string name="pref_title_minimize_priority">إخفاء إشعار Ortix Smartwatch</string>
+    <string name="miband_firmware_unknown_warning">لم يتم اختبار هذا البرنامج الثابت وقد لا يكون متوافقا مع Ortix Smartwatch.
+\n
+\nأنت ممنوع من تثبيتها!</string>
+    <string name="pref_title_general_autoconnectonbluetooth">قم بالاتصال بالجهاز/أجهزة Ortix Smartwatch عند تشغيل Bluetooth</string>
+    <string name="pref_summary_pebble_enable_applogs">سيؤدي إلى تسجيل السجلات من تطبيقات الساعة بواسطة Ortix Smartwatch (يتطلب إعادة الاتصال)</string>
+    <string name="pref_summary_custom_deviceicon">إظهار رمز إشعار Android الخاص بجهاز معين بدلا من رمز Ortix Smartwatch عند الاتصال</string>
+    <string name="pref_summary_expose_hr">يسمح للتطبيقات الأخرى بالوصول إلى بيانات الموارد في الوقت الفعلي أثناء اتصال Ortix Smartwatch</string>
+    <string name="discovery_connected_devices_hint">اجعل جهازك قابلاً للاكتشاف. من المحتمل ألا يتم اكتشاف الأجهزة المتصلة حاليًا. قم بتنشيط الموقع (مثل GPS) على Android 6+. تعطيل Privacy Guard لـ Ortix Smartwatch ، لأنه قد يتعطل ويعيد تشغيل هاتفك. إذا لم يتم العثور على أي جهاز بعد بضع دقائق ، فحاول مرة أخرى بعد إعادة تشغيل جهازك المحمول.</string>
+    <string name="share_log_warning">يرجى مراعاة ملفات سجلات Ortix Smartwatch التي قد تحتوي على الكثير من المعلومات الشخصية ، بما في ذلك على سبيل المثال لا الحصر البيانات الصحية والمعرفات الفريدة (مثل عنوان MAC للجهاز) وتفضيلات الموسيقى وما إلى ذلك. ضع في اعتبارك تحرير الملف وإزالة هذه المعلومات قبل إرسال ملف إلى تقرير قضية عامة.</string>
+    <string name="activity_db_management_import_export_explanation">تستخدم عمليات التصدير / الاستيراد المسار التالي (انظر أدناه) إلى دليل على جهازك. هذا الدليل متاح لتطبيقات Android الأخرى وجهاز الكمبيوتر الخاص بك. لاحظ أن هذا الدليل وجميع الملفات التي تحتوي عليها يتم حذفها إذا قمت بإلغاء تثبيت Ortix Smartwatch. تشمل البيانات:
+\n Export_preference - إعدادات عامة
+\n Export_preference_MAC - إعدادات خاصة بالجهاز
+\n Ortix Smartwatch - قاعدة بيانات الجهاز والنشاط
+\n Gadgetbridge_date - تم تصدير قاعدة البيانات في تاريخ
+\n * .gpx - تسجيلات GPS
+\n * .log - ملفات السجل
+\nتوقع العثور على الملفات التي تم تصديرها (أو ضع الملفات التي تريد استيرادها) هناك:</string>
+    <string name="this_is_a_test_notification_from_gadgetbridge">هذا إشعار اختبار من Ortix Smartwatch</string>
+    <string name="gpx_receiver_activity_title">جهاز استقبال GPX Ortix Smartwatch</string>
+    <string name="notification_gps_title">Ortix Smartwatch GPS</string>
+    <string name="pref_show_changelog_summary">اعرض سجل التغيير منذ الإصدار الأخير بعد تحديث Ortix Smartwatch</string>
+    <string name="pref_theme_dynamic_colors_not_available_warning">الألوان الديناميكية ليست متاحة على جهازك فقط أندرويد 12+ يدعم هذه الوظيفة Ortix Smartwatch سيستخدم ألوان المواد 3.</string>
+    <string name="pref_theme_dynamic_colors_explanation">ملاحظة: بالنسبة إلى سمة الألوان الديناميكية ، تحتاج إلى تمكين ألوان الخلفية أو لوحة الألوان في إعدادات مظهر Android 12+. إذا لم تقم بذلك ، فسيستخدم Ortix Smartwatch الألوان الافتراضية للمواد 3.</string>
+    <string name="prefs_wena3_hint_background_sync">اسمح لـ Wena بأن تطلب بشكل دوري من Ortix Smartwatch تنزيل بيانات النشاط من الجهاز</string>
+    <string name="pref_force_connection_type_description">يمكنك محاولة فرض نوع الاتصال في حالة عدم استجابة جهازك لـ Ortix Smartwatch</string>
+    <string name="huawei_trusleep_warning">تحذير: لم يتم تفعيل ميزة TruSleep™ بالكامل. سيؤدي تفعيلها على بعض الأجهزة إلى ظهور جميع بيانات النوم على أنها ”نوم خفيف“ في Ortix Smartwatch!</string>
+    <string name="pref_summary_garmin_default_reply_suffix">تم إلحاقه بالإضافة إلى اللاحقة المعينة في Ortix Smartwatch</string>
+    <string name="activity_db_management_backup_restore_explanation">تسمح لك عمليات الاستيراد/التصدير بترحيل أو نسخ جميع إعدادات Ortix Smartwatch والأجهزة والبيانات من وإلى ملف مضغوط.\n\nسيؤدي استيراد ملف إلى إزالة جميع البيانات والأجهزة والتفضيلات الموجودة، واستبدالها بالكامل بالنسخة الاحتياطية.</string>
+</resources>

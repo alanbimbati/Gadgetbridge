@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Generato da tools/ortix/nomi.py: non modificare a mano. -->
+<resources xmlns:tools="http://schemas.android.com/tools" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="miband_firmware_known">このファームウェアはテスト済みで、Ortix Smartwatchと互換性があることが確認されています。</string>
+    <string name="miband_firmware_unknown_warning">このファームウェアは未テストで、Ortix Smartwatchと互換性がない可能性があります。
+\n
+\nフラッシュすることは推奨されません！</string>
+    <string name="pref_title_general_autoconnectonbluetooth">Bluetoothがオンになったときに Ortix Smartwatch デバイスに接続する</string>
+    <string name="pref_title_minimize_priority">Ortix Smartwatch の通知を非表示にする</string>
+    <string name="pref_summary_pebble_enable_applogs">Ortix Smartwatch がウォッチアプリからログを記録するようにします(再接続が必要です)</string>
+    <string name="this_is_a_test_notification_from_gadgetbridge">これは Ortix Smartwatch からのテスト通知です</string>
+    <string name="discovery_connected_devices_hint">デバイスを検出可能な状態にしてください。現在接続中のデバイスはおそらく検出されません。Android 6 以降では位置情報 （例： GPS）を有効にしてください。不具合を引き起こす可能性があるため、Ortix Smartwatch に対してプライバシーガードを無効にしてください。数分経ってもデバイスが表示されない場合、Android デバイスを再起動してから再試行してください。</string>
+    <string name="pref_summary_keep_data_on_device">同期後もデバイスにアクティビティデータを保持します。 Ortix Smartwatch を他のアプリと一緒に使用する場合に便利です。</string>
+    <string name="debugactivity_really_factoryreset">工場出荷状態にリセットすると、接続されているデバイスからすべてのデータを削除します(サポートされている場合)。 Xiaomi/HuamiデバイスではBluetoothのMACアドレスも変更するため、Ortix Smartwatchには新しいデバイスとして表示されます。</string>
+    <string name="share_log_warning">Ortix Smartwatch は、健康データやユニークID（デバイスの MAC アドレスなど）、音楽の好みなど、多くの個人情報を含む可能性があるファイルを記録します。問題報告を送信する前に、ファイルを編集してこれらの情報を削除することを検討してください。</string>
+    <string name="pref_summary_expose_hr">Ortix Smartwatch の接続中に、他のアプリが HR データにリアルタイムでアクセスできるようにします</string>
+    <string name="prefs_wena3_hint_background_sync">Wenaから定期の同期化要求を受信した際にOrtix Smartwatchにアクティビティデータを同期化します</string>
+    <string name="pref_summary_custom_deviceicon">接続時に Ortix Smartwatch のアイコンの代わりに デバイス固有の Android 通知アイコンを表示します</string>
+    <string name="notification_gps_title">Ortix Smartwatch GPS</string>
+    <string name="permission_display_over_other_apps">%1$s は、 %1$s がバックグラウンドで動作しているときに Bangle.js ウォッチがインテントを経由してアクティビティを開始するために、他のアプリの上に重ねて表示する権限が必要です。 \n \nこれによって、音楽アプリを起動して音楽を再生したり、その他いろいろなことができます。 \n \n\'%2$s\' をタップし、 \'%1$s\' を選択して \'他のアプリの上に重ねて表示できるようにする\' を有効にし、戻るをタップして %1$s に戻ってください。 \n \n%1$s がこの権限を求めるのを停止するには Ortix Smartwatch の設定を開き、 \'権限の状態を確認する\' をオフにしてください。 \n \nアプリを期待通りに動作させるには、必要な権限を %1$s に与えてください。</string>
+    <string name="pref_show_changelog_summary">Ortix Smartwatch が更新された後に前バージョンからの変更履歴を表示します</string>
+    <string name="huawei_trusleep_warning">注意：これを有効にすると Ortix Smartwatch に睡眠が表示されなくなります！了承する場合はここをタップしてください。</string>
+    <string name="pref_theme_dynamic_colors_explanation">注意: ダイナミックカラーのテーマを使用するには、Android 12 以上の外観設定で壁紙の色またはカラーパレットを有効にする必要があります。有効にしない場合、Ortix Smartwatch はデフォルトの Material 3 カラーを使用します。</string>
+    <string name="pref_theme_dynamic_colors_not_available_warning">ダイナミックカラーは Android 12 未満のデバイスでは利用できません。Ortix Smartwatch はデフォルトの Material 3 カラーを使用します。</string>
+    <string name="prompt_restart_gadgetbridge">反映するには Ortix Smartwatch を再起動してください。</string>
+    <string name="pref_force_connection_type_description">デバイスが Ortix Smartwatch に応答しない場合、接続形式を指定してみてください</string>
+    <string name="location_permission_required">この機能を利用するには位置情報の権限が必要です。Ortix Smartwatchがバックグラウンドで実行されている間もアップデートを許可するには、次の画面で「権限」＞「位置情報」を開き、「常に許可」を選択してください。</string>
+</resources>

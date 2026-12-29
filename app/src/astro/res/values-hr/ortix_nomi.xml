@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Generato da tools/ortix/nomi.py: non modificare a mano. -->
+<resources xmlns:tools="http://schemas.android.com/tools" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="debugactivity_really_factoryreset">Vraćanjem na tvorničke postavke izbrisat će se svi podaci s povezanog uređaja (ako je podržano). Xiaomi/Huami uređaji također mijenjaju Bluetooth MAC adresu, tako da se pojavljuju kao novi uređaji za Ortix Smartwatch.</string>
+    <string name="this_is_a_test_notification_from_gadgetbridge">Ovo je testna obavijest s Ortix Smartwatch-a</string>
+    <string name="activity_db_management_import_export_explanation">Operacije izvoza/uvoza koriste sljedeći put (pogledajte dolje) do direktorija na vašem uređaju. Ovaj direktorij je dostupan drugim Android aplikacijama i vašem računalu. Imajte na umu da se ovaj direktorij i sve datoteke u njemu brišu ako deinstalirate Ortix Smartwatch. Podaci uključuju:
+\n Export_preference - globalne postavke
+\n Export_preference_MAC - postavke specifične za uređaj
+\n Ortix Smartwatch - bazu podataka uređaja i aktivnosti
+\n Gadgetbridge_date - baza podataka izvezena na datum
+\n *.gpx - GPS zapise
+\n *.log - datoteke zapisa
+\nOčekujte da ćete tamo pronaći svoje izvezene datoteke (ili smjestiti datoteke koje želite uvesti).:</string>
+    <string name="share_log_warning">Imajte na umu da datoteke zapisnika Ortix Smartwatcha koje mogu sadržavati mnogo osobnih podataka, uključujući, ali ne ograničavajući se na zdravstvene podatke, jedinstvene identifikatore (kao što je MAC adresa uređaja), glazbene postavke itd. Razmislite o uređivanju datoteke i uklanjanju ovih informacija prije slanja datoteke javnom izvješću o problemu.</string>
+    <string name="miband_firmware_unknown_warning">Ovaj firmware nije testiran i možda nije kompatibilan s Ortix Smartwatchom.
+\n
+\nOBESHRABLJENI ste da ga flešate!</string>
+    <string name="pref_title_general_autoconnectonbluetooth">Povežite se s Ortix Smartwatch uređajima kada je Bluetooth uključen</string>
+    <string name="pref_title_minimize_priority">Sakrij Ortix Smartwatch obavijest</string>
+    <string name="pref_summary_expose_hr">Omogućuje drugim aplikacijama pristup HR podacima u stvarnom vremenu dok je Ortix Smartwatch povezan</string>
+    <string name="discovery_connected_devices_hint">Učinite svoj uređaj vidljivim. Trenutno povezani uređaji vjerojatno neće biti otkriveni. Aktivirajte lokaciju (npr. GPS). Onemogućite Privacy Guard za Ortix Smartwatch jer se može srušiti i ponovno pokrenuti vaš telefon. Ako se uređaj ne pronađe nakon nekoliko minuta, pokušajte ponovno nakon ponovnog pokretanja mobilnog uređaja.</string>
+    <string name="gpx_receiver_activity_title">Ortix Smartwatch GPX prijemnika</string>
+    <string name="pref_summary_datetime_syctimeonconnect">Sinkroniziraj vrijeme s Ortix Smartwatch uređajima prilikom povezivanja, kada se promijeni vrijeme ili vremenska zona na Android uređaju i povremeno</string>
+    <string name="miband_firmware_known">Ovaj firmware je testiran i poznato je da je kompatibilan s Ortix Smartwatchom.</string>
+    <string name="pref_summary_pebble_enable_applogs">Ortix Smartwatch će zabilježiti zapisnike iz aplikacija za sat (zahtijeva ponovno povezivanje)</string>
+    <string name="pref_summary_custom_deviceicon">Prikaži ikonu obavijesti za Android za određeni uređaj umjesto ikone Ortix Smartwatcha kada je spojen</string>
+</resources>

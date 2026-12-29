@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Generato da tools/ortix/nomi.py: non modificare a mano. -->
+<resources xmlns:tools="http://schemas.android.com/tools" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="debugactivity_really_factoryreset">ქარხნის გადატვირთვისას წაიშლება ყველა მონაცემი დაკავშირებული მოწყობილობიდან (თუ მხარდაჭერილია). Xiaomi/Huami მოწყობილობები ასევე ცვლის Bluetooth MAC მისამართს, ამიტომ ისინი Ortix Smartwatch- ისთვის ახალი მოწყობილობებით გამოჩნდებიან.</string>
+</resources>

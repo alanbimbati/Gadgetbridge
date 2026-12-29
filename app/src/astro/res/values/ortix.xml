@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="about_activity_title">About Ortix Smartwatch</string>
+    <string name="about_description">Your watch\'s data on your phone, without accounts or servers.</string>
+    <string name="gadgetbridge_running">Ortix Smartwatch running</string>
+    <string name="first_start_open_source_text">Ortix Smartwatch is free software (AGPL-3.0). It is a modified version of Gadgetbridge, developed by its community; the Gadgetbridge project does not make or endorse this app.\n\nIt has no ads and no tracking. Your data stays on this phone: synchronization is off until you choose a folder.\n\nThe source code, the authors and the licence are listed in About.</string>
+    <string name="ortix_origine">Origin</string>
+    <string name="ortix_origine_testo">Modified version of Gadgetbridge, by the Gadgetbridge authors listed below. It is not an official Gadgetbridge app and the Gadgetbridge project does not support it.\nLicence: GNU AGPL-3.0 or later, without any warranty.</string>
+</resources>

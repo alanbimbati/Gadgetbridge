@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Generato da tools/ortix/nomi.py: non modificare a mano. -->
+<resources xmlns:tools="http://schemas.android.com/tools" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="miband_firmware_known">Este firmware foi probado e é compatíbel co Ortix Smartwatch.</string>
+    <string name="miband_firmware_unknown_warning">Este firmware non foi probado e pode non ser compatíbel co Ortix Smartwatch. 
+\n 
+\nRECOMENDASE QUE NON o instale!</string>
+    <string name="pref_title_general_autoconnectonbluetooth">Conectar ao dispositivo(s) Ortix Smartwatch ao activar o Bluetooth</string>
+    <string name="pref_summary_datetime_syctimeonconnect">Sincronizar a hora no dispositivo(s) Ortix Smartwatch ao conectar, cando cambia a hora ou a zona horaria no dispositivo Android, e periódicamente</string>
+    <string name="pref_title_minimize_priority">Ocultar a notificación de Ortix Smartwatch</string>
+    <string name="pref_summary_pebble_enable_applogs">Causa que os rexistros das apps do reloxo sexan gardados polo Ortix Smartwatch (necesita reconectar)</string>
+    <string name="this_is_a_test_notification_from_gadgetbridge">Esta é unha notificación de proba desde Ortix Smartwatch</string>
+    <string name="activity_db_management_import_export_explanation">As operacións de exportación/importación usan a seguinte ruta (ver abaixo) no teu dispositivo. Este directorio é accesible para outras aplicacións Android na túa computadora. Ten en conta que este directorio e todos os seus ficheiros serán eliminados se desinstalas Ortix Smartwatch. Datos que inclúe:\n Export_preference - axustes globais\n Export_preference_MAC - axustes específicos do dispositivo\n Ortix Smartwatch - dispositivos e base de datos de actividades\n Gadgetbridge_date - base de datos exportada nunha data\n *.gpx - gravacións GPS\n *.log - ficheiros do rexistro\nÉ de agardar que os teus ficheiros de exportación (ou ficheiros que queiras importar) estean en:</string>
+    <string name="pref_show_changelog_summary">Mostrar o rexistro de cambios desde a última versión após a actualización de Ortix Smartwatch</string>
+    <string name="pref_summary_opentracks_packagename_not_installed">Instalar Opentracks para iniciar/deter a gravación de rutas GPS desde Ortix Smartwatch.</string>
+    <string name="first_start_overview_desc">Ortix Smartwatch ten dúas pantallas principais, cadansúa co seu propósito.</string>
+    <string name="first_start_permissions_desc">Ortix Smartwatch precisa acceder a moitos servizos para funcionar correctamente. Revisa os permisos e o seu propósito.</string>
+    <string name="pref_theme_dynamic_colors_not_available_warning">As cores dinámicas non están dispoñibles no teu dispositivo, precísase Android +12. Ortix Smartwatch vai usar as cores predeterminadas de Material 3.</string>
+    <string name="pref_theme_dynamic_colors_explanation">Nota: para o decorado con cores dinámicas tes que activar Cores do fondo ou Abano de cores nos axustes da aparencia do teu Android +12. Se non é así, Ortix Smartwatch vai usar as cores predeterminadas de Material 3.</string>
+    <string name="prefs_key_enable_deprecated_notificationcollectormonitor_summary">Forza o uso dun segundo servizo en primeiro plano para manter o monitor de notificacións activo, activa esta opción se Ortix Smartwatch deixa de recibir notificacións.\nTen en conta que podería crear unha segunda notificación persistente no sistema.\nReinicia a aplicación despois de cambiar o axuste.</string>
+    <string name="huawei_sleep_breath_summary">Valora a túa respiración nun ambiente tranquilo. Pode afectar á duración da batería.\nAviso: por agora non se sincroniza con Ortix Smartwatch.</string>
+    <string name="pref_summary_expose_hr">Permite a outras apps acceder a datos do pulso cardíaco en tempo real mentras Ortix Smartwatch está conectada</string>
+    <string name="activity_db_management_backup_restore_explanation">As operacións de importación/exportación permítenche migrar ou facer copia de todos os axustes de Ortix Smartwatch, dispositivos e datos a un ficheiro zip.\n\nAo importar un ficheiro vas eliminar todos os datos existentes, dispositivos e preferencias, substituíndoas coas que conteña a copia de apoio.</string>
+    <string name="manual_discharge_summary">se desactivado, isto asume que o control intelixente de descarga está controlado por un medidor externo (non compatible con Ortix Smartwatch)</string>
+    <string name="activity_send_waypoint_short_plus_code_details">Un Plus Code curto precisa unha posición próxima para atopar a súa ubicación. Establece a túa localización nos axustes de Ortix Smartwatch, ou usa o código completo (por exemplo 8FVC9G8F+6X no lugar de 9G8F+6X).</string>
+    <string name="pref_health_connect_disable_notice">Para desactivar a exportación a Saúde Conectada, retira todos os permisos para Ortix Smartwatch na app Saúde Conectada</string>
+    <string name="health_connect_permissions_rationale_message">Ortix Smartwatch recolle datos dos teus dispositivos e, co teu permiso, compárteos con Saúde Conectada. Estes datos gárdanse no teu dispositivo e non se comparten con terceiras partes.</string>
+    <string name="health_connect_all_denied">Revogáronse ou denegáronse todos os permisos para Saúde Conectada para os datos de Ortix Smartwatch.</string>
+    <string name="health_connect_prompt_full_dao_reset">Revogáronse todos os permisos de Ortix Smartwatch para Saúde Conectada. Tamén eliminaches todos os datos? Se é así, restablecendo o historial da sincronización permites volver a sincronizar todos os datos antigos se volves a conceder o permiso.</string>
+    <string name="health_connect_sleep_session_notes">Datos do sono desde o dispositivo Ortix Smartwatch: %1$s.</string>
+    <string name="pref_huawei_features_config_warning_summary">Aviso: ao activar estes axustes tanto en Ortix Smartwatch como na app do fabricante ao mesmo tempo podería causar problemas coa app do fabricante ou non aplicarse en absoluto nas funcións do dispositivo. Establecer un código de país incorrecto pode afectar a outros axustes no dispositivo, como a configuración da frecuencia a utilizar en función da rexión etc. Actívao baixo a túa responsabilidade.\nRequire volver a conectar o dispositivo.</string>
+    <string name="pref_huawei_force_features_settings_summary">Forza que se mostren os axustes específicos para un país en Ortix Smartwatch.\n Aviso: Ortix Smartwatch vai mostrar os axustes indicados polo dispositivo como compatibles. Ten en conta que algúns axustes poden estar limitados pola app do fabricante e poderían non funcionar ou funcionar incorrectamente.</string>
+    <string name="elevation_tiles_empty">Aínda non hai teselas con altitude. Ortix Smartwatch non as descarga: tes que obtelas para a túa área e importalas aquí.</string>
+</resources>

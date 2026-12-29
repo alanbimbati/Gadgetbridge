@@ -107,6 +107,7 @@ class GBDatabaseManager @Inject constructor(
                 gbDatabase.closeDatabase()
                 var result = deleteOldActivityDatabase()
                 result = result and context.deleteDatabase(GBDatabase.DATABASE_NAME)
+                it.ortix.smartwatch.sync.Sincro.databaseCambiato(context)
                 return result
             } finally {
                 gbDatabase.setupDatabase()
@@ -158,6 +159,7 @@ class GBDatabaseManager @Inject constructor(
     fun importDB(inputStream: InputStream) {
         LOG.trace("Importing database")
         dbLock.writeLock().withLock {
+            it.ortix.smartwatch.sync.Sincro.databaseCambiato(context)
             gbDatabase.importDB(inputStream)
         }
     }

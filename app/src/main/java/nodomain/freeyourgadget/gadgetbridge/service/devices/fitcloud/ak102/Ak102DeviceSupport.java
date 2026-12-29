@@ -17,6 +17,8 @@
 
 package nodomain.freeyourgadget.gadgetbridge.service.devices.fitcloud.ak102;
 
+import android.hardware.camera2.CameraManager;
+import android.hardware.camera2.CameraCharacteristics;
 import android.annotation.SuppressLint;
 import android.bluetooth.BluetoothDevice;
 import android.bluetooth.BluetoothGatt;
@@ -24,6 +26,8 @@ import android.bluetooth.BluetoothGattCharacteristic;
 import android.bluetooth.BluetoothProfile;
 import android.content.BroadcastReceiver;
 import android.content.Context;
+import android.net.Uri;
+import android.os.Bundle;
 import android.content.Intent;
 import android.content.IntentFilter;
 import android.content.SharedPreferences;
@@ -57,6 +61,11 @@ import java.util.TreeMap;
 
 import nodomain.freeyourgadget.gadgetbridge.GBApplication;
 import nodomain.freeyourgadget.gadgetbridge.R;
+import android.widget.Toast;
+import androidx.annotation.NonNull;
+import java.io.IOException;
+import java.io.InputStream;
+import nodomain.freeyourgadget.gadgetbridge.util.FileUtils;
 import nodomain.freeyourgadget.gadgetbridge.activities.SettingsActivity;
 import nodomain.freeyourgadget.gadgetbridge.activities.devicesettings.DeviceSettingsPreferenceConst;
 import nodomain.freeyourgadget.gadgetbridge.database.DBHandler;
@@ -105,6 +114,7 @@ import nodomain.freeyourgadget.gadgetbridge.service.btle.TransactionBuilder;
 import nodomain.freeyourgadget.gadgetbridge.util.CheckSums;
 import nodomain.freeyourgadget.gadgetbridge.util.GB;
 import nodomain.freeyourgadget.gadgetbridge.util.StringUtils;
+import nodomain.freeyourgadget.gadgetbridge.devices.fitcloud.ak102.FitCloudDialInfo;
 
 public class Ak102DeviceSupport extends AbstractBTLESingleDeviceSupport {
     private static final Logger LOG = LoggerFactory.getLogger(Ak102DeviceSupport.class);
@@ -114,9 +124,19 @@ public class Ak102DeviceSupport extends AbstractBTLESingleDeviceSupport {
 
     private BluetoothGattCharacteristic writeCharacteristic;
     private BluetoothGattCharacteristic notifyCharacteristic;
+    private BluetoothGattCharacteristic otaWriteCharacteristic;
+
+    private final FitCloudOtaSender otaSender = new FitCloudOtaSender(new OtaIo());
+    private byte[] pendingDialFile;
 
     private int sendSequence;
     private byte[] deviceInfo;
+    private BluetoothGattCharacteristic realtekControl;
+    private BluetoothGattCharacteristic realtekData;
+    private byte[] realtekDeviceInfo;
+    private byte[] realtekProtocolType;
+    private boolean pendingRealtek;
+    private final RealtekDfuSender realtekSender = new RealtekDfuSender(new RealtekIo());
 
     // Reassembly state for multi-notification transport frames.
     private final ByteArrayOutputStream rxBuffer = new ByteArrayOutputStream();
@@ -140,6 +160,9 @@ public class Ak102DeviceSupport extends AbstractBTLESingleDeviceSupport {
     public Ak102DeviceSupport() {
         super(LOG);
         addSupportedService(Ak102Constants.UUID_SERVICE);
+        addSupportedService(Ak102Constants.UUID_OTA_SERVICE);
+        addSupportedService(Ak102Constants.UUID_REALTEK_OTA_SERVICE);
+        addSupportedService(Ak102Constants.UUID_REALTEK_DFU_SERVICE);
     }
 
     @Override
@@ -167,6 +190,18 @@ public class Ak102DeviceSupport extends AbstractBTLESingleDeviceSupport {
 
         builder.requestMtu(Ak102Constants.MTU_REQUEST);
         builder.notify(notifyCharacteristic, true);
+        otaWriteCharacteristic = getCharacteristic(Ak102Constants.UUID_OTA_WRITE);
+        final BluetoothGattCharacteristic otaNotify = getCharacteristic(Ak102Constants.UUID_OTA_NOTIFY);
+        if (otaNotify != null) {
+            builder.notify(otaNotify, true);
+        }
+        realtekControl = getCharacteristic(Ak102Constants.UUID_REALTEK_DFU_CONTROL);
+        realtekData = getCharacteristic(Ak102Constants.UUID_REALTEK_DFU_DATA);
+        if (realtekControl != null && realtekData != null) {
+            realtekControl.setWriteType(BluetoothGattCharacteristic.WRITE_TYPE_DEFAULT);
+            realtekData.setWriteType(BluetoothGattCharacteristic.WRITE_TYPE_NO_RESPONSE);
+        }
+        LOG.info("Watch-face channels: TopStep OTA {}, Realtek DFU {}", otaWriteCharacteristic != null, realtekControl != null && realtekData != null);
         builder.setCallback(this);
 
         // Start the application-layer login. The watch stays silent until this
@@ -178,9 +213,36 @@ public class Ak102DeviceSupport extends AbstractBTLESingleDeviceSupport {
     }
 
     @Override
+    public boolean onCharacteristicRead(final BluetoothGatt gatt,
+                                        final BluetoothGattCharacteristic characteristic,
+                                        final byte[] value, final int status) {
+        if (Ak102Constants.UUID_REALTEK_DEVICE_INFO.equals(characteristic.getUuid())) {
+            realtekDeviceInfo = value;
+            LOG.info("Realtek OTA device info: {}", GB.hexdump(value));
+            return true;
+        }
+        if (Ak102Constants.UUID_REALTEK_PROTOCOL_TYPE.equals(characteristic.getUuid())) {
+            realtekProtocolType = value;
+            LOG.info("Realtek OTA protocol type: {}", GB.hexdump(value));
+            return true;
+        }
+        return super.onCharacteristicRead(gatt, characteristic, value, status);
+    }
+
+    @Override
     public boolean onCharacteristicChanged(final BluetoothGatt gatt,
                                            final BluetoothGattCharacteristic characteristic,
                                            final byte[] value) {
+        if (Ak102Constants.UUID_OTA_NOTIFY.equals(characteristic.getUuid())) {
+            LOG.debug("OTA RX: {}", GB.lazyHexdump(value));
+            otaSender.onNotify(value);
+            return true;
+        }
+        if (Ak102Constants.UUID_REALTEK_DFU_CONTROL.equals(characteristic.getUuid())) {
+            LOG.debug("Realtek DFU RX: {}", GB.lazyHexdump(value));
+            realtekSender.onNotify(value);
+            return true;
+        }
         if (!Ak102Constants.UUID_CHARACTERISTIC_NOTIFY.equals(characteristic.getUuid())) {
             return super.onCharacteristicChanged(gatt, characteristic, value);
         }
@@ -287,6 +349,11 @@ public class Ak102DeviceSupport extends AbstractBTLESingleDeviceSupport {
             case Ak102Constants.CMD_SETTINGS:
                 handleSettingsPacket(keyId, keyData);
                 return;
+            case Ak102Constants.CMD_DFU:
+                if (keyId == Ak102Constants.KEY_DFU_PREPARE_RESPONSE) {
+                    handleDfuPrepare(keyData);
+                }
+                return;
             case Ak102Constants.CMD_NOTIFICATION:
                 handleTelephonyPacket(keyId);
                 return;
@@ -323,6 +390,13 @@ public class Ak102DeviceSupport extends AbstractBTLESingleDeviceSupport {
                 return;
             case Ak102Constants.KEY_CONFIG_RESPONSE:
                 handleConfig(keyData);
+                return;
+            case Ak102Constants.KEY_DIAL_INFO_RESPONSE:
+                handleDialInfo(keyData);
+                return;
+            case Ak102Constants.KEY_SHAPE_RESPONSE:
+                LOG.info("FitCloud shape: {}", GB.hexdump(keyData));
+                getAk102Prefs().edit().putString(Ak102Constants.PREF_SHAPE, GB.hexdump(keyData)).apply();
                 return;
             case Ak102Constants.KEY_PUSH_FIND_PHONE:
                 handleFindPhone(true);
@@ -435,9 +509,33 @@ public class Ak102DeviceSupport extends AbstractBTLESingleDeviceSupport {
     }
 
     private void handleFindPhone(final boolean start) {
+        if (getAk102Prefs().getBoolean(Ak102Constants.PREF_FIND_PHONE_TORCH, false)) {
+            if (start) {
+                toggleTorch();
+            }
+            return;
+        }
         final GBDeviceEventFindPhone event = new GBDeviceEventFindPhone();
         event.event = start ? GBDeviceEventFindPhone.Event.START : GBDeviceEventFindPhone.Event.STOP;
         evaluateGBDeviceEvent(event);
+    }
+
+    private boolean torchOn;
+
+    private void toggleTorch() {
+        final CameraManager cameras = (CameraManager) getContext().getSystemService(Context.CAMERA_SERVICE);
+        try {
+            for (final String id : cameras.getCameraIdList()) {
+                if (Boolean.TRUE.equals(cameras.getCameraCharacteristics(id).get(CameraCharacteristics.FLASH_INFO_AVAILABLE))) {
+                    torchOn = !torchOn;
+                    cameras.setTorchMode(id, torchOn);
+                    return;
+                }
+            }
+            LOG.warn("No camera with a flash");
+        } catch (final Exception e) {
+            LOG.error("Toggling the torch failed", e);
+        }
     }
 
     private void handleTypedEvent(final byte[] keyData) {
@@ -603,6 +701,10 @@ public class Ak102DeviceSupport extends AbstractBTLESingleDeviceSupport {
         sendPacket(builder, Ak102Constants.CMD_SETTINGS, Ak102Constants.KEY_CONFIG_REQUEST, null);
         sendPacket(builder, Ak102Constants.CMD_SETTINGS, Ak102Constants.KEY_BATTERY_REQUEST, null);
         sendPacket(builder, Ak102Constants.CMD_SETTINGS, Ak102Constants.KEY_ALARMS_REQUEST, null);
+        sendPacket(builder, Ak102Constants.CMD_SETTINGS, Ak102Constants.KEY_DIAL_INFO_REQUEST, null);
+        if (!supportsWatchFeature(Ak102Constants.FEATURE_NO_SHAPE_QUERY)) {
+            sendPacket(builder, Ak102Constants.CMD_SETTINGS, Ak102Constants.KEY_SHAPE_REQUEST, null);
+        }
         builder.setDeviceState(GBDevice.State.INITIALIZED);
         builder.queue();
         sendVolume();
@@ -1836,6 +1938,8 @@ public class Ak102DeviceSupport extends AbstractBTLESingleDeviceSupport {
     @Override
     public void dispose() {
         synchronized (ConnectionMonitor) {
+            otaSender.cancel();
+            realtekSender.cancel();
             realtimeHandler.removeCallbacks(realtimeStepsPoll);
             unregisterBondStateReceiver();
             super.dispose();
@@ -2584,5 +2688,161 @@ public class Ak102DeviceSupport extends AbstractBTLESingleDeviceSupport {
         out[offset + 1] = (byte) ((value >> 16) & 0xFF);
         out[offset + 2] = (byte) ((value >> 8) & 0xFF);
         out[offset + 3] = (byte) (value & 0xFF);
+    }
+
+    // Watch faces -----------------------------------------------------------
+
+    private void handleDialInfo(final byte[] keyData) {
+        getAk102Prefs().edit().putString(Ak102Constants.PREF_DIAL_INFO, GB.hexdump(keyData)).apply();
+        LOG.info("FitCloud dial info raw: {} parsed: {}", GB.hexdump(keyData), FitCloudDialInfo.parse(keyData, deviceInfo));
+    }
+
+    @Override
+    public void onInstallApp(final Uri uri, @NonNull final Bundle options) {
+        if (otaSender.isRunning() || realtekSender.isRunning() || pendingDialFile != null) {
+            GB.toast(getContext(), getContext().getString(R.string.fitcloud_dial_busy), Toast.LENGTH_LONG, GB.WARN);
+            return;
+        }
+        final byte[] data;
+        try (InputStream in = getContext().getContentResolver().openInputStream(uri)) {
+            if (in == null) {
+                throw new IOException("cannot open " + uri);
+            }
+            data = FileUtils.readAll(in, 16 * 1024 * 1024);
+        } catch (final IOException e) {
+            LOG.error("Failed to read watch face", e);
+            installFailed(e.getMessage());
+            return;
+        }
+        final boolean container = FitCloudOtaSender.parseContainer(data) != null;
+        final boolean realtek = !container && RealtekDfuSender.isImage(data);
+        if (!container && !realtek) {
+            installFailed(getContext().getString(R.string.fitcloud_dial_bad_file));
+            return;
+        }
+        if (container ? otaWriteCharacteristic == null : realtekControl == null || realtekData == null) {
+            installFailed(getContext().getString(R.string.fitcloud_dial_transport_unsupported));
+            return;
+        }
+        final FitCloudDialInfo info = FitCloudDialInfo.parse(
+                GB.hexStringToByteArray(getAk102Prefs().getString(Ak102Constants.PREF_DIAL_INFO, "")), deviceInfo);
+        final FitCloudDialInfo.Slot slot = info == null ? null : info.firstPushableSlot();
+        if (slot != null && container) {
+            // The watch picks the target slot from this byte of the container header.
+            data[35] = (byte) (slot.binFlag == 0xA1 ? 0 : slot.binFlag - 0xA4);
+        } else if (slot != null && slot.binFlag != 0 && data.length > 516) {
+            // Realtek bins carry the slot flag in the TLV block and as the low byte of the image id.
+            data[61] = (byte) slot.binFlag;
+            data[516] = (byte) slot.binFlag;
+        }
+        LOG.info("Installing watch face ({}) into {}", container ? "TopStep OTA" : "Realtek DFU", slot);
+        pendingRealtek = realtek;
+        pendingDialFile = data;
+        getDevice().setBusyTask(R.string.fitcloud_dial_installing, getContext());
+        getDevice().sendDeviceUpdateIntent(getContext());
+        GB.updateInstallNotification(getContext().getString(R.string.fitcloud_dial_installing), true, 0, getContext());
+        sendSimpleCommand("fitcloud-dfu-prepare", Ak102Constants.CMD_DFU, Ak102Constants.KEY_DFU_PREPARE, null);
+    }
+
+    private void handleDfuPrepare(final byte[] keyData) {
+        final byte[] file = pendingDialFile;
+        if (file == null) {
+            return;
+        }
+        final int result = keyData.length >= 2 && keyData[0] != 0 ? keyData[1] & 0xFF : 0;
+        LOG.info("FitCloud DFU prepare: {} -> {}", GB.hexdump(keyData), result);
+        if (result != 0) {
+            pendingDialFile = null;
+            installFailed(getContext().getString(R.string.fitcloud_dial_watch_refused, result));
+            return;
+        }
+        if (!pendingRealtek) {
+            otaSender.start(file);
+            return;
+        }
+        realtekDeviceInfo = null;
+        realtekProtocolType = null;
+        final TransactionBuilder builder = createTransactionBuilder("realtek-dfu-prepare");
+        builder.notify(realtekControl, true);
+        final BluetoothGattCharacteristic info = getCharacteristic(Ak102Constants.UUID_REALTEK_DEVICE_INFO);
+        if (info != null) {
+            builder.read(info);
+        }
+        final BluetoothGattCharacteristic protocol = getCharacteristic(Ak102Constants.UUID_REALTEK_PROTOCOL_TYPE);
+        if (protocol != null) {
+            builder.read(protocol);
+        }
+        builder.run(() -> realtekSender.start(file, realtekDeviceInfo, realtekProtocolType, getMTU()));
+        builder.queue();
+    }
+
+    private void installFailed(final String message) {
+        LOG.warn("Watch face install failed: {}", message);
+        if (getDevice().isBusy()) {
+            getDevice().unsetBusyTask();
+            getDevice().sendDeviceUpdateIntent(getContext());
+        }
+        GB.updateInstallNotification(getContext().getString(R.string.fitcloud_dial_failed, message), false, 0, getContext());
+    }
+
+    private final class OtaIo implements FitCloudOtaSender.Io {
+        @Override
+        public void write(final byte[] data, final int chunkSize) {
+            final TransactionBuilder builder = createTransactionBuilder("fitcloud-ota");
+            builder.writeChunkedData(otaWriteCharacteristic, data, chunkSize);
+            builder.queue();
+        }
+
+        @Override
+        public int maxChunkSize() {
+            return Math.max(20, getMTU() - 3);
+        }
+
+        @Override
+        public void onProgress(final int percent) {
+            GB.updateInstallNotification(getContext().getString(R.string.fitcloud_dial_installing), true, percent, getContext());
+        }
+
+        @Override
+        public void onFinished(final boolean success, final String error) {
+            pendingDialFile = null;
+            if (!success) {
+                installFailed(error);
+                return;
+            }
+            getDevice().unsetBusyTask();
+            getDevice().sendDeviceUpdateIntent(getContext());
+            GB.updateInstallNotification(getContext().getString(R.string.fitcloud_dial_done), false, 100, getContext());
+            sendSimpleCommand("fitcloud-dial-info", Ak102Constants.CMD_SETTINGS, Ak102Constants.KEY_DIAL_INFO_REQUEST, null);
+        }
+    }
+
+    private final class RealtekIo implements RealtekDfuSender.Io {
+        private final OtaIo finish = new OtaIo();
+
+        @Override
+        public void writeControl(final byte[] data) {
+            final TransactionBuilder builder = createTransactionBuilder("realtek-dfu-control");
+            builder.write(realtekControl, data);
+            builder.queue();
+        }
+
+        @Override
+        public void writeData(final byte[] data, final int chunkSize, final Runnable after) {
+            final TransactionBuilder builder = createTransactionBuilder("realtek-dfu-data");
+            builder.writeChunkedData(realtekData, data, chunkSize);
+            builder.run(after);
+            builder.queue();
+        }
+
+        @Override
+        public void onProgress(final int percent) {
+            finish.onProgress(percent);
+        }
+
+        @Override
+        public void onFinished(final boolean success, final String error) {
+            finish.onFinished(success, error);
+        }
     }
 }

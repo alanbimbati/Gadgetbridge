@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Generato da tools/ortix/nomi.py: non modificare a mano. -->
+<resources xmlns:tools="http://schemas.android.com/tools" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="miband_firmware_known">Questo firmware è stato testato ed è compatibile con Ortix Smartwatch.</string>
+    <string name="miband_firmware_unknown_warning">Questo firmware non è stato testato e potrebbe non essere compatibile con Ortix Smartwatch. 
+\n 
+\nNON è consigliato installarlo sulla tua Mi Band!</string>
+    <string name="pref_title_general_autoconnectonbluetooth">Collegati al/ai dispositivo/i Ortix Smartwatch quando il Bluetooth viene acceso</string>
+    <string name="pref_summary_datetime_syctimeonconnect">Sincronizza l\'orario del/i dispositivo/i al collegamento con Ortix Smartwatch e quando viene cambiata l\'ora o il fuso orario sul dispositivo e periodicamente</string>
+    <string name="pref_title_minimize_priority">Nascondi l\'icona di Ortix Smartwatch nell\'area delle notifiche</string>
+    <string name="pref_summary_pebble_enable_applogs">Il log delle applicazioni che girano su Pebble verrà aggiunto a quello di Ortix Smartwatch (richiede riconessione)</string>
+    <string name="this_is_a_test_notification_from_gadgetbridge">Notifica di prova creata da Ortix Smartwatch</string>
+    <string name="activity_db_management_import_export_explanation">Le operazioni di importazione/esportazione utilizzano questo percorso (vedi sotto) a una cartella sul tuo dispositivo. Questa cartella è accessibile da altre applicazioni Android e dal tuo computer. Nota che questa cartella e tutti i file in essa contenuti vengono eliminati quando disinstalli Ortix Smartwatch. Tra i dati sono inclusi:
+\nExport_preference - impostazioni globali
+\nExport_preference_MAC - impostazioni specifiche del dispositivo
+\nOrtix Smartwatch - database del dispositivo e delle attività
+\nGadgetbridge_data - database esportato in una data particolare
+\n*.gpx - registrazioni del GPS
+\n*.log - file di log
+\nLa posizione dei file esportati (o quella da cui vuoi importare i file) è la seguente:</string>
+    <string name="share_log_warning">Tieni presente che i file di log di Ortix Smartwatch possono contenere molte informazioni personali, inclusi, a titolo esemplificativo, dati sulla salute, identificatori univoci (come l\'indirizzo MAC del dispositivo), preferenze musicali, ecc. Modifica il file per rimuovere queste informazioni prima di inviare il file in una segnalazione di errore visibile pubblicamente.</string>
+    <string name="pref_summary_expose_hr">Consente ad altre applicazioni di accedere ai dati cardiaci in tempo reale mentre Ortix Smartwatch è collegato</string>
+    <string name="pref_summary_custom_deviceicon">Mostra l\'icona di notifica di un dispositivo specifico per Android invece l\'icona di Ortix Smartwatch quando è connesso</string>
+    <string name="gpx_receiver_activity_title">Ricevitore GPX Ortix Smartwatch</string>
+    <string name="notification_gps_title">GPS Ortix Smartwatch</string>
+    <string name="pref_show_changelog_summary">Visualizza il changelog dall\'ultima versione dopo l\'aggiornamento di Ortix Smartwatch</string>
+    <string name="pref_theme_dynamic_colors_not_available_warning">I colori dinamici non sono disponibili sul tuo dispositivo, solo Android 12+ supporta questa funzionalità. Ortix Smartwatch userà i colori predefiniti di Material 3.</string>
+    <string name="pref_theme_dynamic_colors_explanation">Nota: per il tema con colori dinamici è necessario attivare Colori sfondo o Tavolozza colori nelle impostazioni di aspetto di Android 12+. Altrimenti, Ortix Smartwatch userà i colori predefiniti di Material 3.</string>
+    <string name="prefs_wena3_hint_background_sync">Consenti a Wena di chiedere periodicamente a Ortix Smartwatch di scaricare i dati di attività dal dispositivo</string>
+    <string name="huawei_trusleep_warning">Attenzione: attivando questa opzione, tutti i sonni verranno visualizzati come sonni leggeri in Ortix Smartwatch! Clicca qui se accetti.</string>
+    <string name="pref_force_connection_type_description">Si può provare a forzare il tipo di connessione nel caso in cui il dispositivo non risponda a Ortix Smartwatch</string>
+    <string name="pref_summary_garmin_default_reply_suffix">Appendice in aggiunta al suffisso impostato in Ortix Smartwatch</string>
+    <string name="activity_db_management_backup_restore_explanation">Le operazioni di importazione/esportazione consentono di migrare o eseguire il backup di tutte le impostazioni, i dispositivi e i dati di Ortix Smartwatch da e verso un file zip.\n\nL\'importazione di un file rimuove tutti i dati, i dispositivi e le preferenze esistenti, sostituendoli completamente con il backup.</string>
+    <string name="first_start_overview_desc">Ortix Smartwatch ha due visuali principali, ognuna con un proprio scopo.</string>
+    <string name="first_start_permissions_desc">Ortix Smartwatch ha bisogno di molti permessi per svolgere tutte le sue funzioni. Esamina i permessi e i loro scopi qui di seguito.</string>
+    <string name="manual_discharge_summary">quando disabilitato presuppone uno scaricamento intelligente controllato da un contatore di potenza esterno (non supportato da Ortix Smartwatch)</string>
+</resources>

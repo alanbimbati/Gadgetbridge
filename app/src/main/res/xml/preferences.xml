@@ -270,7 +270,7 @@
                 android:summary="@string/pref_main_screens_summary" />
 
             <ListPreference
-                android:defaultValue="dashboard"
+                android:defaultValue="@string/ortix_prima_scheda"
                 android:entries="@array/pref_main_screens_items"
                 android:entryValues="@array/pref_main_screens_items_values"
                 android:key="default_main_screen"

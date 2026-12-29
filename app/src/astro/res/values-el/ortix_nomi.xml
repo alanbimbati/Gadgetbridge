@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Generato da tools/ortix/nomi.py: non modificare a mano. -->
+<resources xmlns:tools="http://schemas.android.com/tools" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="miband_firmware_known">Αυτό το λογισμικό έχει δοκιμαστεί και είναι συμβατό με το Ortix Smartwatch.</string>
+    <string name="miband_firmware_unknown_warning">Αυτό το λογισμικό δεν έχει δοκιμαστεί και ενδέχεται να μην είναι συμβατό με το Ortix Smartwatch. 
+\n 
+\nΔΕΝ συνίσταται η εγκατάσταση του!</string>
+    <string name="pref_title_minimize_priority">Απόκρυψη του εικονιδίου της εφαρμογής Ortix Smartwatch από τη μπάρα ειδοποιήσεων</string>
+    <string name="pref_summary_pebble_enable_applogs">Θα αναγκάσει τις καταγραφές από τις εφαρμογές του smartwatch να καταγράφονται από το Ortix Smartwatch (απαιτεί επανασύνδεση)</string>
+    <string name="this_is_a_test_notification_from_gadgetbridge">Αυτή είναι μία δοκιμαστική ειδοποίηση από το Ortix Smartwatch</string>
+    <string name="discovery_connected_devices_hint">Ενεργοποιήστε την επιλογή \"εντοπισμού bluetooth\". Οι συνδεδεμένες συσκευές είναι πιθανόν να μην εντοπιστούν. Σε εκδόσεις του Android από το 6 και νεότερες ενεργοποιήστε τις υπηρεσίες τοποθεσίας του κινητού (π.χ. GPS). Απενεργοποιήστε το Ortix Smartwatch από το Privacy Guard, επειδή μπορεί να κάνει το κινητό σας τυχαίες επανεκκινήσεις. Αν, μετά από λίγα λεπτά, δεν βρεθεί καμία συσκευή, ξαναδοκιμάστε αφού πρώτα επανεκκινήσετε το τηλέφωνό σας.</string>
+    <string name="pref_summary_dont_ack_transfers">Εάν η μεταφορά των δεδομένων δραστηριότητας δεν επιβεβαιωθεί, τα δεδομένα δεν θα διαγραφούν. Χρήσιμο αν το Ortix Smartwatch χρησιμοποιείται παράλληλα με άλλες εφαρμογές.</string>
+    <string name="pref_summary_keep_data_on_device">Θα κρατηθούν τα δεδομένα της δραστηριότητας στη συσκευή και μετά τον συγχρονισμό. Χρήσιμο αν το Ortix Smartwatch χρησιμοποιείται παράλληλα με άλλες εφαρμογές. Αυτό μπορεί να προκαλέσει την εξάντληση του χώρου του ρολογιού ή/και τη διακοπή του συγχρονισμού.</string>
+    <string name="activity_db_management_import_export_explanation">Η λειτουργία της βάσης δεδομένων χρησιμοποιεί τον ακόλουθο φάκελο στη συσκευή σας. Ο φάκελος αυτός είναι προσπελάσιμος από άλλες εφαρμογές Android και από τον υπολογιστή. Σημειώστε, ότι αυτός ο φάκελος και όλα τα αρχεία που περιέχει διαγράφονται εάν απεγκαταστήσετε το Ortix Smartwatch. Τα βάση περιλαμβάνει:\nExport_preference - ρυθμίσεις εφαρμογής\nExport_preference_MAC - ρυθμίσεις συσκευών\nOrtix Smartwatch - βάση δεδομένων συσκευών και δραστηριοτήτων\nGadgetbridge_date - βάση δεδομένων που εξήχθη σε μια ημερομηνία\n*.gpx - εγγραφές GPS\n*.log - αρχεία καταγραφής\nΕκεί θα βρείτε την βάση δεδομένων που θα εξάγετε (ή βάλτε εκεί τη βάση δεδομένων που θέλετε να εισάγετε):</string>
+    <string name="pref_summary_expose_hr">Επιτρέπει σε άλλες εφαρμογές να έχουν πρόσβαση στα δεδομένα καρδιακού παλμού σε πραγματικό χρόνο, ενώ το Ortix Smartwatch είναι συνδεδεμένο</string>
+    <string name="pref_summary_custom_deviceicon">Εμφάνιση ενός συγκεκριμένου εικονιδίου ειδοποίησης Android αντί για το εικονίδιο του Ortix Smartwatch όταν η συσκευή είναι συνδεδεμένη</string>
+</resources>

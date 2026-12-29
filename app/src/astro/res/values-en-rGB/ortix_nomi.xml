@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Generato da tools/ortix/nomi.py: non modificare a mano. -->
+<resources xmlns:tools="http://schemas.android.com/tools" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="pref_summary_custom_deviceicon">Show a device specific Android notification icon instead the Ortix Smartwatch icon when connected</string>
+    <string name="pref_summary_expose_hr">Allows other apps to access HR data in realtime while Ortix Smartwatch is connected</string>
+    <string name="share_log_warning">Please keep in mind Ortix Smartwatch logs files that may contain lots of personal info, including but not limited to health data, unique identifiers (such as a device\'s MAC address), music preferences, etc. Consider editing the file and removing this info before sending the file to a public issue report.</string>
+    <string name="debugactivity_really_factoryreset">Doing a factory reset will delete all data from the connected device (if supported). Xiaomi/Huami devices also change Bluetooth MAC address, so they appear as a new devices to Ortix Smartwatch.</string>
+    <string name="discovery_connected_devices_hint">Make your device discoverable. Currently connected devices will likely not be discovered. Activate location (e.g. GPS) on Android 6+. Disable Privacy Guard for Ortix Smartwatch, because it may crash and reboot your phone. If no device is found after a few minutes, try again after rebooting your mobile device.</string>
+    <string name="this_is_a_test_notification_from_gadgetbridge">This is a test notification from Ortix Smartwatch</string>
+    <string name="pref_summary_pebble_enable_applogs">Will cause logs from watch apps to be logged by Ortix Smartwatch (requires reconnect)</string>
+    <string name="pref_title_minimize_priority">Hide the Ortix Smartwatch notification</string>
+    <string name="pref_summary_datetime_syctimeonconnect">Sync time to Ortix Smartwatch device when connecting, and when time or time zone changes on Android device</string>
+    <string name="pref_title_general_autoconnectonbluetooth">Connect to Ortix Smartwatch device when Bluetooth is turned on</string>
+    <string name="miband_firmware_unknown_warning">This firmware is untested and may not be compatible with Ortix Smartwatch.
+\n
+\nYou are DISCOURAGED from flashing it!</string>
+    <string name="miband_firmware_known">This firmware has been tested and is known to be compatible with Ortix Smartwatch.</string>
+    <string name="activity_db_management_import_export_explanation">The export/import operations use the following path (see below) to a directory on your device. This directory is accessible to other Android apps and your computer. Do note, that this directory and all containing files are deleted if you uninstall Ortix Smartwatch. The data includes:
+\n Export_preference - global settings
+\n Export_preference_MAC - device specific settings
+\n Ortix Smartwatch - device and activity database
+\n Gadgetbridge_date - database exported on a date
+\n *.gpx - GPS recordings
+\n *.log - log files
+\nExpect to find your exported files (or place the files you want to import) there:</string>
+    <string name="gpx_receiver_activity_title">GPX Receiver Ortix Smartwatch</string>
+</resources>

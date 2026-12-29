@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Generato da tools/ortix/nomi.py: non modificare a mano. -->
+<resources xmlns:tools="http://schemas.android.com/tools" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="miband_firmware_known">קושחה זו נבדקה וידוע כי היא נתמכת ב־Ortix Smartwatch.</string>
+    <string name="miband_firmware_unknown_warning">קושחה זו לא נבדקה ויתכן כי אינה נתמכת ב־Ortix Smartwatch.
+\n
+\nלא מומלץ להתקין אותה!</string>
+    <string name="pref_title_general_autoconnectonbluetooth">התחברות להתקני Ortix Smartwatch כאשר ה־Bluetooth פועל</string>
+    <string name="pref_summary_datetime_syctimeonconnect">סנכרון השעה בהתקני Ortix Smartwatch בעת ההתחברות וכאשר השעה או אזור הזמן משתנים בהתקן ה־Android ומדי פעם בפעם</string>
+    <string name="pref_title_minimize_priority">הסתרת ההודעות של Ortix Smartwatch</string>
+    <string name="pref_summary_pebble_enable_applogs">יגרום לרישומים מיישומי השעון להיות מתועדים ב־Ortix Smartwatch (נדרשת הפעלה מחדש)</string>
+    <string name="this_is_a_test_notification_from_gadgetbridge">זוהי התראה לבדיקה מ־Ortix Smartwatch</string>
+    <string name="discovery_connected_devices_hint">יש להפעיל את האפשרות לאיתור ההתקן שלך. התקנים שכבר מחוברים כעת לא יתגלו. יש להפעיל מיקום (GPS). יש לכבות את הגנת הפרטיות עבור Ortix Smartwatch כיוון שהיכולת הזאת עלולה להקריס ולהפעיל מחדש את הטלפון שלך. אם לא נמצא אף התקן לאחר מספר דקות יש לנסות שוב לאחר הפעלת הטלפון הנייד שלך מחדש.</string>
+    <string name="pref_summary_dont_ack_transfers">אם הנתונים לא יאושרו בצמיד, נתוני הפעילות לא יימחקו. שימושי אם נעשה שימוש ביישומונים שונים למעט Ortix Smartwatch.</string>
+    <string name="pref_summary_keep_data_on_device">תכונה זו תגרום לשמירת נתוני הפעילות על ההתקן גם לאחר הסנכרון. שימושי אם נעשה שימוש ביישומונים שונים למעט Ortix Smartwatch. יכול לגמור את המקום הפנוי ו/או לעצור את הסנכרון.</string>
+    <string name="activity_db_management_import_export_explanation">פעולות ייבוא/ייצוא משתמשות בנתיב הבא (מופיע להלן) במכשיר שלך. התיקייה הזאת חשופה ליישומוני Android אחרים ולמחשב שלך. נא לשים לב שהתיקייה הסרת על כל תוכנה תימחק בכל הסרת Ortix Smartwatch. הנתונים כוללים:
+\nExport_preference - הגדרות גלובליות
+\nExport_preference_MAC - הגדרות למכשיר מסוים
+\n Ortix Smartwatch - מסד נתוני מכשיר ופעילות
+\n Gadgetbridge_date - התאריך בוא ייוצא מסד הנתונים
+\n ‎*.gpx - הקלטות GPS
+\n ‎*.log - קובצי יומנים
+\nהקבצים שלך אמורים להיות (או ששם עליך להביא את מה שמיועד לייבוא) פה:</string>
+    <string name="share_log_warning">נא לשים לב שקובצי היומן של Ortix Smartwatch עשויים להכיל פרטים אישיים רבים, לרבות אך לא רק נתונים רפואיים, מזהים ייחודיים (כגון כתובת החומרה של המכשיר), העדפות מוזיקליות וכו׳. מוטב לערוך את הקובץ ולהסיר את המידע הזה בטרם הגשתו באופן ציבורי כדי לדווח על תקלה.</string>
+    <string name="debugactivity_really_factoryreset">איפוס להגדרות יצרן ימחק את כל הנתונים מההתקן המקושר (אם יש תמיכה בזה). מכשירים מבית Xiaomi/Huami גם משנים את כתובת החומרה (MAC), כך שבעיני Ortix Smartwatch הם נחשבים למכשירים חדשים.</string>
+    <string name="pref_summary_expose_hr">מאפשר ליישומונים אחרים לגשת לנתוני דופק בזמן אמת כש־Ortix Smartwatch מחובר</string>
+    <string name="pref_summary_custom_deviceicon">הצגת התראת Android תואמת מכשיר במקום הסמל של Ortix Smartwatch כשיש חיבור</string>
+    <string name="gpx_receiver_activity_title">מקלט GPX ל־Ortix Smartwatch</string>
+    <string name="notification_gps_title">GPS של Ortix Smartwatch</string>
+    <string name="pref_show_changelog_summary">הצגת יומן השינויים מאז הגרסה האחרונה לאחר עדכון Ortix Smartwatch</string>
+    <string name="pref_theme_dynamic_colors_explanation">לתשומת לבך: לטובת ערכת הצבעים הדינמיים יש להפעיל צבעי טפט או ערכת צבעים בהגדרות המראה ב־Android 12+‎ שלך. אם לא, Ortix Smartwatch ישתמש בצבעי Material 3 כברירת מחדל.</string>
+    <string name="pref_theme_dynamic_colors_not_available_warning">צבעים דינמיים לא זמינים במכשיר שלך, רק Android 12 ומעלה תומך ביכולת הזאת. Ortix Smartwatch ישתמש בצבעי ברירת המחדל של Material 3.</string>
+    <string name="prefs_wena3_hint_background_sync">לאפשר ל־Wena לבקש מ־Ortix Smartwatch להוריד נתוני פעילות מהמכשיר מדי פעם בפעם</string>
+    <string name="pref_force_connection_type_description">אפשר לנסות לכפות את סוג החיבור אם ההתקן שלך לא מגיב ל־Ortix Smartwatch</string>
+    <string name="huawei_trusleep_warning">אזהרה: אין מימוש מלא של TruSleep™‎. הפעלתו בחלק מהמכשירים עלו לגרום לכך שכל נתוני השינה יופיע כשינה קלילה ב־Ortix Smartwatch!</string>
+</resources>

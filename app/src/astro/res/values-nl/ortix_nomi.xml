@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Generato da tools/ortix/nomi.py: non modificare a mano. -->
+<resources xmlns:tools="http://schemas.android.com/tools" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="miband_firmware_known">Deze firmware is getest en is compatibel met Ortix Smartwatch.</string>
+    <string name="miband_firmware_unknown_warning">Deze firmware is niet getest en is mogelijk niet compatibel met Ortix Smartwatch. 
+\n 
+\nU wordt AFGERADEN om deze te installeren!</string>
+    <string name="pref_title_general_autoconnectonbluetooth">Verbind met Ortix Smartwatch-apparaten wanneer Bluetooth wordt ingeschakeld</string>
+    <string name="pref_title_minimize_priority">Verberg de Ortix Smartwatch-melding</string>
+    <string name="pref_summary_pebble_enable_applogs">Zorgt ervoor dat logs van horloge-apps gelogd zullen worden door Ortix Smartwatch (opnieuw verbinden vereist)</string>
+    <string name="this_is_a_test_notification_from_gadgetbridge">Dit is een testmelding van Ortix Smartwatch</string>
+    <string name="activity_db_management_import_export_explanation">De export-/importbewerkingen gebruiken het volgende pad (zie hieronder) naar een map op uw apparaat. Deze map is toegankelijk voor andere Android-apps en uw computer. Houd er rekening mee dat deze map en alle bestanden erin, worden verwijderd als u Ortix Smartwatch verwijdert. De gegevens omvatten:
+\nExport_preference - globale instellingen
+\nExport_preference_MAC - apparaatspecifieke instellingen
+\nOrtix Smartwatch - apparaat- en activiteitendatabase
+\nGadgetbridge_date - database geëxporteerd op een datum
+\n* .gpx - GPS-opnames
+\n* .log - logbestanden
+\nUw geëxporteerde bestanden kunt u hier vinden (of plaats de bestanden die u wilt importeren hier):</string>
+    <string name="debugactivity_really_factoryreset">Het terugzetten van de fabrieksinstellingen zal alle data van het verbonden apparaat verwijderen (indien ondersteund). Xiaomi/Huami-apparaten veranderen ook van Bluetooth MAC-adres, zodat deze zullen verschijnen als nieuwe apparaten in Ortix Smartwatch.</string>
+    <string name="share_log_warning">Hou er alsjeblieft rekening mee dat Ortix Smartwatch bestanden logt die veel persoonlijke informatie kunnen bevatten, inclusief maar niet gelimiteerd tot gezondheidsgegevens, unieke identificatiegegevens (zoals het MAC-adres van een apparaat), muziekvoorkeuren, enz. Overweeg het handmatig verwijderen van deze gegevens uit dit bestand alvorens deze te verzenden naar een publiek foutrapport.</string>
+    <string name="pref_summary_expose_hr">Sta andere apps toe HR-data te benaderen in realtime terwijl Ortix Smartwatch verbonden is</string>
+    <string name="pref_summary_custom_deviceicon">Toon een apparaatspecifiek Android-meldpictogram in plaats van het Ortix Smartwatch-pictogram indien verbonden</string>
+    <string name="gpx_receiver_activity_title">GPX-ontvanger Ortix Smartwatch</string>
+    <string name="notification_gps_title">Ortix Smartwatch GPS</string>
+    <string name="pref_theme_dynamic_colors_not_available_warning">Dynamische kleuren zijn niet beschikbaar op je apparaat, alleen Android 12+ ondersteunt deze functionaliteit. Ortix Smartwatch zal de standaard Material 3-kleuren gebruiken.</string>
+    <string name="pref_theme_dynamic_colors_explanation">Let op: voor het dynamische-kleurenthema moet je Achtergrond-gebaseerde Kleuren of Kleurenpalet in je Android 12+ weergaveinstellingen inschakelen. Als je dat niet doet, zal Ortix Smartwatch de standaard Material 3-kleuren gebruiken.</string>
+    <string name="prefs_wena3_hint_background_sync">Sta de Wena toe om periodiek Ortix Smartwatch te vragen om activiteitsgegevens te downloaden van het apparaat</string>
+    <string name="pref_force_connection_type_description">U kunt proberen het type verbinding te forceren indien het Ortix Smartwatch niet lukt om verbinding te maken</string>
+    <string name="prompt_restart_gadgetbridge">Herstart Ortix Smartwatch om de functie te activeren.</string>
+    <string name="pref_summary_garmin_default_reply_suffix">Wordt toegevoegd aanvullend aan de bestaande toevoegingen in Ortix Smartwatch</string>
+    <string name="activity_db_management_backup_restore_explanation">De export- en import-functies maken het mogelijk om alle Ortix Smartwatch-instellingen, apparaten en data te back-uppen of te migreren via een zip-bestand.
+\n
+\nHet importeren van een zip-bestand zal alle bestaande data, apparaten en instellingen verwijderen, en volledig vervangen met de back-up.</string>
+    <string name="first_start_overview_desc">Ortix Smartwatch heeft twee weergaven, elk met hun eigen opzet.</string>
+    <string name="manual_discharge_summary">wanneer uitgeschakeld, gaat dit uit van intelligente ontlading beheerd door een externe spanningsmeter (niet door Ortix Smartwatch ondersteund)</string>
+    <string name="first_start_permissions_desc">Ortix Smartwatch heeft veel rechten nodig om alle functies uit te voeren. Beoordeel de rechten en de reden dat wij erom vragen hieronder.</string>
+    <string name="service_notification_collector_service_title">Ortix Smartwatch meldingen-monitor</string>
+    <string name="prefs_key_enable_deprecated_notificationcollectormonitor_summary">Forceert het gebruik van een tweede voorgrondservice om de meldingenmonitor actief te houden. Activeer deze optie wanneer Ortix Smartwatch geen meldingen meer kan ontvangen.\nLet op dat dit ervoor zorgt dat er een extra doorlopende melding getoond zal worden.\nHerstart de app na het aanpassen van deze instelling.</string>
+    <string name="pref_printer_print_received_text">Print tekst gedeeld met Ortix Smartwatch</string>
+    <string name="huawei_sleep_breath_summary">Beoordeel uw ademhaling in een stille omgeving. Kan batterijduur verminderen\nWaarschuwing: Wordt nog niet met Ortix Smartwatch gesynchroniseerd.</string>
+    <string name="pref_huawei_features_config_warning_summary">Waarschuwing: Het inschakelen van deze instellingen wanneer zowel Ortix Smartwatch als de officiële app gebruikt worden kan zorgen voor problemen met de officiële app en het apparaat. Het zou ook helemaal geen effect kunnen hebben. Het instellen van een verkeerd land kan mogelijk andere apparaateigenschappen beïnvloeden, zoals regiogebonden frequenties. Inschakelen is op eigen risico.\nOpnieuw verbinden met uw apparaat is vereist.</string>
+    <string name="pref_huawei_force_features_settings_summary">Forceer het tonen van landspecifieke instellingen in Ortix Smartwatch.\n Waarschuwing: Ortix Smartwatch zal de instellingen tonen die uw apparaat rapporteert als ondersteund. Sommige instellingen kunnen geblokeerd zijn door de officiële app en kunnen niet of verkeerd werken.</string>
+    <string name="pref_health_connect_disable_notice">Om de export naar Health Connect uit te schakelen, verwijder alle permissies van Ortix Smartwatch uit de Health Connect-app</string>
+    <string name="health_connect_permissions_rationale_message">Ortix Smartwatch verzamelt data van uw apparaten en deelt het met Health Connect indien u toestemming geeft. Deze data wordt op uw Android-apparaat opgeslagen en wordt niet gedeeld met derde partijen.</string>
+    <string name="health_connect_all_denied">Alle Health Connect-permissies voor datatypes van Ortix Smartwatch zijn geweigerd of ingetrokken.</string>
+    <string name="health_connect_prompt_full_dao_reset">Alle Health Connect-permissies voor Ortix Smartwatch zijn ingetrokken. Hebt u ook alle gegevens verwijderd? Dan kunt u de synchronisatiegeschiedenis resetten zodat alle gegevens opnieuw gesynchroniseerd kunnen worden wanneer u weer toestemming geeft.</string>
+    <string name="health_connect_sleep_session_notes">Slaapgegevens van Ortix Smartwatch-apparaat: %1$s.</string>
+    <string name="intent_api_allow_global_settings_summary">Sta externe apps toe om globale Ortix Smartwatch-instellingen aan te passen via intents. Ortix Smartwatch moet herstart worden voordat deze instelling effect heeft.</string>
+    <string name="location_permission_required">De locatie-permissie is vereist voor deze functie. Om updates door te laten lopen terwijl Ortix Smartwatch in de achtergrond draait, open Rechten -&gt; Locatie op het volgende scherm en kies \"Altijd toestaan\".</string>
+    <string name="garmin_auth_expired_activity_description">Het authenticatie-token voor \'%1$s\' is verlopen, waardoor sommige functies (zoals het weerbericht en AGPS-updates) kunnen stoppen met werken totdat het apparaat opnieuw is geauthenticeerd in de officiële Garmin Connect-app.\n\nAls workaround is het mogelijk om Ortix Smartwatch de authenticatie-antwoorden te laten genereren. Schakel dit niet in als u nog verwacht de officiële Garmin Connect-app te gebruiken of het horloge met het internet te verbinden, omdat u het horloge dan zult moeten resetten naar fabrieksinstellingen om opnieuw te authenticeren.</string>
+</resources>

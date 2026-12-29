@@ -68,7 +68,7 @@ public class TinyWeatherForecastGermanyReceiver extends BroadcastReceiver {
             Weather.setWeatherSpec(weatherSpecs);
             GBApplication.deviceService().onSendWeather();
         } catch (Exception e) {
-            GB.toast("Gadgetbridge received broken or incompatible weather data", Toast.LENGTH_SHORT, GB.ERROR, e);
+            GB.toast(context.getString(nodomain.freeyourgadget.gadgetbridge.R.string.app_name) + " received broken or incompatible weather data", Toast.LENGTH_SHORT, GB.ERROR, e);
 
             for (String key : bundle.keySet()) {
                 try {

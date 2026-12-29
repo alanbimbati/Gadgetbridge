@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Generato da tools/ortix/nomi.py: non modificare a mano. -->
+<resources xmlns:tools="http://schemas.android.com/tools" xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="miband_firmware_known">Firmware-ul a fost testat și este compatibil cu Ortix Smartwatch.</string>
+    <string name="miband_firmware_unknown_warning">Acest firmware nu a fost testat și ar putea să nu fie compatibil cu Ortix Smartwatch.
+\n
+\nNU ESTE RECOMANDATĂ instalarea lui!</string>
+    <string name="pref_title_minimize_priority">Ascunde notificarea Ortix Smartwatch</string>
+    <string name="debugactivity_really_factoryreset">O resetare din fabrică va șterge toate datele de pe dispozitivul conectat (dacă este acceptat). Dispozitivele Xiaomi/Huami schimbă, de asemenea, adresa MAC Bluetooth, așa că apar ca dispozitive noi pentru Ortix Smartwatch.</string>
+    <string name="pref_summary_custom_deviceicon">Afișează pictograma de notificare Android specifică dispozitivului în loc de pictograma Ortix Smartwatch când este conectat</string>
+    <string name="pref_summary_expose_hr">Permite altor aplicații să acceseze datele senzorului de puls în timp ce sunt conectate prin Ortix Smartwatch</string>
+    <string name="discovery_connected_devices_hint">Fă dispozitivul detectabil. Este posibil ca dispozitivele conectate în prezent să nu fie descoperite. Activează locația (de exemplu, GPS) pe Android 6+. Dezactivează Privacy Guard pentru Ortix Smartwatch, deoarece se poate bloca și reporni telefonul. Dacă nu se găsește niciun dispozitiv după câteva minute, încearcă din nou după repornirea dispozitivului mobil.</string>
+    <string name="this_is_a_test_notification_from_gadgetbridge">Aceasta este o notificare de testare de la Ortix Smartwatch</string>
+    <string name="pref_summary_pebble_enable_applogs">Jurnalele din aplicațiile ceasului vor fi înregistrate de Ortix Smartwatch (necesită reconectare)</string>
+</resources>
