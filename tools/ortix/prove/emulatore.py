@@ -5,7 +5,7 @@ import xml.etree.ElementTree as ET
 
 SERIALE = os.environ.get("ORTIX_SERIALE", "emulator-5596"); ADB = os.path.expanduser("~/Android/Sdk/platform-tools/adb")
 PKG = "it.astrobridge.app"; NS = "nodomain.freeyourgadget.gadgetbridge"; DB = f"/data/data/{PKG}/databases/Gadgetbridge"
-QUI = os.path.dirname(os.path.abspath(__file__)); SCHERMATE = os.path.join(QUI, "../../../docs/ortix/schermate")
+QUI = os.path.dirname(os.path.abspath(__file__)); SCHERMATE = os.environ.get("ORTIX_SCHERMATE") or os.path.join(QUI, "../../../docs/ortix/schermate")
 
 def adb(*a, check=True, timeout=120): return subprocess.run([ADB, "-s", SERIALE, *a], check=check, capture_output=True, text=True, timeout=timeout).stdout
 def sh(c, check=True, timeout=120): return adb("shell", c, check=check, timeout=timeout)

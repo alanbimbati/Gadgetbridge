@@ -202,7 +202,7 @@ class SincronizzazioneActivity : AbstractGBActivity() {
         hint = etichetta
         if (occhio) endIconMode = TextInputLayout.END_ICON_PASSWORD_TOGGLE
         // Niente stato salvato: ciò che si scrive qui non deve finire fuori dal telefono.
-        addView(TextInputEditText(context).apply { inputType = tipo; isSaveEnabled = false; importantForAutofill = View.IMPORTANT_FOR_AUTOFILL_NO })
+        addView(TextInputEditText(context).apply { inputType = tipo; isSaveEnabled = false; ViewCompat.setImportantForAutofill(this, View.IMPORTANT_FOR_AUTOFILL_NO) })
         layoutParams = LinearLayout.LayoutParams(-1, -2).apply { topMargin = m.dp(8) }
     }
 

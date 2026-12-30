@@ -155,21 +155,30 @@ def copia_completa():
     r = subprocess.run([os.environ.get("ORTIX_PY", sys.executable), str(QUI.parent / "apri_copia.py"), str(c[0]), str(z)], capture_output=True, text=True, env={**os.environ, "ORTIX_PASSWORD": PASSWORD}); import zipfile
     esito("la copia si apre anche senza l'app", z.exists() and "database/Gadgetbridge" in zipfile.ZipFile(z).namelist(), r.stderr[-200:])
     esito("nessuna copia in chiaro rimasta", "zip" not in sh(f"ls -R /data/data/{PKG}/cache/ortix-copie", check=False))
+def finestra_chiave():
+    """La finestra della chiave di Syncthing si apre e si chiude (su Android 7 i suoi campi facevano cadere l'app)."""
+    schermata_sync(); tocca("Inserisci la chiave", scorri=True); aspetta("Chiave API", 15); esito("la finestra della chiave si apre", len(campi()) == 2, len(campi()))
+    tocca("Annulla"); time.sleep(1); esito("e si chiude senza arresti", PKG not in e.errori())
 def riavvio():
     adb("reboot"); time.sleep(15); pronto(); senza_aprire(); avvia(); time.sleep(3); esito("dopo il riavvio dati e scelta ci sono", 'name="accesa" value="true"' in messaggio() and any("passi oggi" in x for x in testi()))
     schermata_sync(); tocca("Sincronizza ora", scorri=True); finito(); esito("dopo il riavvio la cartella si scrive ancora", 'name="errore"' not in messaggio())
+def numeri(): return re.findall(rf"JOB (?:#|\S+?:)\S+?/(\d+): .*{PKG}/androidx\.work", sh("dumpsys jobscheduler", check=False))
 def senza_aprire():
     """Dopo il riavvio, senza aprire l'app: il lavoro periodico deve esserci e, se parte, scrivere."""
     t = time.time(); lavori = []
-    while time.time() - t < 150 and not lavori: time.sleep(5); lavori = re.findall(rf"JOB (?:#|\S+?:)\S+?/(\d+): .*{PKG}/androidx\.work", sh("dumpsys jobscheduler", check=False))
+    while time.time() - t < 150 and not lavori: time.sleep(5); lavori = numeri()
     esito("lavoro periodico ancora previsto dopo il riavvio", lavori, f"dopo {time.time() - t:.0f} s: {lavori}")
     if not lavori: (LAVORO / "lavori.txt").write_text(sh("dumpsys jobscheduler", check=False)); (LAVORO / "avvio.txt").write_text(sh("logcat -d", check=False)); return
     ultima = lambda: re.search(r'name="ultima" value="(\d+)"', messaggio())[1]
     prima = ultima()
     # WorkManager rifiuta un lavoro periodico prima della sua ora: si porta avanti l'orologio dell'emulatore.
-    sh("settings put global auto_time 0; date -s @$(( $(date +%s) + 25200 ))", check=False); time.sleep(3)
-    [print("     ", sh(f"cmd jobscheduler run -f {PKG} {n}; cmd jobscheduler run -f -n androidx.work.systemjobscheduler {PKG} {n}", check=False).strip()) for n in lavori]; t = time.time()
-    while time.time() - t < 60 and ultima() == prima: time.sleep(3)
+    # Se una fase prima ha già portato avanti l'orologio, 7 ore non bastano: si ritenta con due giorni.
+    for salto in (25200, 172800):
+        sh(f"logcat -c; settings put global auto_time 0; date -s @$(( $(date +%s) + {salto} ))", check=False); time.sleep(3)
+        [print("     ", sh(f"cmd jobscheduler run -f {PKG} {n}; cmd jobscheduler run -f -n androidx.work.systemjobscheduler {PKG} {n}", check=False).strip()) for n in numeri()]; t = time.time()
+        while time.time() - t < 60 and ultima() == prima: time.sleep(3)
+        if ultima() != prima: break
+        print(f"      con {salto} s non parte:", sh("logcat -d | grep -m3 'before schedule'", check=False).strip()[-300:])
     esito("il lavoro in sottofondo aggiorna la cartella ad app chiusa", ultima() != prima)
 def riavvio_di_nuovo(): adb("reboot"); time.sleep(15); pronto(); senza_aprire()
 def schermate():
@@ -210,6 +219,10 @@ def ritorno_su_a():
     for k in a: esito(f"A riceve {k} da B e tiene i suoi", u[k] == {**b[k], **a[k]}, f"{len(a[k])} diventano {len(u[k])}")
     esito("nessun doppione su A", doppioni(f) == 0); schermata_sync(); in_cima(); foto("unione-primo-telefono")
 def cartella_su_unita(): [adb("push", str(p), f"{REMOTA}/dati/", timeout=300) for p in CARTELLA.glob("dati/*")]
+def cattura(nome):
+    """Dal lato dell'emulatore: screencap di Android esce nero dopo una finestra protetta."""
+    d = LAVORO / "console"; shutil.rmtree(d, ignore_errors=True); d.mkdir(); verifica_mio(); adb("emu", "screenrecord", "screenshot", str(d))
+    time.sleep(1); shutil.copy(next(d.glob("*.png")), Path(e.SCHERMATE) / f"{nome}.png")
 def syncthing_vero():
     st = os.environ.get("ORTIX_ST")
     if not st: print("Syncthing vero: saltato, ORTIX_ST non c'è"); return
@@ -226,18 +239,18 @@ def syncthing_vero():
         b = campi()[0]; sh(f"input tap {(b[0]+b[2])//2} {(b[1]+b[3])//2}; input keyevent 123 " + "67 " * 40); scrivi(0, cluster.key("telefono")); tocca("Collega"); time.sleep(5)
         tel.scan("orologio"); fine = time.time() + 100
         while time.time() < fine and not any("Aggiornata su" in x for x in testi()): time.sleep(4)
-        t = testi(); esito("«Aggiornata su» solo quando Syncthing lo conferma", any("Aggiornata su" in x for x in t), [x for x in t if len(x) < 120][:14]); n = len(list((pc.data / "orologio/dati").rglob("*.jsonl"))); esito("i file sono davvero sul computer", n > 20, n); foto("syncthing-aggiornata")
-        print("      schermo:", sh("dumpsys window | grep -E 'mCurrentFocus|SECURE'; dumpsys display | grep -m2 -E 'mScreenState|mState='", check=False).split())
+        t = testi(); esito("«Aggiornata su» solo quando Syncthing lo conferma", any("Aggiornata su" in x for x in t), [x for x in t if len(x) < 120][:14]); n = len(list((pc.data / "orologio/dati").rglob("*.jsonl"))); esito("i file sono davvero sul computer", n > 20, n)
+        schermata_sync(); aspetta("Aggiornata su", 60); in_cima(); cattura("syncthing-aggiornata")
         stato = lambda: sh("dumpsys power | grep -m1 mWakefulness=; pidof syncthing; dumpsys activity activities | grep -m1 ResumedActivity", check=False).split()
         print("      prima di spegnere:", stato()); tel.stop(); fine = time.time() + 40
         while time.time() < fine and not any("spento" in x.lower() for x in testi()): time.sleep(3)
-        t = testi(); print("      dopo:", stato(), [x for x in t if len(x) < 80]); esito("Syncthing spento: non dice più aggiornata", not any("Aggiornata su" in x for x in t) and any("spento" in x.lower() for x in t)); foto("syncthing-spento")
+        t = testi(); print("      dopo:", stato(), [x for x in t if len(x) < 80]); esito("Syncthing spento: non dice più aggiornata", not any("Aggiornata su" in x for x in t) and any("spento" in x.lower() for x in t)); cattura("syncthing-spento")
     finally:
         for n in (tel, pc):
             try: n.stop()
             except Exception as x: print("arresto Syncthing:", x)
 
-FASI = {"a1": ("ortix_smartwatch_a", [aggiornamento, prima_sincronizzazione, copia_completa, riavvio, schermate, fine]), "b": ("ortix_smartwatch_b", [telefono_b, file_guasti, ripristino, fine]), "a2": ("ortix_smartwatch_a", [ritorno_su_a, syncthing_vero, riavvio_di_nuovo, fine])}
+FASI = {"a1": ("ortix_smartwatch_a", [aggiornamento, prima_sincronizzazione, copia_completa, finestra_chiave, riavvio, schermate, fine]), "b": ("ortix_smartwatch_b", [telefono_b, file_guasti, ripristino, fine]), "a2": ("ortix_smartwatch_a", [ritorno_su_a, syncthing_vero, riavvio_di_nuovo, fine])}
 if __name__ == "__main__":
     import signal; signal.signal(signal.SIGTERM, lambda *_: sys.exit(143))  # così l'emulatore si spegne anche se la prova viene fermata
     avd, passi = FASI[FASE]; solo = sys.argv[4:]; emu = None

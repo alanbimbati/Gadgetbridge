@@ -17,8 +17,8 @@ import android.view.ViewGroup.LayoutParams.MATCH_PARENT
 import android.view.ViewGroup.LayoutParams.WRAP_CONTENT
 import android.widget.ImageView
 import android.widget.LinearLayout
-import android.widget.TextView
 import androidx.annotation.DrawableRes
+import androidx.core.view.ViewCompat
 import androidx.core.view.setPadding
 import com.google.android.material.R as Mat
 import com.google.android.material.button.MaterialButton
@@ -54,9 +54,8 @@ internal class Mattoni(private val c: Context) {
         if (grassetto) typeface = Typeface.create("sans-serif-medium", Typeface.NORMAL)
         layoutParams = LinearLayout.LayoutParams(MATCH_PARENT, WRAP_CONTENT).apply { topMargin = dp(sopra) }
     }
-    fun LinearLayout.titolo(t: CharSequence) = testo(t, 17f, forte, true).also { it.isAccessibilityHeading(); addView(it) }
+    fun LinearLayout.titolo(t: CharSequence) = testo(t, 17f, forte, true).also { ViewCompat.setAccessibilityHeading(it, true); addView(it) }
     fun LinearLayout.nota(t: CharSequence, tinta: Int = tenue, sopra: Int = 6) = testo(t, 14f, tinta, sopra = sopra).also(::addView)
-    private fun TextView.isAccessibilityHeading() = androidx.core.view.ViewCompat.setAccessibilityHeading(this, true)
 
     fun icona(@DrawableRes d: Int, tinta: Int = tenue, lato: Int = 24) = ImageView(c).apply {
         setImageResource(d); setColorFilter(tinta); importantForAccessibility = View.IMPORTANT_FOR_ACCESSIBILITY_NO
