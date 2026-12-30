@@ -13,12 +13,16 @@ import android.content.ContentValues
 import android.content.Context
 import android.database.sqlite.SQLiteDatabase
 import android.database.sqlite.SQLiteOpenHelper
+import java.io.Closeable
 
 /**
  * Che cosa è già stato letto e scritto. Sta nella memoria privata dell'app, mai nella cartella né nei
  * salvataggi. Si può perdere: il giro dopo rilegge tutto, e rileggere non crea doppioni.
+ *
+ * [Closeable] è dichiarato apposta: SQLiteOpenHelper è AutoCloseable solo da Android 10, e su Android 7-9
+ * «use» faceva cadere l'app alla chiusura (scelta della cartella e ogni giro di sincronizzazione).
  */
-class Stato(context: Context, nome: String = NOME) : SQLiteOpenHelper(context, nome, null, 1) {
+class Stato(context: Context, nome: String = NOME) : SQLiteOpenHelper(context, nome, null, 1), Closeable {
     class Noto(val dimensione: Long, val modificato: Long, val impronta: String?)
 
     override fun onCreate(db: SQLiteDatabase) {

@@ -159,6 +159,15 @@ def finestra_chiave():
     """La finestra della chiave di Syncthing si apre e si chiude (su Android 7 i suoi campi facevano cadere l'app)."""
     schermata_sync(); tocca("Inserisci la chiave", scorri=True); aspetta("Chiave API", 15); esito("la finestra della chiave si apre", len(campi()) == 2, len(campi()))
     tocca("Annulla"); time.sleep(1); esito("e si chiude senza arresti", PKG not in e.errori())
+def senza_ortix():
+    """Contratto 2 senza Ortix installato: l'app lo dice, non offre la sua cartella e il resto va come prima."""
+    schermata_sync(); t = set(testi())
+    for _ in range(3): sh("input swipe 540 1800 540 900 300"); time.sleep(1); t |= set(testi())
+    foto("sincronizzazione-senza-ortix")
+    esito("senza Ortix: dice che serve l'app Ortix", "Per tenere questi dati uguali sui tuoi dispositivi serve l'app Ortix." in t, sorted(x for x in t if "Ortix" in x)[:6])
+    esito("senza Ortix: nessun tasto di Ortix", not t & {"Usa la cartella di Ortix", "Apri Ortix", "Condividi", "Smetti di condividere"})
+    esito("senza Ortix: la lettura da Syncthing resta", "Syncthing" in t)
+    esito("senza Ortix: nessun arresto", PKG not in e.errori())
 def riavvio():
     adb("reboot"); time.sleep(15); pronto(); senza_aprire(); avvia(); time.sleep(3); esito("dopo il riavvio dati e scelta ci sono", 'name="accesa" value="true"' in messaggio() and any("passi oggi" in x for x in testi()))
     schermata_sync(); tocca("Sincronizza ora", scorri=True); finito(); esito("dopo il riavvio la cartella si scrive ancora", 'name="errore"' not in messaggio())
@@ -250,7 +259,7 @@ def syncthing_vero():
             try: n.stop()
             except Exception as x: print("arresto Syncthing:", x)
 
-FASI = {"a1": ("ortix_smartwatch_a", [aggiornamento, prima_sincronizzazione, copia_completa, finestra_chiave, riavvio, schermate, fine]), "b": ("ortix_smartwatch_b", [telefono_b, file_guasti, ripristino, fine]), "a2": ("ortix_smartwatch_a", [ritorno_su_a, syncthing_vero, riavvio_di_nuovo, fine])}
+FASI = {"a1": ("ortix_smartwatch_a", [aggiornamento, prima_sincronizzazione, senza_ortix, copia_completa, finestra_chiave, riavvio, schermate, fine]), "b": ("ortix_smartwatch_b", [telefono_b, file_guasti, ripristino, fine]), "a2": ("ortix_smartwatch_a", [ritorno_su_a, syncthing_vero, riavvio_di_nuovo, fine])}
 if __name__ == "__main__":
     import signal; signal.signal(signal.SIGTERM, lambda *_: sys.exit(143))  # così l'emulatore si spegne anche se la prova viene fermata
     avd, passi = FASI[FASE]; solo = sys.argv[4:]; emu = None

@@ -70,7 +70,18 @@ class Sincro(private val context: Context) {
         "${Nomi.sicuro(Build.MODEL.replace(' ', '-')).take(24)}-$caso".also { prefs.edit(commit = true) { putString("telefono", it) } }
     }
 
-    fun collegamento(): Collegamento = cartella?.let { CollegamentoDiretto(context, it, segreti::syncthing) } ?: throw CartellaPersa("Nessuna cartella scelta.")
+    /** La cartella è quella assegnata da Ortix, raggiunta con l'accesso che dà lui. */
+    val conOrtix get() = Ortix.nostra(cartella)
+
+    fun collegamento(): Collegamento = cartella?.let { if (Ortix.nostra(it)) CollegamentoOrtix(context, it, prefs) else CollegamentoDiretto(context, it, segreti::syncthing) } ?: throw CartellaPersa("Nessuna cartella scelta.")
+
+    /** Dopo la conferma in Ortix. I file della cartella di prima restano dove sono. Falso se l'accesso non c'è. */
+    fun usaOrtix(v: VistaOrtix): Boolean {
+        val uri = v.uri?.takeIf { v.assegnata && Ortix.nostra(it) && Ortix.tieni(context, it) } ?: return false
+        scegli(uri)
+        prefs.edit { putString(CollegamentoOrtix.PERCORSO, v.percorso) }
+        return true
+    }
 
     fun scegli(uri: Uri) {
         val r = context.contentResolver
@@ -78,7 +89,7 @@ class Sincro(private val context: Context) {
         val prima = cartella
         if (prima != null && prima != uri) runCatching { r.releasePersistableUriPermission(prima, Intent.FLAG_GRANT_READ_URI_PERMISSION or Intent.FLAG_GRANT_WRITE_URI_PERMISSION) }
         if (prima != uri) Stato(context).use { it.cambiaCartella() }
-        prefs.edit { putString("cartella", uri.toString()); putBoolean("accesa", true); remove("errore"); remove("messaggio"); remove("ultima"); remove("recenti"); remove("copia") }
+        prefs.edit { putString("cartella", uri.toString()); putBoolean("accesa", true); remove("errore"); remove("messaggio"); remove("ultima"); remove("recenti"); remove("copia"); if (prima != uri) remove(CollegamentoOrtix.PERCORSO) }
         SyncWorker.programma(context)
     }
 
@@ -87,7 +98,10 @@ class Sincro(private val context: Context) {
 
     fun esegui(completo: Boolean = false, tutto: Boolean = false, fermati: () -> Boolean = { false }): Esito = BLOCCO.withLock {
         try {
-            val c = collegamento().cartella()
+            val l = collegamento()
+            // In Ortix la cartella dell'app può essere cambiata: dietro lo stesso accesso ce n'è un'altra.
+            if (l is CollegamentoOrtix && l.aggiorna()) Stato(context).use { it.cambiaCartella() }
+            val c = l.cartella()
             val lunga = System.currentTimeMillis() - prefs.getLong("ultima_completa", 0) > SETTIMANA
             val e = Stato(context).use { stato ->
                 Motore(BancaApp(), c, stato, telefono, File(FileUtils.getExternalFilesDir(), "ortix-sync"), fermati = fermati, riepilogo = Riepilogo(context)).esegui(completo || lunga, tutto)

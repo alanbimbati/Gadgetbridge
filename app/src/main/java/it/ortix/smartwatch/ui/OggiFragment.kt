@@ -25,8 +25,10 @@ import androidx.lifecycle.Lifecycle
 import androidx.lifecycle.lifecycleScope
 import androidx.lifecycle.repeatOnLifecycle
 import androidx.localbroadcastmanager.content.LocalBroadcastManager
+import it.ortix.smartwatch.sync.Ortix
 import it.ortix.smartwatch.sync.Sincro
 import it.ortix.smartwatch.sync.StVista
+import it.ortix.smartwatch.sync.VistaOrtix
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.Job
 import kotlinx.coroutines.delay
@@ -51,6 +53,7 @@ class OggiFragment : Fragment() {
     private lateinit var pagina: LinearLayout
     private val numeri = HashMap<String, Numeri>()
     private var vista: StVista? = null
+    private var ortix: VistaOrtix? = null
     private var lettura: Job? = null
 
     private val ricevitore = object : BroadcastReceiver() {
@@ -82,11 +85,13 @@ class OggiFragment : Fragment() {
         lettura = viewLifecycleOwner.lifecycleScope.launch {
             delay(300)
             val ctx = requireContext().applicationContext
-            val (n, v) = withContext(Dispatchers.IO) {
-                orologi().filter { it.deviceCoordinator.supportsActivityTracking(it) }.mapNotNull { d -> runCatching { d.address to oggi(d) }.getOrNull() }.toMap() to
-                    runCatching { Sincro(ctx).run { if (accesa) vista() else null } }.getOrNull()
+            val (n, v, o) = withContext(Dispatchers.IO) {
+                val s = Sincro(ctx); val conOrtix = s.accesa && s.conOrtix
+                Triple(orologi().filter { it.deviceCoordinator.supportsActivityTracking(it) }.mapNotNull { d -> runCatching { d.address to oggi(d) }.getOrNull() }.toMap(),
+                    if (conOrtix) null else runCatching { if (s.accesa) s.vista() else null }.getOrNull(),
+                    if (conOrtix) Ortix.leggi(ctx) else null)
             }
-            numeri.clear(); numeri.putAll(n); vista = v
+            numeri.clear(); numeri.putAll(n); vista = v; ortix = o
             disegna()
         }
     }
@@ -150,12 +155,23 @@ class OggiFragment : Fragment() {
             else {
                 val e = s.errore
                 if (e != null) nota(e, errore)
-                addView(riga().apply {
-                    setPadding(0, dp(8), 0, 0)
-                    val (i, t) = SincronizzazioneActivity.aspettoSyncthing(vista, this@sincronizzazione)
-                    addView(icona(i, t)); addView(testo(vista?.titolo ?: "Controllo in corso…", 15f, t))
-                })
-                vista?.avviso?.let { nota(it) }
+                if (s.conOrtix) {
+                    // La cartella è quella di Ortix: lo stato è il suo, con i titoli comuni alle app Ortix.
+                    val o = ortix
+                    if (o != null && !o.pronto) nota(o.titolo)
+                    else addView(riga().apply {
+                        setPadding(0, dp(8), 0, 0)
+                        val (i, t) = SincronizzazioneActivity.aspettoOrtix(o, this@sincronizzazione)
+                        addView(icona(i, t)); addView(testo(o?.titolo ?: "Controllo in corso…", 15f, t))
+                    })
+                } else {
+                    addView(riga().apply {
+                        setPadding(0, dp(8), 0, 0)
+                        val (i, t) = SincronizzazioneActivity.aspettoSyncthing(vista, this@sincronizzazione)
+                        addView(icona(i, t)); addView(testo(vista?.titolo ?: "Controllo in corso…", 15f, t))
+                    })
+                    vista?.avviso?.let { nota(it) }
+                }
             }
         }
     }
